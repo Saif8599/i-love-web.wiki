@@ -5,3 +5,6 @@ We hebben vandaag groepjes gemaakt om een squad page te maken. we hebben een mir
 Css animaties vind ik interessant om te leren.
 
 Dinsdag 10-9-2024 :
+
+10-9-2024 :
+responive
