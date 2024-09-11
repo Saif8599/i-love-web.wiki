@@ -6,10 +6,9 @@ Css animaties vind ik interessant om te leren.
 
 10-9-2024 :
 grid challenges 
-
 Schrijf in je Learning Journal kort op wat je vandaag hebt gedaan.
 Schrijf 3 dingen die je geleerd hebt.
-Schrijf 2 dingen die je interessant vindt
+Schrijf 2 dingen die je interessant vindt.
 Schrijf 1 ding waar je nog vragen over hebt.
 
 11-9-2024 :
