@@ -1,10 +1,12 @@
 Welcome to the i-love-web wiki!
 
-Maandag 9-9-2024 :
+9-9-2024 :
 We hebben vandaag groepjes gemaakt om een squad page te maken. we hebben een miro bord gemaakt met fotos waar we inspiratie kunnen uithalen. ook hebben we een breakdown schets gemaakt. 
 Css animaties vind ik interessant om te leren.
 
-Dinsdag 10-9-2024 :
-
 10-9-2024 :
-responive
+grid challenges 
+
+11-9-2024 :
+Vandaag hebben we geoefend met responsive design. een responsive design moet wel gebruiksvriendelijk zowel op de laptop en smartphones.
+doormiddel @media min/max-width: 600px kun je de css activeren.
