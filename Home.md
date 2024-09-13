@@ -14,5 +14,5 @@ met article:first-child pak je de eerste uit de lijst.
 Vandaag hebben we geoefend met responsive design. een responsive design moet wel gebruiksvriendelijk zowel op de laptop en smartphones.
 doormiddel @media min/max-width: 600px kun je de css activeren.
 
-12-9-2024 : 
+13-9-2024 : 
 We hebben reviews gekregen over onze squad page project. we liepen vandaag vast met het mergen tot 1 producht. helaas is het nog niet gelukt dus hebben we het handmatig samengesteld. we hadden wel complimenten gekregen dat we met branches werken.
