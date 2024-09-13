@@ -5,12 +5,14 @@ We hebben vandaag groepjes gemaakt om een squad page te maken. we hebben een mir
 Css animaties vind ik interessant om te leren.
 
 10-9-2024 :
-grid challenges 
-Schrijf in je Learning Journal kort op wat je vandaag hebt gedaan. 
-Schrijf 3 dingen die je geleerd hebt.
-Schrijf 2 dingen die je interessant vindt
-Schrijf 1 ding waar je nog vragen over hebt.
+Vandaag hebben we kennis gemaakt met grid. We hebben grid challenges gedaan op codepen.
+doormiddel van grid-template-columns: repeat(4, 1fr); kan je 4 kollomen maken van 1 fractie. 
+met gap geef je space tussen in.
+met article:first-child pak je de eerste uit de lijst.
 
 11-9-2024 :
 Vandaag hebben we geoefend met responsive design. een responsive design moet wel gebruiksvriendelijk zowel op de laptop en smartphones.
 doormiddel @media min/max-width: 600px kun je de css activeren.
+
+12-9-2024 : 
+
