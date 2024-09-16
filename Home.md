@@ -16,3 +16,7 @@ doormiddel @media min/max-width: 600px kun je de css activeren.
 
 13-9-2024 : 
 We hebben reviews gekregen over onze squad page project. we liepen vandaag vast met het mergen tot 1 product. helaas is het nog niet gelukt dus hebben we het handmatig samengesteld. we hadden wel complimenten gekregen dat we met branches werken.
+
+16-9-2024 : 
+inverted pyramid of writing
+divergeren en convergeren
