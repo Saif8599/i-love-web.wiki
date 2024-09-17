@@ -20,3 +20,7 @@ We hebben reviews gekregen over onze squad page project. we liepen vandaag vast 
 16-9-2024 : 
 inverted pyramid of writing.
 divergeren en convergeren
+
+17-9-2024 : 
+transform/translate. 
+https://github.com/fdnd-task/css-challenges/blob/main/docs/CHALLENGES.md
