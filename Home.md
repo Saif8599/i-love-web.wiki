@@ -24,3 +24,12 @@ divergeren en convergeren
 17-9-2024 : 
 transform/translate. 
 https://github.com/fdnd-task/css-challenges/blob/main/docs/CHALLENGES.md
+
+23-9-2024 : 
+- Wat heb je vandaag gedaan?
+Vandaag hebben we kennisgemaakt met de opdrachtgever voor onze komende project.
+- Noem drie dingen die je vandaag hebt geleerd.
+We hebben ook een briefing en debriefing gemaakt.
+Mindmap voor onze opdrachtgever.
+- Formuleer twee leervragen over wat je deze week wil leren.
+
