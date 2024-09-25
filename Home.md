@@ -30,11 +30,12 @@ https://github.com/fdnd-task/css-challenges/blob/main/docs/CHALLENGES.md
 Vandaag hebben we kennisgemaakt met de opdrachtgever voor onze komende project.
 - Noem drie dingen die je vandaag hebt geleerd.
 We hebben ook een briefing en debriefing gemaakt.
-Mindmap voor onze opdrachtgever.
+Hoe je een debriefing schrijft : 
+[Debreifing.pdf](https://github.com/user-attachments/files/17117656/Debreifing.pdf)
 - Formuleer twee leervragen over wat je deze week wil leren.
 
 25-9-2024 : 
 Vandaag heb ik geleerd hoe ik een wireframe en wireflow moet maken. eerst begon ik met een sitemap te maken. dit is voor een duidelijke overzicht.
-met een wireframe kan je snel zien hoe ene pagina uit moeten zien en met ene wireflow toon je aantal schermen en interacties.
+met een wireframe kan je snel zien hoe eeen pagina uit moeten zien en met ene wireflow toon je aantal schermen en interacties.
 ook heb ik een gedetaileerde lowfi geschets, dit vind ik prettiger.
 
