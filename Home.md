@@ -33,3 +33,8 @@ We hebben ook een briefing en debriefing gemaakt.
 Mindmap voor onze opdrachtgever.
 - Formuleer twee leervragen over wat je deze week wil leren.
 
+25-9-2024 : 
+Vandaag heb ik geleerd hoe ik een wireframe en wireflow moet maken. eerst begon ik met een sitemap te maken. dit is voor een duidelijke overzicht.
+met een wireframe kan je snel zien hoe ene pagina uit moeten zien en met ene wireflow toon je aantal schermen en interacties.
+ook heb ik een gedetaileerde lowfi geschets, dit vind ik prettiger.
+
