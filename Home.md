@@ -39,3 +39,7 @@ Vandaag heb ik geleerd hoe ik een wireframe en wireflow moet maken. eerst begon 
 met een wireframe kan je snel zien hoe een pagina uit moeten zien en met ene wireflow toon je aantal schermen en interacties.
 ook heb ik een gedetaileerde lowfi geschets, dit vind ik prettiger.
 
+26-9-2024 : 
+Vandaag ben ik aan de slag gegaan met de opdracht om een prototype naar HTML om te zetten. Ik heb alle taken voltooid en deze gedetailleerd opgeschreven in de issues. Daarnaast zijn de voortgang en de voltooide taken ook terug te vinden in de commits.
+
+HTML prototype is live via GitHub te zien: [Webinar Page](https://saif8599.github.io/the-client-website/pages/all-webinars.html)
