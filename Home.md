@@ -40,6 +40,6 @@ met een wireframe kan je snel zien hoe een pagina uit moeten zien en met ene wir
 ook heb ik een gedetaileerde lowfi geschets, dit vind ik prettiger.
 
 26-9-2024 : 
-Vandaag ben ik aan de slag gegaan met de opdracht om een prototype naar HTML om te zetten. Ik heb alle taken voltooid en deze gedetailleerd opgeschreven in de issues. Daarnaast zijn de voortgang en de voltooide taken ook terug te vinden in de commits.
+Vandaag ben ik aan de slag gegaan met de opdracht om een prototype naar HTML om te zetten. Ik heb alle taken voltooid en deze gedetailleerd opgeschreven in de issues (https://github.com/Saif8599/the-client-website/issues/1). Daarnaast zijn de voortgang en de voltooide taken ook terug te vinden in de commits.
 
 HTML prototype is live via GitHub te zien: [Webinar Page](https://saif8599.github.io/the-client-website/pages/all-webinars.html)
