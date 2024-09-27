@@ -43,3 +43,16 @@ ook heb ik een gedetaileerde lowfi geschets, dit vind ik prettiger.
 Vandaag ben ik aan de slag gegaan met de opdracht om een prototype naar HTML om te zetten. Ik heb alle taken voltooid en deze gedetailleerd opgeschreven in de issues (https://github.com/Saif8599/the-client-website/issues/1). Daarnaast zijn de voortgang en de voltooide taken ook terug te vinden in de commits.
 
 HTML prototype is live via GitHub te zien: [Webinar Page](https://saif8599.github.io/the-client-website/pages/all-webinars.html)
+
+
+27-9-2024 : 
+Code reviews geven aan 3 andere groepen. 
+
+issues gegeven:
+https://github.com/julesbruins/the-client-website/issues/2#issuecomment-2378852689
+https://github.com/ambersr/the-client-website/issues/4#event-14428863776
+https://github.com/julia-stevens/the-client-website/issues/5#event-14428822406
+
+issues ontvangen en geclosed : 
+https://github.com/Saif8599/the-client-website/issues/2
+
