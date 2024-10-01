@@ -1,5 +1,3 @@
-Sprint 1: Your Tribe
-
 # Week 1
 6-9-2024 : 
 revieuw van visite kaartje die ik heb ontworpen en gecodeerd.
