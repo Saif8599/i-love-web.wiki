@@ -1,5 +1,3 @@
-Sprint 2: The Client
-
 # Week 1
 23-9-2024 : 
 - Wat heb je vandaag gedaan?
