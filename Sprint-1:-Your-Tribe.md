@@ -1,6 +1,6 @@
 # Week 1
 ## 6-9-2024: 
-**Review van het visitekaartje dat ik heb ontworpen en gecodeerd**
+**Review van het visitekaartje**
 
 Vandaag heb ik het visitekaartje dat ik had gemaakt opnieuw bekeken en feedback verwerkt. Ik heb gecheckt of de lay-out en kleuren goed samenwerkten en of alles duidelijk leesbaar bleef, ook op kleinere schermen. Daarnaast heb ik wat kleine dingen aangepast om het ontwerp strakker te maken. Het ziet er nu professioneler uit en meer zoals ik het had bedoeld.
 
