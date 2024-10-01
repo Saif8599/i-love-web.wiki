@@ -31,6 +31,7 @@ Geleerd:
 Vandaag ben ik bezig geweest met het omzetten van het prototype naar HTML. Ik heb alle taken voltooid en gedetailleerd vastgelegd in de issues. De voortgang en de voltooide taken zijn ook terug te zien in de commits.
 
 Links:
+
 Webinar-pagina
 [Issues](https://github.com/Saif8599/the-client-website/issues/1)
 
