@@ -61,11 +61,27 @@ Geleerd:
 ## 30-9-2024: 
 **Layout oefenen met CSS Grid**
 
-Vandaag heb ik opdrachten geoefend met layouts door gebruik te maken van CSS Grid. Dit gaf me meer inzicht in hoe je complexe layouts kunt creëren zonder gedoe met floats of flexbox.
+Vandaag heb ik opdrachten geoefend met layouts door gebruik te maken van CSS Grid. Deze oefeningen hielpen me om beter inzicht te krijgen in hoe je complexe layouts kunt creëren. Ik heb de 9 layout-opdrachten die ik heb gemaakt in aparte issues op GitHub gezet om het overzichtelijk te houden.
 
 Links:
 
-[Flow Layout Oefeningen](https://github.com/Saif8599/the-client-website/blob/main/docs/flow-layout.md)
+[Layout 1](https://github.com/Saif8599/layout-in-css/issues/1)
+
+[Layout 2](https://github.com/Saif8599/layout-in-css/issues/2)
+
+[Layout 3](https://github.com/Saif8599/layout-in-css/issues/3)
+
+[Layout 4](https://github.com/Saif8599/layout-in-css/issues/4)
+
+[Layout 5](https://github.com/Saif8599/layout-in-css/issues/5)
+
+[Layout 6](https://github.com/Saif8599/layout-in-css/issues/6)
+
+[Layout 7](https://github.com/Saif8599/layout-in-css/issues/7)
+
+[Layout 8](https://github.com/Saif8599/layout-in-css/issues/8)
+
+[Layout 9](https://github.com/Saif8599/layout-in-css/issues/9)
 
 Geleerd:
 * Hoe je met CSS Grid efficiënter layouts kunt maken.
