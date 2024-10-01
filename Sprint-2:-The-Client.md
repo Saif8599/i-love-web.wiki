@@ -24,6 +24,7 @@ HTML prototype is live via GitHub te zien: [Webinar Page](https://saif8599.githu
 27-9-2024 : 
 Code reviews geven aan 3 andere groepen. 
 
+# Week 2
 issues gegeven:
 https://github.com/julesbruins/the-client-website/issues/2#issuecomment-2378852689
 https://github.com/ambersr/the-client-website/issues/4#event-14428863776
