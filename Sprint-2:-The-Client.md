@@ -79,6 +79,6 @@ Geleerd:
 * Hoe je met CSS Grid efficiënter layouts kunt maken.
 * Met grid-template-columns en grid-template-rows creëer je gebieden. Met grid-template-columns: repeat(8, 1fr); maak je 8 gelijke kolommen en met grid-template-rows: repeat(6, 1fr); 6 gelijke rijen. Dit zorgt voor een flexibel en responsive grid.
 
-Items positioneer je met grid-column en grid-row. Bijvoorbeeld, grid-column: 1/9; en grid-row: 1/3; plaatsen een element over de volle breedte (kolom 1 tot 9) en over twee rijen (rij 1 tot 3), wat controle biedt zonder absolute positionering of floats.
+* Items positioneer je met grid-column en grid-row. Bijvoorbeeld, grid-column: 1/9; en grid-row: 1/3; plaatsen een element over de volle breedte (kolom 1 tot 9) en over twee rijen (rij 1 tot 3), wat controle biedt zonder absolute positionering of floats.
 
 ## 2-10-2024: 
