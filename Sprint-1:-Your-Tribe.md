@@ -1,4 +1,4 @@
-Welcome to the i-love-web wiki!
+Sprint 1: Your Tribe
 
 9-9-2024 :
 We hebben vandaag groepjes gemaakt om een squad page te maken. we hebben een miro bord gemaakt met fotos waar we inspiratie kunnen uithalen. ook hebben we een breakdown schets gemaakt. 
