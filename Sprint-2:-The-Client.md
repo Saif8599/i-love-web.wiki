@@ -43,7 +43,7 @@ Geleerd:
 ## 27-9-2024: 
 **Code reviews geven en ontvangen**
 
-Vandaag heb ik code reviews gegeven aan drie andere groepen. Het was interessant om te zien hoe zij hun werk hadden aangepakt en om constructieve feedback te geven. Ik heb ook zelf feedback ontvangen en enkele issues gesloten.
+Vandaag heb ik code reviews gegeven aan drie andere groepen. Het was interessant om te zien hoe zij hun werk hadden aangepakt en om feedback te geven. Ik heb ook zelf feedback ontvangen en enkele issues gesloten.
 
 Links:
 
