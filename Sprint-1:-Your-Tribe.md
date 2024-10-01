@@ -1,5 +1,5 @@
 # Week 1
-6-9-2024: 
+## 6-9-2024: 
 Review van het visitekaartje dat ik heb ontworpen en gecodeerd
 
 Vandaag heb ik het visitekaartje dat ik had gemaakt opnieuw bekeken en feedback verwerkt. Ik heb gecheckt of de lay-out en kleuren goed samenwerkten en of alles duidelijk leesbaar bleef, ook op kleinere schermen. Daarnaast heb ik wat kleine dingen aangepast om het ontwerp strakker te maken. Het ziet er nu professioneler uit en meer zoals ik het had bedoeld.
@@ -10,7 +10,7 @@ Hoe je met Google Fonts snel een uniekere uitstraling aan je tekst geeft.
 SVG-bestanden gebruiken voor scherpe icoontjes op alle schermen.
 
 # Week 2
-9-9-2024: 
+## 9-9-2024: 
 Groepjes gemaakt voor de squad page en een Miro-bord voor inspiratie
 
 Vandaag hebben we teams gevormd voor ons squad page-project. We zijn begonnen met het maken van een Miro-bord vol inspiratie zoals toffe websites en designvoorbeelden. Ook hebben we een simpele schets gemaakt van hoe de squad page eruit zou kunnen zien. CSS-animaties vind ik wel interessant, daar wil ik later nog meer over leren.
@@ -20,7 +20,7 @@ Hoe belangrijk het is om eerst inspiratie te verzamelen voor je een ontwerp maak
 Hoe je een simpele schets gebruikt om een idee visueel te maken.
 Basis van CSS-animaties en waarom ze je site dynamischer maken.
 
-10-9-2024: 
+## 10-9-2024: 
 Eerste keer werken met CSS Grid en grid challenges op CodePen
 
 Vandaag heb ik voor het eerst met CSS Grid gewerkt. We hebben verschillende challenges gedaan op CodePen om de basis onder de knie te krijgen. Met grid-template-columns: repeat(4, 1fr); kun je vier gelijke kolommen maken. Ook hebben we geleerd hoe je ruimte tussen items toevoegt met gap. Het was ook tof om te leren hoe je specifieke elementen target met article:first-child.
@@ -30,7 +30,7 @@ Hoe je snel vier kolommen maakt met grid-template-columns.
 gap gebruiken om ruimte tussen de items toe te voegen.
 Hoe je specifieke items kunt selecteren met pseudo-selectors zoals :first-child.
 
-11-9-2024: 
+## 11-9-2024: 
 Oefenen met responsive design
 
 Vandaag hebben we geoefend met responsive design. Het doel was om de website zowel op laptops als smartphones goed te laten werken. Met media queries zoals @media (min-width: 600px) kun je aangepaste CSS toepassen voor verschillende schermformaten. Deze oefening liet goed zien waarom het belangrijk is dat een website overal goed werkt, ongeacht het apparaat.
@@ -40,7 +40,9 @@ Media queries gebruiken om de website te laten reageren op verschillende schermg
 Waarom je met mobile-first design moet werken bij responsive websites.
 Het belang van een goede gebruikerservaring op zowel kleine als grote schermen.
 
-13-9-2024: Feedback gekregen op het squad page-project
+## 13-9-2024: 
+Feedback gekregen op het squad page-project
+
 Vandaag hebben we feedback gekregen op onze squad page. We hadden wat problemen met het mergen van onze individuele stukken code tot één geheel. Uiteindelijk moesten we het handmatig doen, maar het is gelukt. We kregen complimenten omdat we goed gebruikmaakten van branches, wat een pluspunt is voor onze versiebeheerstrategie.
 
 Geleerd:
@@ -50,7 +52,7 @@ Feedback gebruiken om je werk verder te verbeteren.
 
 # Week 3
 
-16-9-2024: 
+## 16-9-2024: 
 Inverted pyramid of writing, divergeren en convergeren
 
 Vandaag hebben we geleerd over de "inverted pyramid" schrijftechniek, die veel wordt gebruikt in journalistiek. Het idee is dat je begint met het belangrijkste en daarna pas in de details duikt. Ook hebben we geleerd over divergeren en convergeren. Divergeren betekent dat je zo veel mogelijk ideeën bedenkt, terwijl convergeren juist gaat om het kiezen van de beste ideeën.
@@ -60,7 +62,7 @@ Hoe de inverted pyramid techniek helpt om snel de belangrijkste informatie over 
 Wat het verschil is tussen divergeren (veel ideeën bedenken) en convergeren (de beste kiezen).
 Waarom deze technieken handig zijn voor web content en UX design.
 
-17-9-2024: 
+## 17-9-2024: 
 CSS transform en translate
 
 Vandaag hebben we gewerkt met de transform-eigenschap in CSS. Hiermee kun je elementen verplaatsen zonder dat het de normale documentstroom beïnvloedt. Met transform: translate() kun je bijvoorbeeld knoppen of afbeeldingen wat interactiever maken. Ik heb ook een challenge gedaan op [GitHub](https://github.com/fdnd-task/css-challenges/blob/main/docs/CHALLENGES.md), waarbij we met verschillende CSS-animaties werkten.
