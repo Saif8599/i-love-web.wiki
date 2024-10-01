@@ -33,11 +33,9 @@ https://github.com/julia-stevens/the-client-website/issues/5#event-14428822406
 issues ontvangen en geclosed : 
 https://github.com/Saif8599/the-client-website/issues/2
 
-# Week 2
+# Week 3
 30-9-2014 : 
 Wat heb ik vandaag gedaan: opdrachten geoefend met layouts doormiddel van grid. 
 https://github.com/Saif8599/the-client-website/blob/main/docs/flow-layout.md 
 
 wat heb ik geleerd over layout nodes? 
-
-# Week 2
