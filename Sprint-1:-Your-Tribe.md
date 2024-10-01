@@ -1,4 +1,4 @@
-Week 1
+# Week 1
 6-9-2024: Review van het visitekaartje dat ik heb ontworpen en gecodeerd
 Vandaag heb ik het visitekaartje dat ik had gemaakt opnieuw bekeken en feedback verwerkt. Ik heb gecheckt of de lay-out en kleuren goed samenwerkten en of alles duidelijk leesbaar bleef, ook op kleinere schermen. Daarnaast heb ik wat kleine dingen aangepast om het ontwerp strakker te maken. Het ziet er nu professioneler uit en meer zoals ik het had bedoeld.
 
@@ -6,7 +6,8 @@ Geleerd:
 Hoe witruimte zorgt voor een overzichtelijk design.
 Hoe je met Google Fonts snel een uniekere uitstraling aan je tekst geeft.
 SVG-bestanden gebruiken voor scherpe icoontjes op alle schermen.
-Week 2
+
+# Week 2
 9-9-2024: Groepjes gemaakt voor de squad page en een Miro-bord voor inspiratie
 Vandaag hebben we teams gevormd voor ons squad page-project. We zijn begonnen met het maken van een Miro-bord vol inspiratie zoals toffe websites en designvoorbeelden. Ook hebben we een simpele schets gemaakt van hoe de squad page eruit zou kunnen zien. CSS-animaties vind ik wel interessant, daar wil ik later nog meer over leren.
 
@@ -35,7 +36,8 @@ Geleerd:
 Het belang van goed versiebeheer met branches.
 Hoe je handmatig kunt mergen als git niet werkt zoals je wilt.
 Feedback gebruiken om je werk verder te verbeteren.
-Week 3
+
+# Week 3
 16-9-2024: Inverted pyramid of writing, divergeren en convergeren
 Vandaag hebben we geleerd over de "inverted pyramid" schrijftechniek, die veel wordt gebruikt in journalistiek. Het idee is dat je begint met het belangrijkste en daarna pas in de details duikt. Ook hebben we geleerd over divergeren en convergeren. Divergeren betekent dat je zo veel mogelijk ideeën bedenkt, terwijl convergeren juist gaat om het kiezen van de beste ideeën.
 
