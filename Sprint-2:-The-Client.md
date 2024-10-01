@@ -65,23 +65,15 @@ Vandaag heb ik opdrachten geoefend met layouts door gebruik te maken van CSS Gri
 
 Links:
 
-[Layout 1](https://github.com/Saif8599/layout-in-css/issues/1)
-
-[Layout 2](https://github.com/Saif8599/layout-in-css/issues/2)
-
-[Layout 3](https://github.com/Saif8599/layout-in-css/issues/3)
-
-[Layout 4](https://github.com/Saif8599/layout-in-css/issues/4)
-
-[Layout 5](https://github.com/Saif8599/layout-in-css/issues/5)
-
-[Layout 6](https://github.com/Saif8599/layout-in-css/issues/6)
-
-[Layout 7](https://github.com/Saif8599/layout-in-css/issues/7)
-
-[Layout 8](https://github.com/Saif8599/layout-in-css/issues/8)
-
-[Layout 9](https://github.com/Saif8599/layout-in-css/issues/9)
+* [Layout 1](https://github.com/Saif8599/layout-in-css/issues/1)
+* [Layout 2](https://github.com/Saif8599/layout-in-css/issues/2)
+* [Layout 3](https://github.com/Saif8599/layout-in-css/issues/3)
+* [Layout 4](https://github.com/Saif8599/layout-in-css/issues/4)
+* [Layout 5](https://github.com/Saif8599/layout-in-css/issues/5)
+* [Layout 6](https://github.com/Saif8599/layout-in-css/issues/6)
+* [Layout 7](https://github.com/Saif8599/layout-in-css/issues/7)
+* [Layout 8](https://github.com/Saif8599/layout-in-css/issues/8)
+* [Layout 9](https://github.com/Saif8599/layout-in-css/issues/9)
 
 Geleerd:
 * Hoe je met CSS Grid efficiënter layouts kunt maken.
