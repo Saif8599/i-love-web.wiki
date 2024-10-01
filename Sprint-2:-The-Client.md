@@ -33,7 +33,7 @@ Vandaag ben ik bezig geweest met het omzetten van het prototype naar HTML. Ik he
 Links:
 
 [Issues](https://github.com/Saif8599/the-client-website/issues/1)
-Webinar Page
+Prototype naar HTML
 
 Geleerd:
 * Hoe belangrijk het is om gedetailleerd je voortgang vast te leggen in issues en commits.
