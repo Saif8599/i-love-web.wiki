@@ -38,7 +38,6 @@ Webinar Page
 Geleerd:
 * Hoe belangrijk het is om gedetailleerd je voortgang vast te leggen in issues en commits.
 * Het proces van het omzetten van een prototype naar werkende HTML.
-* Hoe je live gaat met een GitHub Pages-project.
 
 ## 27-9-2024: 
 **Code reviews geven en ontvangen**
