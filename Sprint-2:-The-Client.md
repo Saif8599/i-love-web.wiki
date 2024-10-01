@@ -27,12 +27,14 @@ Geleerd:
 
 ## 26-9-2024: 
 **Prototype omzetten naar HTML**
+
 Vandaag ben ik bezig geweest met het omzetten van het prototype naar HTML. Ik heb alle taken voltooid en gedetailleerd vastgelegd in de issues. De voortgang en de voltooide taken zijn ook terug te zien in de commits.
 
 Links:
 
 [Issues](https://github.com/Saif8599/the-client-website/issues/1)
 Webinar Page
+
 Geleerd:
 * Hoe belangrijk het is om gedetailleerd je voortgang vast te leggen in issues en commits.
 * Het proces van het omzetten van een prototype naar werkende HTML.
@@ -40,6 +42,7 @@ Geleerd:
 
 ## 27-9-2024: 
 **Code reviews geven en ontvangen**
+
 Vandaag heb ik code reviews gegeven aan drie andere groepen. Het was interessant om te zien hoe zij hun werk hadden aangepakt en om constructieve feedback te geven. Ik heb ook zelf feedback ontvangen en enkele issues gesloten.
 
 Links:
@@ -57,6 +60,7 @@ Geleerd:
 # Week 2
 ## 30-9-2024: 
 **Layout oefenen met CSS Grid**
+
 Vandaag heb ik opdrachten geoefend met layouts door gebruik te maken van CSS Grid. Dit gaf me meer inzicht in hoe je complexe layouts kunt creëren zonder gedoe met floats of flexbox.
 
 Links:
