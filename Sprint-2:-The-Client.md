@@ -1,43 +1,69 @@
 # Week 1
-23-9-2024 : 
-- Wat heb je vandaag gedaan?
+## 23-9-2024: 
+**Kennisgemaakt met de opdrachtgever**
 
-Vandaag hebben we kennisgemaakt met de opdrachtgever voor onze komende project.
+Vandaag hebben we kennisgemaakt met de opdrachtgever voor ons nieuwe project. Dit gaf ons een goed beeld van wat er van ons verwacht wordt en wat de doelen zijn. We hebben ook een briefing en debriefing gemaakt, waarin we alles wat we gehoord hebben samenvatten en analyseren.
 
-- Noem drie dingen die je vandaag hebt geleerd.
+Geleerd:
+* Hoe je een debriefing schrijft.
+* Wat de belangrijkste verwachtingen van de opdrachtgever zijn.
+* Het belang van heldere communicatie in projectmanagement.
 
-We hebben ook een briefing en debriefing gemaakt.
+Leervragen:
+* Hoe kan ik een efficiënte workflow opzetten om aan de verwachtingen van de opdrachtgever te voldoen?
+* Wat zijn de beste technieken om feedback van de opdrachtgever om te zetten in concrete verbeteringen?
 
-Hoe je een debriefing schrijft : 
 [Debreifing.pdf](https://github.com/user-attachments/files/17117656/Debreifing.pdf)
 
-- Formuleer twee leervragen over wat je deze week wil leren.
+## 25-9-2024: 
+**Wireframes en wireflows maken**
 
-25-9-2024 : 
-Vandaag heb ik geleerd hoe ik een wireframe en wireflow moet maken. eerst begon ik met een sitemap te maken. dit is voor een duidelijke overzicht.
-met een wireframe kan je snel zien hoe een pagina uit moeten zien en met ene wireflow toon je aantal schermen en interacties.
-ook heb ik een gedetaileerde lowfi geschets, dit vind ik prettiger.
+Vandaag heb ik geleerd hoe ik een wireframe en wireflow maak. Ik begon met een sitemap om een duidelijk overzicht van de pagina's te krijgen. Met een wireframe kun je snel zien hoe een pagina eruit moet zien, en met een wireflow toon je meerdere schermen en de interacties ertussen. Ik vond het prettig om een gedetailleerde low-fi schets te maken, omdat dat visueel duidelijker is.
 
-26-9-2024 : 
-Vandaag ben ik aan de slag gegaan met de opdracht om een prototype naar HTML om te zetten. Ik heb alle taken voltooid en deze gedetailleerd opgeschreven in de issues (https://github.com/Saif8599/the-client-website/issues/1). Daarnaast zijn de voortgang en de voltooide taken ook terug te vinden in de commits.
+Geleerd:
+* Hoe een wireframe helpt bij het visualiseren van een website.
+* Een wireflow maakt interacties tussen pagina’s inzichtelijk.
+* Een sitemap geeft een goed overzicht van de structuur van een site.
 
-HTML prototype is live via GitHub te zien: [Webinar Page](https://saif8599.github.io/the-client-website/pages/all-webinars.html)
+## 26-9-2024: 
+**Prototype omzetten naar HTML**
+Vandaag ben ik bezig geweest met het omzetten van het prototype naar HTML. Ik heb alle taken voltooid en gedetailleerd vastgelegd in de issues. De voortgang en de voltooide taken zijn ook terug te zien in de commits.
 
+Links:
 
-27-9-2024 : 
-Code reviews geven aan 3 andere groepen. 
+[Issues](https://github.com/Saif8599/the-client-website/issues/1)
+Webinar Page
+Geleerd:
+* Hoe belangrijk het is om gedetailleerd je voortgang vast te leggen in issues en commits.
+* Het proces van het omzetten van een prototype naar werkende HTML.
+* Hoe je live gaat met een GitHub Pages-project.
 
-issues gegeven:
-https://github.com/julesbruins/the-client-website/issues/2#issuecomment-2378852689
-https://github.com/ambersr/the-client-website/issues/4#event-14428863776
-https://github.com/julia-stevens/the-client-website/issues/5#event-14428822406
+## 27-9-2024: 
+**Code reviews geven en ontvangen**
+Vandaag heb ik code reviews gegeven aan drie andere groepen. Het was interessant om te zien hoe zij hun werk hadden aangepakt en om constructieve feedback te geven. Ik heb ook zelf feedback ontvangen en enkele issues gesloten.
 
-issues ontvangen en geclosed : 
-https://github.com/Saif8599/the-client-website/issues/2
+Links:
+
+* [Gegeven review 1](https://github.com/julesbruins/the-client-website/issues/2#issuecomment-2378852689)
+* [Gegeven review 2](https://github.com/ambersr/the-client-website/issues/4#event-14428863776)
+* [Gegeven review 3](https://github.com/julia-stevens/the-client-website/issues/5#event-14428822406)
+* [Ontvangen en gesloten issue](https://github.com/Saif8599/the-client-website/issues/2)
+
+Geleerd:
+* Hoe belangrijk feedback van anderen is om je eigen werk te verbeteren.
+* Hoe je duidelijke en constructieve feedback geeft.
+* Hoe je efficiënt omgaat met ontvangen issues en deze oplost.
 
 # Week 2
-30-9-2014 : 
-Wat heb ik vandaag gedaan: opdrachten geoefend met layouts doormiddel van grid. 
-https://github.com/Saif8599/the-client-website/blob/main/docs/flow-layout.md 
+## 30-9-2024: 
+**Layout oefenen met CSS Grid**
+Vandaag heb ik opdrachten geoefend met layouts door gebruik te maken van CSS Grid. Dit gaf me meer inzicht in hoe je complexe layouts kunt creëren zonder gedoe met floats of flexbox.
 
-wat heb ik geleerd over layout nodes? 
+Links:
+
+[Flow Layout Oefeningen](https://github.com/Saif8599/the-client-website/blob/main/docs/flow-layout.md)
+
+Geleerd:
+* Hoe je met CSS Grid efficiënter layouts kunt maken.
+* Hoe je met grid-template-columns en grid-template-rows verschillende gebieden creëert.
+* Hoe je gebruik maakt van gap voor betere spatiëring tussen grid-items.
