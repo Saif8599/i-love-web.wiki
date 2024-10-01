@@ -2,7 +2,7 @@
 ## 23-9-2024: 
 **Kennisgemaakt met de opdrachtgever**
 
-Vandaag hebben we kennisgemaakt met de opdrachtgever voor ons nieuwe project. Dit gaf ons een goed beeld van wat er van ons verwacht wordt en wat de doelen zijn. We hebben ook een briefing en debriefing gemaakt, waarin we alles wat we gehoord hebben samenvatten en analyseren.
+Vandaag hebben we kennisgemaakt met de opdrachtgever voor ons nieuwe project. Het was interessant om te horen dat de opdrachtgever nog niet precies weet hoe het eindproduct eruit moet zien, maar wel duidelijk is wat het platform moet worden. Dit geeft ons de ruimte om creatief aan de slag te gaan met het ontwerp en de functionaliteit. We hebben ook een briefing en debriefing gemaakt, waarin we de belangrijkste punten van het gesprek samenvatten en analyseren.
 
 Geleerd:
 * Hoe je een debriefing schrijft.
