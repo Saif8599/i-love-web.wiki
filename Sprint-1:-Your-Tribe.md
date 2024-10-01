@@ -1,7 +1,8 @@
 Sprint 1: Your Tribe
-# 1
-## 2
-### 3
+
+# Week 1
+
+# Week 2
 9-9-2024 :
 We hebben vandaag groepjes gemaakt om een squad page te maken. we hebben een miro bord gemaakt met fotos waar we inspiratie kunnen uithalen. ook hebben we een breakdown schets gemaakt. 
 Css animaties vind ik interessant om te leren.
@@ -19,6 +20,7 @@ doormiddel @media min/max-width: 600px kun je de css activeren.
 13-9-2024 : 
 We hebben reviews gekregen over onze squad page project. we liepen vandaag vast met het mergen tot 1 product. helaas is het nog niet gelukt dus hebben we het handmatig samengesteld. we hadden wel complimenten gekregen dat we met branches werken.
 
+# Week 3
 16-9-2024 : 
 inverted pyramid of writing.
 divergeren en convergeren
