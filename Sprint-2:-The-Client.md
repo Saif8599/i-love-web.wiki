@@ -71,4 +71,4 @@ Geleerd:
 * Hoe je met CSS Grid efficiënter layouts kunt maken.
 * Hoe je met grid-template-columns en grid-template-rows verschillende gebieden creëert.
 
-## ..-9-2024: 
+## 2-10-2024: 
