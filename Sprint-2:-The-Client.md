@@ -70,4 +70,5 @@ Links:
 Geleerd:
 * Hoe je met CSS Grid efficiënter layouts kunt maken.
 * Hoe je met grid-template-columns en grid-template-rows verschillende gebieden creëert.
-* Hoe je gebruik maakt van gap voor betere spatiëring tussen grid-items.
+
+## ..-9-2024: 
