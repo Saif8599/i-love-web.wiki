@@ -3,11 +3,16 @@ Sprint 2: The Client
 # Week 1
 23-9-2024 : 
 - Wat heb je vandaag gedaan?
+
 Vandaag hebben we kennisgemaakt met de opdrachtgever voor onze komende project.
+
 - Noem drie dingen die je vandaag hebt geleerd.
+
 We hebben ook een briefing en debriefing gemaakt.
+
 Hoe je een debriefing schrijft : 
 [Debreifing.pdf](https://github.com/user-attachments/files/17117656/Debreifing.pdf)
+
 - Formuleer twee leervragen over wat je deze week wil leren.
 
 25-9-2024 : 
