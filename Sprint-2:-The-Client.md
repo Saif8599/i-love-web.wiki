@@ -29,7 +29,6 @@ HTML prototype is live via GitHub te zien: [Webinar Page](https://saif8599.githu
 27-9-2024 : 
 Code reviews geven aan 3 andere groepen. 
 
-# Week 2
 issues gegeven:
 https://github.com/julesbruins/the-client-website/issues/2#issuecomment-2378852689
 https://github.com/ambersr/the-client-website/issues/4#event-14428863776
@@ -38,7 +37,7 @@ https://github.com/julia-stevens/the-client-website/issues/5#event-14428822406
 issues ontvangen en geclosed : 
 https://github.com/Saif8599/the-client-website/issues/2
 
-# Week 3
+# Week 2
 30-9-2014 : 
 Wat heb ik vandaag gedaan: opdrachten geoefend met layouts doormiddel van grid. 
 https://github.com/Saif8599/the-client-website/blob/main/docs/flow-layout.md 
