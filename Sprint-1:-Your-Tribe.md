@@ -5,9 +5,9 @@ Review van het visitekaartje dat ik heb ontworpen en gecodeerd
 Vandaag heb ik het visitekaartje dat ik had gemaakt opnieuw bekeken en feedback verwerkt. Ik heb gecheckt of de lay-out en kleuren goed samenwerkten en of alles duidelijk leesbaar bleef, ook op kleinere schermen. Daarnaast heb ik wat kleine dingen aangepast om het ontwerp strakker te maken. Het ziet er nu professioneler uit en meer zoals ik het had bedoeld.
 
 Geleerd:
-Hoe witruimte zorgt voor een overzichtelijk design.
-Hoe je met Google Fonts snel een uniekere uitstraling aan je tekst geeft.
-SVG-bestanden gebruiken voor scherpe icoontjes op alle schermen.
+* Hoe witruimte zorgt voor een overzichtelijk design.
+* Hoe je met Google Fonts snel een uniekere uitstraling aan je tekst geeft.
+* SVG-bestanden gebruiken voor scherpe icoontjes op alle schermen.
 
 # Week 2
 ## 9-9-2024: 
