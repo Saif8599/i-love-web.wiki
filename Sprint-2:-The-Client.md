@@ -72,6 +72,11 @@ Geleerd:
 
 Vandaag heb ik opdrachten geoefend met layouts door gebruik te maken van CSS Grid. Deze oefeningen hielpen me om beter inzicht te krijgen in hoe je complexe layouts kunt creëren. Ik heb de 9 layout-opdrachten die ik heb gemaakt in aparte issues op GitHub gezet om het overzichtelijk te houden.
 
+Soorten layouts :
+
+![image](https://github.com/user-attachments/assets/7a3e06ff-4b70-4957-9d55-83edb471de78)
+
+
 Links:
 
 * [Layout 1](https://github.com/Saif8599/layout-in-css/issues/1)
