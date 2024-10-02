@@ -20,6 +20,15 @@ Leervragen:
 
 Vandaag heb ik geleerd hoe ik een wireframe en wireflow maak. Ik begon met een sitemap om een duidelijk overzicht van de pagina's te krijgen. Met een wireframe kun je snel zien hoe een pagina eruit moet zien, en met een wireflow toon je meerdere schermen en de interacties ertussen. Ik vond het prettig om een gedetailleerde low-fi schets te maken, omdat dat visueel duidelijker is.
 
+Wireflow : 
+
+![image](https://github.com/user-attachments/assets/7f7883ff-2d21-4743-a7c6-07b4c4e2c2c1)
+
+Sitemap : 
+
+![image](https://github.com/user-attachments/assets/4f069a66-5b18-4342-9e4e-b3b83497bd8f)
+
+
 Geleerd:
 * Hoe een wireframe helpt bij het visualiseren van een website.
 * Een wireflow maakt interacties tussen pagina’s inzichtelijk.
