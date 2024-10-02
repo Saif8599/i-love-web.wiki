@@ -3,6 +3,7 @@
 **Review van het visitekaartje**
 
 Vandaag heb ik het visitekaartje dat ik had gemaakt opnieuw bekeken en feedback verwerkt. Ik heb gecheckt of de lay-out en kleuren goed samenwerkten en of alles duidelijk leesbaar bleef, ook op kleinere schermen. Daarnaast heb ik wat kleine dingen aangepast om het ontwerp strakker te maken. Het ziet er nu professioneler uit en meer zoals ik het had bedoeld.
+![image](https://github.com/user-attachments/assets/f3063ca8-d1bb-4849-b69c-38c6055f3596)
 
 Geleerd:
 * Hoe witruimte zorgt voor een overzichtelijk design.
