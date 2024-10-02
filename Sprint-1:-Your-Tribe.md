@@ -55,6 +55,9 @@ Geleerd:
 
 Vandaag hebben we geoefend met responsive design. Het doel was om de website zowel op laptops als smartphones goed te laten werken. Met media queries zoals @media (min-width: 600px) kun je aangepaste CSS toepassen voor verschillende schermformaten. Deze oefening liet goed zien waarom het belangrijk is dat een website overal goed werkt, ongeacht het apparaat.
 
+![image](https://github.com/user-attachments/assets/49aceb24-5f40-4b3d-968c-8800760244bc)
+
+
 Geleerd:
 * Media queries gebruiken om de website te laten reageren op verschillende schermgroottes.
 * Waarom je met mobile-first design moet werken bij responsive websites.
