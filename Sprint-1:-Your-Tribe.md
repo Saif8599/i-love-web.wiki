@@ -68,6 +68,11 @@ Geleerd:
 
 Vandaag hebben we feedback gekregen op onze squad page. We hadden wat problemen met het mergen van onze individuele stukken code tot één geheel. Uiteindelijk moesten we het handmatig doen, maar het is gelukt. We kregen ook complimenten omdat we goed gebruikmaakten van branches.
 
+Commints :
+
+![image](https://github.com/user-attachments/assets/4e5238c4-abb3-430f-8935-e43af35fd8a0)
+
+
 Geleerd:
 * Het belang van goed versiebeheer met branches.
 * Hoe je handmatig kunt mergen als git niet werkt zoals je wilt.
