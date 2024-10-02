@@ -24,8 +24,11 @@ Miro bord :
 Schetsen : 
 
 ![image](https://github.com/user-attachments/assets/fca68a84-a6bf-49da-8ea3-e16df67018c2)
+
 ![image](https://github.com/user-attachments/assets/d8f5268b-fcf5-4532-9e3c-4a2251c100ee)
+
 ![image](https://github.com/user-attachments/assets/47e101ac-2971-414f-a3bf-22dc023a4910)
+
 ![image](https://github.com/user-attachments/assets/0e2ea50f-73dc-4d62-b01f-fc637153486c)
 
 
