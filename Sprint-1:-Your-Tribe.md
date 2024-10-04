@@ -101,3 +101,5 @@ Geleerd:
 * Dat subtiele bewegingen in CSS echt verschil kunnen maken voor de gebruikerservaring.
 
 ## 4-10-2024: 
+**Code revieuw 9 basis layouts**
+review van de 9 basic layouts
