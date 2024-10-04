@@ -105,4 +105,5 @@ Geleerd:
 review van de 9 basic layouts en 2 revieuws gegeven over layout in css.
 
 https://github.com/julesbruins/the-client-website/issues/17
+
 https://github.com/irisvw/the-client-website/issues/19
