@@ -107,3 +107,26 @@ review van de 9 basic layouts en 2 revieuws gegeven over layout in css.
 https://github.com/julesbruins/the-client-website/issues/17
 
 https://github.com/irisvw/the-client-website/issues/19
+
+## 8-10-2024: 
+**JSChallenges**
+
+I-love-web-site opdracht: Maak een lelijke website. Maak een website die lelijk is. Doe het met opzet. Breek regels. Bevrijd jezelf…
+ 
+Wil je eerst wat context? 
+- https://luckysoap.com/statements/handmadeweb.html
+- https://pluralistic.net/2023/01/21/potemkin-ai/#hey-guys
+- https://www.rollingstone.com/culture/culture-commentary/internet-future-about-to-get-weird-1234938403/
+
+Inspiratie:
+- https://gossipsweb.net/
+- https://thehtml.review/03/
+- https://taper.badquar.to/
+- https://theuselessweb.com/
+- https://anthology.rhizome.org/
+- https://mmm.page/explore
+- https://oneterabyteofkilobyteage.tumblr.com/
+- https://motherfuckingwebsite.com/
+- https://www.are.na/lucy-pham/channels
+- https://www.are.na/polina-lobanova/channels
+- https://www.are.na/kristoffer-tjalve/channels
