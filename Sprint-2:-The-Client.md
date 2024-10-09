@@ -130,3 +130,5 @@ Inspiratie:
 
 ## 9-10-2024: 
 **Readme bijwerken**
+
+Hoe maak ik een readme zo duidelijk mogelijk?
