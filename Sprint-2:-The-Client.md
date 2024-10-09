@@ -105,6 +105,8 @@ https://github.com/julesbruins/the-client-website/issues/17
 
 https://github.com/irisvw/the-client-website/issues/19
 
+# Week 3
+
 ## 8-10-2024: 
 **JSChallenges**
 
