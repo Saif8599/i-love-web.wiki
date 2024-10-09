@@ -131,4 +131,10 @@ Inspiratie:
 ## 9-10-2024: 
 **Readme bijwerken**
 
-Hoe maak ik een readme zo duidelijk mogelijk?
+Vandaag hebben we de checkout wrap-up gehad. Het doel is om een README zo te schrijven dat iemand zonder technische achtergrond het project goed kan begrijpen. We hebben gekeken naar de belangrijke onderdelen zoals een beschrijving, gebruiksvoorbeelden, en documentatie van de functionaliteiten.
+
+3 Leervragen over de stof van vandaag:
+
+Hoe kan ik technische termen in een README beter vertalen naar eenvoudige taal voor niet-technische lezers?
+Wat is de juiste balans tussen te veel en te weinig informatie in een README?
+Hoe zorg ik ervoor dat de structuur van de README logisch en makkelijk te volgen is voor nieuwe gebruikers?
