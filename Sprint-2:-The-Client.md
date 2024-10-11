@@ -148,4 +148,15 @@ Een kleine meeting gehad waar we onze resultaten laten zien aan de opdrachtgever
 ## 11-10-2024: 
 **Retrospect sprint 2**
 
-Vandaag hebben we voor een opdracht 5 fases van dlc opgeschreven met alle standaarden. Daarna moeten we op basis van onze eigen learning journal een tijdlijm wat we allemaal hebben gebruikt, staps gewijst. 
+Vandaag hebben we voor een opdracht 5 fases van dlc opgeschreven met alle standaarden. Daarna moeten we op basis van onze eigen learning journal een tijdlijn wat we allemaal hebben gebruikt, staps gewijst. 
+
+![Afbeelding van WhatsApp op 2024-10-11 om 11 25 20_fe210687](https://github.com/user-attachments/assets/55256071-8984-4e4a-8250-b72fa4948160)
+
+![Afbeelding van WhatsApp op 2024-10-11 om 11 25 20_cac22dc0](https://github.com/user-attachments/assets/f59aff78-3a4f-4094-9902-2ff4aa2dca9b)
+
+
+
+
+
+
+
