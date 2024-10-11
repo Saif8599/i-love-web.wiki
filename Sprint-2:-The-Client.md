@@ -143,12 +143,12 @@ Vandaag hebben we de checkout wrap-up gehad. Het doel is om een README zo te sch
 ## 10-10-2024: 
 **Sprint review opdrachtgever**
 
-Een kleine meeting gehad waar we onze resultaten laten zien aan de opdrachtgever. 
+Vandaag hebben we een kleine meeting gehad waarin we onze sprintresultaten aan de opdrachtgever presenteerden. Het was een goede kans om feedback te krijgen op ons werk. De opdrachtgever gaf ons duidelijk aan dat ze tevreden is met de startdesign. 
 
 ## 11-10-2024: 
 **Retrospect sprint 2**
 
-Vandaag hebben we voor een opdracht 5 fases van dlc opgeschreven met alle standaarden. Daarna moeten we op basis van onze eigen learning journal een tijdlijn wat we allemaal hebben gebruikt, staps gewijst. 
+Vandaag hebben we een opdracht voltooid waarin we de 5 fases van de Development Life Cycle (DLC) hebben opgeschreven, inclusief alle standaarden die daarbij horen. Vervolgens hebben we, op basis van ons eigen learning journal, een tijdlijn gemaakt waarin we stap voor stap beschreven wat we tijdens het project hebben gebruikt.
 
 ![Afbeelding van WhatsApp op 2024-10-11 om 11 25 20_fe210687](https://github.com/user-attachments/assets/55256071-8984-4e4a-8250-b72fa4948160)
 
