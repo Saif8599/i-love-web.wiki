@@ -139,3 +139,13 @@ Vandaag hebben we de checkout wrap-up gehad. Het doel is om een README zo te sch
 
 * Hoe kan ik technische termen in een README beter vertalen naar eenvoudige taal voor niet-technische lezers?
 * Wat is de juiste balans tussen te veel en te weinig informatie in een README?
+
+## 10-10-2024: 
+**Sprint review opdrachtgever**
+
+Een kleine meeting gehad waar we onze resultaten laten zien aan de opdrachtgever. 
+
+## 11-10-2024: 
+**Retrospect sprint 2**
+
+Vandaag hebben we voor een opdracht 5 fases van dlc opgeschreven met alle standaarden. Daarna moeten we op basis van onze eigen learning journal een tijdlijm wat we allemaal hebben gebruikt, staps gewijst. 
