@@ -2,5 +2,6 @@
 ## 14-10-2024: 
 **WCAG Audit**
 
-Het web moet toegankelijk zijn voor elk gebruiker.
-Voorbereiden voor een kleine presentatie op woensdag.
+Vandaag heb ik de website van CZ gecontroleerd op WCAG (Web Content Accessibility Guidelines) en een score van 88 behaald. Tijdens deze audit heb ik verschillende aspecten gevonden en daarbij oplossingen bedacht voor hoe deze verbeterd kunnen worden in de code.
+
+https://github.com/Saif8599/wcag-audit/wiki/WCAG-Audit
