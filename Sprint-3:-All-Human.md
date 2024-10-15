@@ -6,6 +6,6 @@ Vandaag heb ik de website van [Cz](Cz.nl) gecontroleerd op WCAG (Web Content Acc
 
 Wat ik nog moet doen voor de wcag audit presentatie van woensdag : 
 
-Lighthouse test goedgekeurde en afgekeurde audits documenteren.
+1. Lighthouse test goedgekeurde en afgekeurde audits documenteren.
 
-Handmatig testen met Keyboard, Screen reader en Interactive elements & Headings and landmarks.
+2. Handmatig testen met Keyboard, Screen reader en Interactive elements & Headings and landmarks.
