@@ -21,5 +21,4 @@ Daarna ben ik begonnen met de leertaak Accessible Website. Hierbij heb ik versch
 
 Labels voor invoervelden: Door een label-tag rondom een invoerveld te gebruiken, wordt het hele klikbare gebied vergroot, wat de toegankelijkheid voor gebruikers verbetert.
 
-
 Geavanceerde popups: Door het gebruik van het popover-attribuut in HTML kun je elementen zoals modals laten verschijnen. Met popovertarget kun je het specifieke element targeten en met popovertargetaction kun je bepalen wanneer het wordt weergegeven of verborgen.
