@@ -13,11 +13,11 @@ Wat ik nog moet doen voor de wcag audit presentatie van woensdag :
 ## 16-10-2024: 
 **User Experience van HTML**
 
-Vandaag heb ik mijn WCAG Audit gepresenteerd en feedback erop gekregen op portflow. 
+Vandaag heb ik mijn WCAG Audit gepresenteerd en feedback ontvangen op Portflow.
 
 ![image](https://github.com/user-attachments/assets/4cb0d617-9df3-42e8-90cd-0fcf98bfcd92)
 
-Daarna ben ik begonnen met de leertaak Accessible Website. hier heb ik geoefend met verschillende soorten attributen, Labels voor invoervelden en geavanceerde popups
+Daarna ben ik begonnen met de leertaak Accessible Website. Hierbij heb ik verschillende aspecten van toegankelijkheid geoefend, zoals:
 
-Labels voor invoer velden: als je een label tag om je input doet dan geeft het meer ruimte om het klikbaar te maken.
-Geavanceerde popups: Met popover in je element kan je het laten poppen net een module, met popovertarget target je de id en met popovertargetaction kan je het hiden
+Labels voor invoervelden: Door een label-tag rondom een invoerveld te gebruiken, wordt het hele klikbare gebied vergroot, wat de toegankelijkheid voor gebruikers verbetert.
+Geavanceerde popups: Door het gebruik van het popover-attribuut in HTML kun je elementen zoals modals laten verschijnen. Met popovertarget kun je het specifieke element targeten en met popovertargetaction kun je bepalen wanneer het wordt weergegeven of verborgen.
