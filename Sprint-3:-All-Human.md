@@ -19,3 +19,5 @@ Vandaag heb ik mijn WCAG Audit gepresenteerd en feedback erop gekregen op portfl
 
 Daarna ben ik begonnen met de leertaak Accessible Website. hier heb ik geoefend met verschillende soorten attributen, Labels voor invoervelden en geavanceerde popups
 
+Labels voor invoer velden: als je een label tag om je input doet dan geeft het meer ruimte om het klikbaar te maken.
+Geavanceerde popups: Met popover in je element kan je het laten poppen net een module, met popovertarget target je de id en met popovertargetaction kan je het hiden
