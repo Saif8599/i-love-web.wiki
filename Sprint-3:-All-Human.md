@@ -9,3 +9,13 @@ Wat ik nog moet doen voor de wcag audit presentatie van woensdag :
 1. Lighthouse test goedgekeurde en afgekeurde audits documenteren.
 
 2. Handmatig testen met Keyboard, Screen reader en Interactive elements & Headings and landmarks.
+
+## 16-10-2024: 
+**User Experience van HTML**
+
+Vandaag heb ik mijn WCAG Audit gepresenteerd en feedback erop gekregen op portflow. 
+
+![image](https://github.com/user-attachments/assets/4cb0d617-9df3-42e8-90cd-0fcf98bfcd92)
+
+Daarna ben ik begonnen met de leertaak Accessible Website. hier heb ik geoefend met verschillende soorten attributen, Labels voor invoervelden en geavanceerde popups
+
