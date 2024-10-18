@@ -38,10 +38,15 @@ Vandaag heb ik code reviews gegeven aan 4 personen. Vandaag was het testen op ee
 Ook heb ik feedback ontvangen.
 
 Links:
+
 [Gegeven review 1](https://github.com/Robinwouterson/all-human-accessible-website/issues/4)
+
 [Gegeven review 2](https://github.com/Karima002/all-human-accessible-websites-/issues/2)
+
 [Gegeven review 3](https://github.com/FatimaZelay/the-client-website/issues/12)
+
 [Gegeven review 4](https://github.com/DeBosOs/the-client-website/issues/19)
 
 [Ontvangen review](https://github.com/Saif8599/all-human-accessible-website/issues/7)
+
 [Ontvangen review](https://github.com/Saif8599/all-human-accessible-website/issues/8)
