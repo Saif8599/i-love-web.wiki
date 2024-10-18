@@ -22,3 +22,26 @@ Daarna ben ik begonnen met de leertaak Accessible Website. Hierbij heb ik versch
 Labels voor invoervelden: Door een label-tag rondom een invoerveld te gebruiken, wordt het hele klikbare gebied vergroot, wat de toegankelijkheid voor gebruikers verbetert.
 
 Geavanceerde popups: Door het gebruik van het popover-attribuut in HTML kun je elementen zoals modals laten verschijnen. Met popovertarget kun je het specifieke element targeten en met popovertargetaction kun je bepalen wanneer het wordt weergegeven of verborgen.
+
+## 18-10-2024: 
+**Code/Design Review Toegankelijkheid**
+
+Vandaag heb ik code reviews gegeven aan 4 personen. Vandaag was het testen op een Accessible Website. Hier ze je de [checklist](https://github.com/Saif8599/all-human-accessible-website/blob/main/docs/code-design-review-toegankelijkheid.md) + 6 extra punten.
+
+1. Kleur contrast
+2. met tab site testen
+3. screen reader test
+4. language attribute erbij
+5. ARIA roles checken
+6. lijst-items in `<ul>`
+
+Ook heb ik feedback ontvangen.
+
+Links:
+[Gegeven review 1](https://github.com/Robinwouterson/all-human-accessible-website/issues/4)
+[Gegeven review 2](https://github.com/Karima002/all-human-accessible-websites-/issues/2)
+[Gegeven review 3](https://github.com/FatimaZelay/the-client-website/issues/12)
+[Gegeven review 4](https://github.com/DeBosOs/the-client-website/issues/19)
+
+[Ontvangen review](https://github.com/Saif8599/all-human-accessible-website/issues/7)
+[Ontvangen review](https://github.com/Saif8599/all-human-accessible-website/issues/8)
