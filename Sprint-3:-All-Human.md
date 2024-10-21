@@ -53,4 +53,6 @@ Links:
 
 # Week 2
 ## 21-10-2024: 
+**kleur contrast**
 
+Vandaag heb ik een workshop gehad over Kleur en Contrast. Gebruikers kunnen permanente, tijdelijke of situationele beperkingen hebben. hier moeten we rekening mee houden. Ik was voornamelijk bezig met het testen van mij website op kleur en contrast. In de [issue](https://github.com/Saif8599/all-human-accessible-website/issues/10) vind je de resultaten
