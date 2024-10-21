@@ -50,3 +50,7 @@ Links:
 [Ontvangen review](https://github.com/Saif8599/all-human-accessible-website/issues/7)
 
 [Ontvangen review](https://github.com/Saif8599/all-human-accessible-website/issues/8)
+
+# Week 2
+## 21-10-2024: 
+
