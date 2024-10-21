@@ -55,4 +55,9 @@ Links:
 ## 21-10-2024: 
 **kleur contrast**
 
-Vandaag heb ik een workshop gehad over Kleur en Contrast. Gebruikers kunnen permanente, tijdelijke of situationele beperkingen hebben. hier moeten we rekening mee houden. Ik was voornamelijk bezig met het testen van mij website op kleur en contrast. In de [issue](https://github.com/Saif8599/all-human-accessible-website/issues/10) vind je de resultaten.
+Vandaag heb ik een workshop gevolgd over Kleur en Contrast. Hierbij heb ik geleerd dat gebruikers permanente, tijdelijke of situationele beperkingen kunnen hebben, en dat we hiermee rekening moeten houden bij het ontwerpen van websites.
+
+![image](https://github.com/user-attachments/assets/65c180be-449b-40f7-81db-5a8b428315bf)
+
+Ik heb de rest van de dag besteed aan het testen van mijn website op kleur en contrast. De resultaten van deze tests zijn gedocumenteerd in de [issue](https://github.com/Saif8599/all-human-accessible-website/issues/10).
+
