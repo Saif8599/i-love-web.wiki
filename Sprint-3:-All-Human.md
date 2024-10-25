@@ -10,7 +10,6 @@ Wat ik nog moet doen voor de wcag audit presentatie van woensdag :
 
 2. Handmatig testen met Keyboard, Screen reader en Interactive elements & Headings and landmarks.
 
-[Toetsenbord-navigatie](https://gyazo.com/b650c9c7259edf9b77d1e90e928d1729)
 
 ## 16-10-2024: 
 **User Experience van HTML**
@@ -24,6 +23,8 @@ Daarna ben ik begonnen met de leertaak Accessible Website. Hierbij heb ik versch
 Labels voor invoervelden: Door een label-tag rondom een invoerveld te gebruiken, wordt het hele klikbare gebied vergroot, wat de toegankelijkheid voor gebruikers verbetert.
 
 Geavanceerde popups: Door het gebruik van het popover-attribuut in HTML kun je elementen zoals modals laten verschijnen. Met popovertarget kun je het specifieke element targeten en met popovertargetaction kun je bepalen wanneer het wordt weergegeven of verborgen.
+
+Keyboard test: [Toetsenbord-navigatie](https://gyazo.com/b650c9c7259edf9b77d1e90e928d1729)
 
 ## 18-10-2024: 
 **Code/Design Review Toegankelijkheid**
