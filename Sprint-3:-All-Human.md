@@ -10,7 +10,7 @@ Wat ik nog moet doen voor de wcag audit presentatie van woensdag :
 
 2. Handmatig testen met Keyboard, Screen reader en Interactive elements & Headings and landmarks.
 
-[https://gyazo.com/b650c9c7259edf9b77d1e90e928d1729](Toetsenbord-navigatie)
+[Toetsenbord-navigatie](https://gyazo.com/b650c9c7259edf9b77d1e90e928d1729)
 
 ## 16-10-2024: 
 **User Experience van HTML**
