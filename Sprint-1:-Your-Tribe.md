@@ -46,7 +46,7 @@ Geleerd:
 ## 10-9-2024: 
 **Eerste keer werken met CSS Grid en grid challenges op CodePen**
 
-Vandaag heb ik voor het eerst met CSS Grid gewerkt. We hebben verschillende challenges gedaan op CodePen om de basis onder de knie te krijgen. Met grid-template-columns: repeat(4, 1fr); kun je vier gelijke kolommen maken. Ook hebben we geleerd hoe je ruimte tussen items toevoegt met gap. Het was ook tof om te leren hoe je specifieke elementen target met article:first-child. [Voorbeeld](https://github.com/Saif8599/Oncollaboration/blob/main/styles/all-webinars.css#L224-L240)
+Vandaag heb ik voor het eerst met CSS Grid gewerkt. We hebben verschillende challenges gedaan op CodePen om de basis onder de knie te krijgen. Met grid-template-columns: repeat(4, 1fr); kun je vier gelijke kolommen maken. Ook hebben we geleerd hoe je ruimte tussen items toevoegt met gap. Het was ook tof om te leren hoe je specifieke elementen target met article:first-child. [Code](https://github.com/Saif8599/Oncollaboration/blob/main/styles/all-webinars.css#L224-L240)
 
 Geleerd:
 * Hoe je snel vier kolommen maakt met grid-template-columns.
