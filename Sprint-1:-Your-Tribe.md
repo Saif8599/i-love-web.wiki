@@ -6,6 +6,9 @@ Vandaag heb ik het visitekaartje dat ik had gemaakt opnieuw bekeken en feedback 
 
 ![image](https://github.com/user-attachments/assets/f3063ca8-d1bb-4849-b69c-38c6055f3596)
 
+![image](https://github.com/user-attachments/assets/6df3ab07-130f-4c77-8d6c-7dab4b340b29)
+
+
 Geleerd:
 * Hoe witruimte zorgt voor een overzichtelijk design.
 * Hoe je met Google Fonts snel een uniekere uitstraling aan je tekst geeft.
