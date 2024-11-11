@@ -2,10 +2,17 @@
 ## 11-11-2024: 
 **Workshop Styleguide**
 
-sitemap & wireframe van oncollaboration, Look and Feel - Corporate Identity, Visual identity en uitingen , interface inventory maken. 
+Vandaag heb ik deelgenomen aan de workshop Styleguide en zijn we begonnen met de leertaak _Look and Feel - Corporate Identity_, die we hebben geforkt als onderdeel van deze sprint.
+
+Samen met mijn team hebben we een sitemap en wireframes gemaakt voor On Collaboration. Voor de opdracht Styleguide hebben we ook een interface inventory opgesteld om een visuele lijn te hebben.
+
+![image](https://github.com/user-attachments/assets/bb0ad111-7c98-4a07-922a-98e29c359783)
+
 ![image](https://github.com/user-attachments/assets/b6bb32af-1132-4121-b9d9-2a442e181448)
 
-de styleguide maken we samen, deze staat bij Colin en wij forken die. https://github.com/ColindeGroot/look-and-feel-styleguide
 
-hoe ga ik met mijn team deze teamopdracht aanpakken ?
-waar ga je afspraken bijhouden ?
+We werken verder aan de styleguide op basis van de stijl van Colin, die we hebben geforkt en aangepast aan onze projectdoelen (zie [hier](https://github.com/ColindeGroot/look-and-feel-styleguide)).
+
+Vragen:
+1. Hoe gaan we als team deze opdracht efficiënt aanpakken?
+2. Waar houden we onze afspraken en voortgang bij?
