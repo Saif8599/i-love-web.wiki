@@ -16,3 +16,6 @@ We werken verder aan de styleguide op basis van de stijl van Colin, die we hebbe
 Vragen:
 1. Hoe gaan we als team deze opdracht efficiënt aanpakken?
 2. Waar houden we onze afspraken en voortgang bij?
+
+## 12-11-2024: 
+**Workshop Figma**
