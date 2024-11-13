@@ -17,5 +17,6 @@ Vragen:
 1. Hoe gaan we als team deze opdracht efficiënt aanpakken?
 2. Waar houden we onze afspraken en voortgang bij?
 
-## 12-11-2024: 
-**Workshop Figma**
+## 13-11-2024: 
+**Stylesheets for styleguide**
+
