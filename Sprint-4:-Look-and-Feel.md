@@ -20,34 +20,31 @@ Vragen:
 ## 13-11-2024: 
 **Stylesheets for styleguide**
 
-css strategy
-custom properties
-stylesheet inladen
+Vandaag heb ik gewerkt aan de strategie voor het gebruik van **CSS** in onze styleguide. Hierbij heb ik gekeken naar **custom properties** en het efficiënt inladen van stylesheets.
 
-Element selector :
+We gebruiken een standaard stylesheet (`oncollaboration.css`). Indien nodig kunnen we specifieke stijlen aanpassen met `specificity.css`, waarbij het laatste `<link>`-element wordt gelezen en de styling overschrijft.
 
-standaard styling is oncollaboration.ccs maar om de styling kan je veranderen in specificity.css dit zorgt ervoor dat hij de laatste <link> leest en het veranderd
+### CSS Strategie & Specificity
+- **Element Selector**: De standaard stylesheet `oncollaboration.css` kan worden overschreven door `specificity.css`, waardoor de laatste `color`-waarde (`color: darkred;`) wordt toegepast.
+  
+  ![Color Override](https://github.com/user-attachments/assets/52f0c78d-498b-469e-acbf-3265e596f504)
 
-![image](https://github.com/user-attachments/assets/4f6d7fb4-b72d-446d-a714-8f098a111191)
+- **Custom Properties**: We hebben een **css-strategie** opgezet met gebruik van custom properties en element selectors. Hieronder zie je hoe kleuren worden aangepast door het gebruik van specifieke selectors.
 
-![image](https://github.com/user-attachments/assets/cae322f9-8114-4a96-b7d5-32ce3557ba5d)
+  ![Custom Properties](https://github.com/user-attachments/assets/cae322f9-8114-4a96-b7d5-32ce3557ba5d)
 
-![image](https://github.com/user-attachments/assets/fa428fc1-4a67-4271-afc8-092f0907fa5b)
+- **CSS Specificity Selector**: We hebben ontdekt dat een class selector (`.heading-medium`) meer prioriteit heeft dan een element selector (`h2`). Dit helpt om stijlen op een meer gecontroleerde manier toe te passen.
 
-zoals je kan zien word de kleur uit gezet en veranderd naar `color: darkred;`
+  ![Specificity Selector](https://github.com/user-attachments/assets/28e36a6d-c71f-46d6-b7bc-0e3608df92bb)
+  ![Class vs Element](https://github.com/user-attachments/assets/8fc08efa-f1b1-4f2c-ab59-00e4177873eb)
+  ![Priority Example](https://github.com/user-attachments/assets/883c9627-6782-4166-a2c2-3e04ba533ab1)
 
-![image](https://github.com/user-attachments/assets/52f0c78d-498b-469e-acbf-3265e596f504)
+### Wat ik heb geleerd
+1. Het gebruik van custom properties om styling consistent te houden.
+2. Hoe je CSS specificity inzet om controle te houden over welke stijlen toegepast worden.
+3. Het efficiënt inladen van stylesheets en het overschrijven van standaard stijlen met `specificity.css`.
 
-Css specificity selector :
-
-![image](https://github.com/user-attachments/assets/28e36a6d-c71f-46d6-b7bc-0e3608df92bb)
-
-.heading-medium (class selector) word gebruikt omdat het meer waarde heeft dan een h2 (element selector).
-
-![image](https://github.com/user-attachments/assets/8fc08efa-f1b1-4f2c-ab59-00e4177873eb)
-
-![image](https://github.com/user-attachments/assets/883c9627-6782-4166-a2c2-3e04ba533ab1)
-
-schrijf 3 dingen op wat ik heb geleerd.
-hoe ga je nieuwe css code in de gemeenschappelijke en in je eigen code verwerken?
-waar ga je afspraken over jullie css strategie met je team genoten documenteren? readme 
+### Vragen
+- **Hoe gaan we nieuwe CSS-code in zowel de gemeenschappelijke als onze eigen code verwerken?**
+- **Waar documenteren we afspraken over onze CSS-strategie?**  
+  Het voorstel is om dit bij te houden in de README.
