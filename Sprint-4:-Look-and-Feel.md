@@ -37,3 +37,17 @@ standaard styling is oncollaboration.ccs maar om de styling kan je veranderen in
 zoals je kan zien word de kleur uit gezet en veranderd naar `color: darkred;`
 
 ![image](https://github.com/user-attachments/assets/52f0c78d-498b-469e-acbf-3265e596f504)
+
+Css specificity selector :
+
+![image](https://github.com/user-attachments/assets/28e36a6d-c71f-46d6-b7bc-0e3608df92bb)
+
+.heading-medium (class selector) word gebruikt omdat het meer waarde heeft dan een h2 (element selector).
+
+![image](https://github.com/user-attachments/assets/8fc08efa-f1b1-4f2c-ab59-00e4177873eb)
+
+![image](https://github.com/user-attachments/assets/883c9627-6782-4166-a2c2-3e04ba533ab1)
+
+schrijf 3 dingen op wat ik heb geleerd.
+hoe ga je nieuwe css code in de gemeenschappelijke en in je eigen code verwerken?
+waar ga je afspraken over jullie css strategie met je team genoten documenteren? readme 
