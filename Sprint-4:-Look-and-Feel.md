@@ -46,6 +46,8 @@ We gebruiken een standaard stylesheet (`oncollaboration.css`). Indien nodig kunn
 
 ### Vragen
 - **Hoe gaan we nieuwe CSS-code in zowel de gemeenschappelijke als onze eigen code verwerken?**
-  Algemene stijlen komen in oncollaboration.css. Wijzigingen delen we via pull requests.
+
+  Algemene stijlen komen in `oncollaboration.css`. Wijzigingen delen we via pull requests.
 - **Waar documenteren we afspraken over onze CSS-strategie?**  
+
   Het voorstel is om dit bij te houden in de README.
