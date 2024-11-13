@@ -20,3 +20,7 @@ Vragen:
 ## 13-11-2024: 
 **Stylesheets for styleguide**
 
+css strategy
+custom properties
+stylesheet inladen
+
