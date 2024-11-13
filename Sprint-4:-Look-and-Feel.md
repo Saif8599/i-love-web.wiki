@@ -26,5 +26,4 @@ stylesheet inladen
 
 standaard styling is oncollaboration.ccs maar om de styling kan je veranderen in specificity.css dit zorgt ervoor dat hij de laatste <link> leest en het veranderd
 
-`<link rel="stylesheet" href="../styles/oncollaboration.css">
-<link rel="stylesheet" href="../styles/specificity.css">`
+![image](https://github.com/user-attachments/assets/4f6d7fb4-b72d-446d-a714-8f098a111191)
