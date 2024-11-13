@@ -30,6 +30,8 @@ Element selector :
 
 standaard styling is oncollaboration.ccs maar om de styling kan je veranderen in specificity.css dit zorgt ervoor dat hij de laatste <link> leest en het veranderd
 
+![image](https://github.com/user-attachments/assets/4f6d7fb4-b72d-446d-a714-8f098a111191)
+
 ![image](https://github.com/user-attachments/assets/cae322f9-8114-4a96-b7d5-32ce3557ba5d)
 
 ![image](https://github.com/user-attachments/assets/fa428fc1-4a67-4271-afc8-092f0907fa5b)
