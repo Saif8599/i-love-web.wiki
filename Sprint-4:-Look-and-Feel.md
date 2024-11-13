@@ -36,4 +36,6 @@ standaard styling is oncollaboration.ccs maar om de styling kan je veranderen in
 
 ![image](https://github.com/user-attachments/assets/fa428fc1-4a67-4271-afc8-092f0907fa5b)
 
-standaard styling is oncollaboration.ccs maar om de styling kan je veranderen in specificity.css dit zorgt ervoor dat hij de laatste <link> leest en het veranderd
+zoals je kan zien word de kleur uit gezet en veranderd naar `color: darkred;`
+
+![image](https://github.com/user-attachments/assets/52f0c78d-498b-469e-acbf-3265e596f504)
