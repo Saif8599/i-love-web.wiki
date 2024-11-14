@@ -20,7 +20,7 @@ We werken verder op de styleguide van Colin, die we hebben geforkt en aangepast 
 
 ---
 
-### Vragen voor het team:
+### Vragen voor het team
 1. Hoe kunnen we als team deze opdracht efficiënt aanpakken?
 2. Waar gaan we onze afspraken en voortgang documenteren om overzicht te behouden?
 
