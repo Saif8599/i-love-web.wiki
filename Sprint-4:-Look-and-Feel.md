@@ -51,3 +51,25 @@ We gebruiken een standaard stylesheet (`oncollaboration.css`). Indien nodig kunn
 - **Waar documenteren we afspraken over onze CSS-strategie?**  
 
   Het voorstel is om dit bij te houden in de README.
+
+## 13-11-2024: 
+**Styleguide samenstellen**
+
+Vandaag heb ik mezelf flink beziggehouden met het afronden van onze styleguide. Ik liep een beetje achter, dus heb ik er flink wat tijd in gestoken om dit helemaal bij te werken. Deze styleguide is belangrijk, want het zorgt ervoor dat we allemaal dezelfde stijlen gebruiken, zoals kleuren, lettertypes en formulieren, zodat alles er strak en uniform uitziet.
+
+### Wat heb ik gedaan?
+
+1. **Kleuren**  
+   Ik heb een kleurenpalet opgesteld met **custom properties** (CSS-variabelen), zodat we die makkelijk overal kunnen hergebruiken:
+
+   ![Kleuren](https://github.com/user-attachments/assets/38473140-607e-4052-bd6b-8412965a1b33)
+
+2. **Typografie**  
+   Vervolgens heb ik onze **typografie** uitgewerkt. Dit betekent dat ik heb vastgelegd welke lettertypes en groottes we gebruiken voor koppen, paragrafen, etc:
+
+   ![Typografie](https://github.com/user-attachments/assets/1821d28d-21d3-48ec-b225-b5206aae8e23)
+
+3. **Forms**  
+   Ten slotte heb ik gekeken naar **formulieren**. Ik heb ervoor gezorgd dat alle invoervelden, knoppen en labels netjes gestyled zijn volgens onze richtlijnen:
+
+   ![Formulieren](https://github.com/user-attachments/assets/b780f7bb-6ae8-43c3-8064-191beca3472e)
