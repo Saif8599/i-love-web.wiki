@@ -73,3 +73,8 @@ Vandaag heb ik mezelf flink beziggehouden met het afronden van onze styleguide. 
    Ten slotte heb ik gekeken naar **formulieren**. Ik heb ervoor gezorgd dat alle invoervelden, knoppen en labels netjes gestyled zijn volgens onze richtlijnen:
 
    ![Formulieren](https://github.com/user-attachments/assets/b780f7bb-6ae8-43c3-8064-191beca3472e)
+
+### Documentatie & Interface Inventory
+Alles wat ik vandaag heb uitgewerkt, is gedocumenteerd in onze **interface inventory** op Figma. Dit is een handig naslagwerk waar we snel kunnen checken hoe alles eruit moet zien en welke stijlen we moeten gebruiken.
+
+[Check hier onze Interface Inventory op Figma](https://www.figma.com/design/EzwrnPKJfiSgJSDVLfHEmu/Interface-Inventory?node-id=27-2&node-type=canvas&t=ZddIqsg1uvm5xeby-0)
