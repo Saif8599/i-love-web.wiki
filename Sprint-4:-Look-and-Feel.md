@@ -2,20 +2,31 @@
 ## 11-11-2024: 
 **Workshop Styleguide**
 
-Vandaag heb ik deelgenomen aan de workshop Styleguide en zijn we begonnen met de leertaak _Look and Feel - Corporate Identity_, die we hebben geforkt als onderdeel van deze sprint.
+Vandaag zijn we gestart met de leertaak **_Look and Feel - Corporate Identity_**, een opdracht die we geforkt hebben voor deze sprint. Deze workshop was gericht op het opzetten van een duidelijke styleguide voor ons project.
 
-Samen met mijn team hebben we een sitemap en wireframes gemaakt voor On Collaboration. Voor de opdracht Styleguide hebben we ook een interface inventory opgesteld om een visuele lijn te hebben.
+---
 
-![image](https://github.com/user-attachments/assets/bb0ad111-7c98-4a07-922a-98e29c359783)
+### Wat we hebben gedaan:
+- **Sitemap & Wireframes:**  
+  Samen met mijn team hebben we een **sitemap** en **wireframes** opgesteld voor het project _On Collaboration_. Dit hielp ons om een goede structuur en navigatie te plannen.
+  
+  ![Sitemap](https://github.com/user-attachments/assets/bb0ad111-7c98-4a07-922a-98e29c359783)
+  ![Wireframe](https://github.com/user-attachments/assets/b6bb32af-1132-4121-b9d9-2a442e181448)
 
-![image](https://github.com/user-attachments/assets/b6bb32af-1132-4121-b9d9-2a442e181448)
+- **Interface Inventory:**  
+  We hebben een **interface inventory** gemaakt om ervoor te zorgen dat onze stijl consistent blijft. Dit omvat kleuren, typografie en componenten die we gaan gebruiken.
 
+---
 
-We werken verder aan de styleguide op basis van de stijl van Colin, die we hebben geforkt en aangepast aan onze projectdoelen (zie [hier](https://github.com/ColindeGroot/look-and-feel-styleguide)).
+### Styleguide
+We werken verder op de styleguide van Colin, die we hebben geforkt en aangepast aan onze projectbehoeften. Check onze voortgang hier: [oncollaboration.css styleguide](https://github.com/ColindeGroot/look-and-feel-styleguide/blob/main/oncollaboration.css).
 
-Vragen:
-1. Hoe gaan we als team deze opdracht efficiënt aanpakken?
-2. Waar houden we onze afspraken en voortgang bij?
+---
+
+### Vragen voor het team:
+1. Hoe kunnen we als team deze opdracht efficiënt aanpakken?
+2. Waar gaan we onze afspraken en voortgang documenteren om overzicht te behouden?
+
 
 ## 13-11-2024: 
 **Stylesheets for styleguide**
