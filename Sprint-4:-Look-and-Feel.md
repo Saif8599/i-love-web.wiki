@@ -4,9 +4,7 @@
 
 Vandaag zijn we gestart met de leertaak **_Look and Feel - Corporate Identity_**, een opdracht die we geforkt hebben voor deze sprint. Deze workshop was gericht op het opzetten van een duidelijke styleguide voor ons project.
 
----
-
-### Wat we hebben gedaan:
+### Wat we hebben gedaan?
 - **Sitemap & Wireframes:**  
   Samen met mijn team hebben we een **sitemap** en **wireframes** opgesteld voor het project _On Collaboration_. Dit hielp ons om een goede structuur en navigatie te plannen.
   
@@ -16,7 +14,6 @@ Vandaag zijn we gestart met de leertaak **_Look and Feel - Corporate Identity_**
 - **Interface Inventory:**  
   We hebben een **interface inventory** gemaakt om ervoor te zorgen dat onze stijl consistent blijft. Dit omvat kleuren, typografie en componenten die we gaan gebruiken.
 
----
 
 ### Styleguide
 We werken verder op de styleguide van Colin, die we hebben geforkt en aangepast aan onze projectbehoeften. Check onze voortgang hier: [oncollaboration.css styleguide](https://github.com/ColindeGroot/look-and-feel-styleguide/blob/main/oncollaboration.css).
