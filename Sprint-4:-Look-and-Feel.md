@@ -60,7 +60,7 @@ We gebruiken een standaard stylesheet (`oncollaboration.css`). Indien nodig kunn
 
   Het voorstel is om dit bij te houden in de README.
 
-## 13-11-2024: 
+## 14-11-2024: 
 **Styleguide samenstellen**
 
 Vandaag heb ik mezelf flink beziggehouden met het afronden van onze styleguide. Ik liep een beetje achter, dus heb ik er flink wat tijd in gestoken om dit helemaal bij te werken. Deze styleguide is belangrijk, want het zorgt ervoor dat we allemaal dezelfde stijlen gebruiken, zoals kleuren, lettertypes en formulieren, zodat alles er strak en uniform uitziet.
