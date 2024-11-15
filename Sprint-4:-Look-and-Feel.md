@@ -86,3 +86,11 @@ Vandaag heb ik mezelf flink beziggehouden met het afronden van onze styleguide. 
 Alles wat ik vandaag heb uitgewerkt, is gedocumenteerd in onze **interface inventory** op Figma. Dit is een handig naslagwerk waar we snel kunnen checken hoe alles eruit moet zien en welke stijlen we moeten gebruiken.
 
 [Check hier onze Interface Inventory op Figma](https://www.figma.com/design/EzwrnPKJfiSgJSDVLfHEmu/Interface-Inventory?node-id=27-2&node-type=canvas&t=ZddIqsg1uvm5xeby-0)
+
+## 15-11-2024: 
+**Code/Design-review**
+
+Revieuws gegeven :
+
+https://github.com/warrenAk/look-and-feel-styleguide/issues/6
+https://github.com/warrenAk/look-and-feel-styleguide/issues/7
