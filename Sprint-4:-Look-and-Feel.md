@@ -93,4 +93,5 @@ Alles wat ik vandaag heb uitgewerkt, is gedocumenteerd in onze **interface inven
 Revieuws gegeven :
 
 https://github.com/warrenAk/look-and-feel-styleguide/issues/6
+
 https://github.com/warrenAk/look-and-feel-styleguide/issues/7
