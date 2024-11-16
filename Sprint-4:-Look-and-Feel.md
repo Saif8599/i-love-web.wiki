@@ -94,8 +94,8 @@ Alles wat ik vandaag heb uitgewerkt, is gedocumenteerd in onze **interface inven
 Vandaag heb ik reviews gegeven op de styleguides van klasgenoten. Tijdens deze reviews kwam ik goede ideeën tegen voor het structureren van custom properties en het organiseren van CSS-modules.
 
 ### **Feedback gegeven op:**
-- [Feedback #1](https://github.com/warrenAk/look-and-feel-styleguide/issues/6)
-- [Feedback #2](https://github.com/warrenAk/look-and-feel-styleguide/issues/7)
+[Feedback #1](https://github.com/warrenAk/look-and-feel-styleguide/issues/6)
+[Feedback #2](https://github.com/warrenAk/look-and-feel-styleguide/issues/7)
 
 ### Welke code neem ik mee in mijn werk?
 - **Gebruik van variabelen** voor kleur en typografie om consistentie en toekomstige updates makkelijker te maken.
