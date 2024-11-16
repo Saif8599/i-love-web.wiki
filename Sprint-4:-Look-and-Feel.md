@@ -4,7 +4,7 @@
 
 Vandaag zijn we gestart met de leertaak **_Look and Feel - Corporate Identity_**, een opdracht die we geforkt hebben voor deze sprint. Deze workshop was gericht op het opzetten van een duidelijke styleguide voor ons project.
 
-### Wat we hebben gedaan?
+### Wat hebben we gedaan?
 - **Sitemap & Wireframes:**  
   Samen met mijn team hebben we een **sitemap** en **wireframes** opgesteld voor het project _On Collaboration_. Dit hielp ons om een goede structuur en navigatie te plannen.
   
