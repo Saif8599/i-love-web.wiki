@@ -100,3 +100,7 @@ Feedback gegeven op:
 ### Welke code neem ik mee in mijn werk?
 - **Gebruik van variabelen** voor kleur en typografie om consistentie en toekomstige updates makkelijker te maken.
 - **Het opdelen van stylesheets** in kleinere modules voor een betere overzichtelijkheid en herbruikbaarheid van de code.
+
+# Week 2
+## 18-11-2024: 
+**Typografie en EM**
