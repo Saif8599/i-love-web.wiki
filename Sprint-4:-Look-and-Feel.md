@@ -104,3 +104,37 @@ Feedback gegeven op:
 # Week 2
 ## 18-11-2024: 
 **Typografie en EM**
+
+Vandaag heb ik onderzoek gedaan naar de typografie van twee websites: **De Correspondent** en **Pixel Ambacht**. Hierbij heb ik gekeken naar de CSS-properties die bijdragen aan de leesbaarheid van teksten.  
+
+![image](https://github.com/user-attachments/assets/d48d982c-6db8-45ee-b769-2276ba9a1016)
+
+**De Correspondent**
+- **Font-family:**  
+  `Family, Times, Times New Roman, serif`
+- **Font-size:**  
+  - Desktop: 4rem  
+  - Mobile: 4rem  
+- **Line-height:**  
+  1
+- **Tekstbreedte:**  
+  - Desktop: 750px  
+  - Mobile: 100%
+- **Andere opvallende CSS-properties:**  
+  - `font-weight: 700;`
+
+![image](https://github.com/user-attachments/assets/bdf8fb76-dc61-4408-a95b-b225ea858160)
+
+**Pixel Ambacht**
+- **Font-family:**  
+  `kinesis-pro-3, Georgia, Times, "Times New Roman", serif;`
+- **Font-size:**  
+  - Desktop: 2.6em  
+  - Mobile: 2.6em  
+- **Line-height:**  
+  1
+- **Tekstbreedte:**  
+  - Desktop: 750px  
+  - Mobile: 100%
+- **Andere opvallende CSS-properties:**  
+  - `margin: .5em 0;` 
