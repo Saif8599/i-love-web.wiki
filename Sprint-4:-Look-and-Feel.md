@@ -139,3 +139,29 @@ Vandaag heb ik onderzoek gedaan naar de typografie van twee websites: **De Corre
   - Mobile: 100%
 - **Andere opvallende CSS-properties:**  
   - `margin: .5em 0;` 
+
+---
+
+**Typografie en CSS-properties** 
+
+#### **Macro-typografie**  
+Macro-typografie richt zich op de algemene structuur en stijl van tekst:  
+- **Font-family:** Zorgt voor consistentie en sfeer in de tekst.  
+  - Voorbeeld: `font-family: 'Arial', sans-serif;`  
+- **Font-size:** Hiërarchie en leesbaarheid. Met `clamp()` kan de tekst schaalbaar worden gemaakt.  
+  - Voorbeeld: `font-size: clamp(1rem, 2.5vw, 2rem);`  
+- **Line-height:** Zorgt voor de juiste afstand tussen regels voor leescomfort.  
+  - Voorbeeld: `line-height: 1.6;`  
+- **Text-align:** Regelt de uitlijning van tekst in een container.  
+  - Voorbeeld: `text-align: center;`  
+
+#### **Micro-typografie**  
+Dit betreft de subtiele details die de leesbaarheid verbeteren:  
+- **Letter-spacing:** Ruimte tussen letters voor een nettere uitstraling.  
+  - Voorbeeld: `letter-spacing: 0.05em;`  
+- **Word-spacing:** Voegt ruimte toe tussen woorden, bijvoorbeeld voor langere teksten.  
+  - Voorbeeld: `word-spacing: 0.1em;`  
+- **Hyphenation:** Laat woorden automatisch afbreken bij kleine viewports.  
+  - Voorbeeld: `hyphens: auto;`  
+- **Text-wrap:** Regelt hoe tekst breekt in containers.  
+  - Voorbeeld: `overflow-wrap: break-word;`  
