@@ -185,3 +185,18 @@ Hier zijn enkele voorbeelden van het font in actie:
 - Hoe je een custom font ontwerpt en gebruikt in CSS.  
 - Het gebruik van `@font-face` om een OTF-font te laden.  
 - Het toepassen van unieke typografie voor meer creativiteit in webdesign.  
+
+
+---
+
+#### **CSS-eenheden voor Regellengte**  
+
+
+Ik heb geëxperimenteerd met verschillende CSS-eenheden om de ideale regellengte voor tekst te bepalen. Ik heb verschillende eenheden zoals cm, em, ch, rem, vw, vmax en cqw gebruikt om de breedte van een tekstregel met 10-12 woorden te bepalen, zoals aanbevolen door Robert Bringhurst.
+
+De CSS-code varieerde afhankelijk van de eenheid, en ik ontdekte dat de meeste eenheden goed werken voor tekstregels van de juiste lengte, maar met elk een uniek effect afhankelijk van de context, zoals het gebruik van verschillende lettertypen.
+
+Bekijk mijn commits:
+
+[Commit 1]()
+[Commit 2]()
