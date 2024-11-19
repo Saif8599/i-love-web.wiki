@@ -170,6 +170,8 @@ Dit betreft de subtiele details die de leesbaarheid verbeteren:
 
 #### **Zelf een Pixel Font Ontwerpen en Implementeren**  
 
+Vandaag heb ik mijn eigen **pixel font** ontworpen met de online tool [Ares Luna Configurator](https://config.aresluna.org). Na het ontwerpen heb ik het font gedownload in het **OTF-format** en geïmplementeerd op mijn I Love Web-website. 
+
 **Resultaten**  
 Hier zijn enkele voorbeelden van het font in actie:  
 
