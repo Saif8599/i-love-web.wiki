@@ -197,5 +197,5 @@ De CSS-code varieerde afhankelijk van de eenheid, en ik ontdekte dat de meeste e
 
 Bekijk mijn commits:
 
-[Commit 1]()
-[Commit 2]()
+* [Commit 1]()
+* [Commit 2]()
