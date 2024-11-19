@@ -165,3 +165,5 @@ Dit betreft de subtiele details die de leesbaarheid verbeteren:
   - Voorbeeld: `hyphens: auto;`  
 - **Text-wrap:** Regelt hoe tekst breekt in containers.  
   - Voorbeeld: `overflow-wrap: break-word;`  
+
+
