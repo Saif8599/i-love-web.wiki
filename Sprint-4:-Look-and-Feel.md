@@ -47,7 +47,7 @@ We gebruiken een standaard stylesheet (`oncollaboration.css`). Indien nodig kunn
   ![Class vs Element](https://github.com/user-attachments/assets/8fc08efa-f1b1-4f2c-ab59-00e4177873eb)
   ![Priority Example](https://github.com/user-attachments/assets/883c9627-6782-4166-a2c2-3e04ba533ab1)
 
-### Wat ik heb geleerd
+### Wat ik heb geleerd?
 1. Het gebruik van custom properties om styling consistent te houden.
 2. Hoe je CSS specificity inzet om controle te houden over welke stijlen toegepast worden.
 3. Het efficiënt inladen van stylesheets en het overschrijven van standaard stijlen met `specificity.css`.
@@ -105,6 +105,7 @@ Feedback gegeven op:
 ## 18-11-2024: 
 **Typografie en EM**
 
+### Wat heb ik gedaan?
 Vandaag heb ik onderzoek gedaan naar de typografie van twee websites: **De Correspondent** en **Pixel Ambacht**. Hierbij heb ik gekeken naar de CSS-properties die bijdragen aan de leesbaarheid van teksten.  
 
 ![image](https://github.com/user-attachments/assets/d48d982c-6db8-45ee-b769-2276ba9a1016)
