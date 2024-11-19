@@ -142,7 +142,7 @@ Vandaag heb ik onderzoek gedaan naar de typografie van twee websites: **De Corre
 
 ---
 
-#### Typografie en CSS-properties** 
+#### Typografie en CSS-properties
 
 #### **Macro-typografie**  
 Macro-typografie richt zich op de algemene structuur en stijl van tekst:  
@@ -168,7 +168,7 @@ Dit betreft de subtiele details die de leesbaarheid verbeteren:
 
 ---
 
-## **Zelf een Pixel Font Ontwerpen en Implementeren**  
+#### **Zelf een Pixel Font Ontwerpen en Implementeren**  
 
 **Resultaten**  
 Hier zijn enkele voorbeelden van het font in actie:  
