@@ -197,5 +197,5 @@ De CSS-code varieerde afhankelijk van de eenheid, en ik ontdekte dat de meeste e
 
 Bekijk mijn commits:
 
-* [Commit 1]()
-* [Commit 2]()
+* [html](https://github.com/Saif8599/look-and-feel-corporate-identity/commit/9d4d04b7ca2e9b4c05c1341e094ad5addaee83ba)
+* [css](https://github.com/Saif8599/look-and-feel-corporate-identity/commit/8df5e78f3164b3431651369bd96c78fe2f8c744c)
