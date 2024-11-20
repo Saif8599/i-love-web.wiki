@@ -255,3 +255,30 @@ Bekijk mijn commits:
     - **Omschrijving**: Zoekveld met extra opmaak.  
     - **Attribuut**: `placeholder="Zoek hier..."`.  
     - **Gebruik van `list`**: Ja, voor voorgestelde zoektermen.
+
+---
+
+### **Formulierelementen stylen**
+
+Tijdens deze opdracht heb ik verschillende <input> types onderzocht en gestyled met CSS. Hierbij heb ik gebruik gemaakt van pseudo-classes zoals :focus en :invalid
+
+| Origineel               | Text Focus Effect       | Validatiefeedback     |
+|--------------------------|-------------------------|-------------------------|
+![image](https://github.com/user-attachments/assets/f8b507e3-883e-429d-9b05-054a4879a0f8) | ![Focus](https://github.com/user-attachments/assets/f14b7b52-9e37-424c-8d29-9a14c2b78feb) | ![Validatie](https://github.com/user-attachments/assets/9b8c9912-7cf7-40ce-9bb9-e69f79309c72) |
+| ![Origineel](https://github.com/user-attachments/assets/0d2a2ded-62a6-418f-9120-575d3e712402)| ![Focus](https://github.com/user-attachments/assets/84e61395-53bd-4e7b-969c-e0caf56ae5df)| ![Validatie](https://github.com/user-attachments/assets/4ff22bc7-4942-448c-bef2-861a01b80a35)|
+| ![Origineel](https://github.com/user-attachments/assets/81f9eb00-b6c1-4524-8e4d-caefa97f148f)| ![Focus](https://github.com/user-attachments/assets/61d8667f-0111-4c77-9c85-be7b2760ff12) | ![Validatie](https://github.com/user-attachments/assets/61f7ba19-5f3b-4aad-94d7-e3c1b97bf7f1)|
+
+1. **Origineel (Standaard Styling)**:
+   - **Text Input**: Het tekstinvoerveld heeft een grijze rand, padding en afgeronde hoeken. Dit is de standaardstijl wanneer het veld niet in gebruik is.
+   - **Email Input**: Hetzelfde als het tekstinvoerveld, maar specifiek voor e-mailadressen.
+   - **Color Input**: De kleurkiezer heeft een vaste breedte en hoogte, afgeronde hoeken en een cursor die verandert naar een pointer bij hover om aan te geven dat het klikbaar is.
+
+2. **Focus Effect**:
+   - **Text & Email Input**: Wanneer een tekst- of e-mailinvoerveld in focus is, verandert de randkleur naar blauw en krijgt de achtergrond een gradient van blauw naar roze.
+   - **Color Input**: Geen specifiek focus-effect is ingesteld, maar het kan typisch de randkleur veranderen als het actief is (color input is standaard actief tenzij je het omzeilt doormiddel javascript of `value=''`).
+
+3. **Validatiefeedback**:
+   - **Invalid Input**: Als de invoer ongeldig is (bijvoorbeeld leeg of niet volgens het juiste formaat), wordt de rand rood en wordt er een rode schaduw toegevoegd om de fout visueel te benadrukken.
+   - **Valid Input**: Bij een geldige invoer verandert de randkleur naar groen en krijgt het veld een groene schaduw om aan te geven dat de invoer correct is.
+
+Deze styling biedt duidelijke visuele feedback voor de gebruiker over de status van hun invoer (actief, geldig of ongeldig), waardoor het gemakkelijker wordt om formulieren correct in te vullen.
