@@ -202,5 +202,56 @@ Bekijk mijn commits:
 
 # Week 2
 ## 20-11-2024: 
-**0**
+**Formulieren**
 
+**`<input>` Types Overzicht**
+
+1. **`text`**  
+   - **Omschrijving**: Standaard tekstveld.  
+   - **Attribuut**: `maxlength="10"` – beperkt de invoer tot 10 tekens.  
+   - **Gebruik van `list`**: Ja, om suggesties toe te voegen.  
+
+2. **`email`**  
+   - **Omschrijving**: Voor invoer van e-mailadressen.  
+   - **Attribuut**: `multiple` – accepteert meerdere adressen gescheiden door komma's.  
+   - **Gebruik van `list`**: Ja, voor voorgestelde e-maildomeinen.  
+
+3. **`number`**  
+   - **Omschrijving**: Numerieke invoer.  
+   - **Attribuut**: `step="0.5"` – bepaalt de stapgrootte bij gebruik van pijltjes.  
+   - **Gebruik van `list`**: Niet bruikbaar.  
+
+4. **`date`**  
+   - **Omschrijving**: Datumselector.  
+   - **Attribuut**: `min="2024-01-01"` – voorkomt data vóór een bepaalde datum.  
+   - **Gebruik van `list`**: Niet bruikbaar.  
+
+5. **`file`**  
+   - **Omschrijving**: Uploadbestanden.  
+   - **Attribuut**: `accept="image/*"` – beperkt tot afbeeldingsbestanden.  
+   - **Gebruik van `list`**: Niet bruikbaar.  
+
+6. **`color`**  
+   - **Omschrijving**: Kleurkiezer.  
+   - **Attribuut**: Geen extra attributen zoals `min` of `step` van toepassing.  
+   - **Gebruik van `list`**: Niet bruikbaar.  
+
+7. **`range`**  
+   - **Omschrijving**: Schuifbalk voor waarden.  
+   - **Attribuut**: `min="1" max="10"` – bepaalt de minimum- en maximumwaarden.  
+   - **Gebruik van `list`**: Niet effectief.  
+
+8. **`tel`**  
+   - **Omschrijving**: Telefoonnummer.  
+   - **Attribuut**: Geen ingebouwde validatie.  
+   - **Gebruik van `list`**: Ja, voor voorgestelde nummers.  
+
+9. **`password`**  
+   - **Omschrijving**: Wachtwoordinvoer (met verborgen tekens).  
+   - **Attribuut**: `maxlength="20"` – beperkt lengte.  
+   - **Gebruik van `list`**: Niet effectief.  
+
+10. **`search`**  
+    - **Omschrijving**: Zoekveld met extra opmaak.  
+    - **Attribuut**: `placeholder="Zoek hier..."`.  
+    - **Gebruik van `list`**: Ja, voor voorgestelde zoektermen.
