@@ -204,7 +204,7 @@ Bekijk mijn commits:
 ## 20-11-2024: 
 **Formulieren**
 
-**`<input>` Types Overzicht**
+### **`<input>` Types Overzicht**
 
 1. **`text`**  
    - **Omschrijving**: Standaard tekstveld.  
