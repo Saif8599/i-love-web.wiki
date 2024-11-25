@@ -282,3 +282,26 @@ Tijdens deze opdracht heb ik verschillende <input> types onderzocht en gestyled 
    - **Valid Input**: Bij een geldige invoer verandert de randkleur naar groen en krijgt het veld een groene schaduw om aan te geven dat de invoer correct is.
 
 Deze styling biedt duidelijke visuele feedback voor de gebruiker over de status van hun invoer (actief, geldig of ongeldig), waardoor het gemakkelijker wordt om formulieren correct in te vullen.
+
+## 15-11-2024: 
+**Code/Design-review**
+
+vandaag heb ik 2 reviews geven over de stylesheet.
+
+https://github.com/Saif8599/look-and-feel-corporate-identity/blob/main/docs/code-design-review.md
+
+https://github.com/warrenAk/look-and-feel-styleguide/issues/6
+https://github.com/warrenAk/look-and-feel-styleguide/issues/7
+
+# Week 3
+## 25-11-2024: 
+**Workshop layout en compositie**
+
+vandaag hebben we een workshop gehad over layout en compositie. Gestalt psychologie, 
+
+Law of Proximity, 
+Law of Similarity, 
+Law of Continuity, 
+Law of Connectedness
+
+ook hebben we in  een groep van 3 onderzoek gedaan naar verschillende laws. ik koos voor Common region, ook heb ik het toegepast in mijn figma. {foto.}
