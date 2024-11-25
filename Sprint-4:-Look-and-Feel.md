@@ -176,6 +176,7 @@ Vandaag heb ik mijn eigen **pixel font** ontworpen met de online tool [Ares Luna
 Hier zijn enkele voorbeelden van het font in actie:  
 
 ![image](https://github.com/user-attachments/assets/2bd49cb3-6d4a-4506-b31b-57fa920cc736) 
+
 *Mijn zelfgemaakte pixel font in de Ares Luna Configurator.*  
 
 ![image](https://github.com/user-attachments/assets/c5b3f6e9-1df9-442b-90ea-144757594970)
