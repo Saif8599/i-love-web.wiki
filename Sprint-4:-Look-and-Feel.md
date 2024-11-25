@@ -287,22 +287,39 @@ Deze styling biedt duidelijke visuele feedback voor de gebruiker over de status 
 ## 15-11-2024: 
 **Code/Design-review**
 
-vandaag heb ik 2 reviews geven over de stylesheet.
+Vandaag heb ik een stylesheet-review uitgevoerd:  
 
-https://github.com/Saif8599/look-and-feel-corporate-identity/blob/main/docs/code-design-review.md
-
-https://github.com/warrenAk/look-and-feel-styleguide/issues/6
-https://github.com/warrenAk/look-and-feel-styleguide/issues/7
+1. **Review : Styleguide Issues**  
+   - Beoordeeld via [WarrenAk's GitHub issues #6](https://github.com/warrenAk/look-and-feel-styleguide/issues/6) en [issue #7](https://github.com/warrenAk/look-and-feel-styleguide/issues/7).  
+   - Feedback gegeven over typografie, kleurenpalet en responsiviteit.
 
 # Week 3
 ## 25-11-2024: 
 **Workshop layout en compositie**
 
-vandaag hebben we een workshop gehad over layout en compositie. Gestalt psychologie, 
+Vandaag heb ik deelgenomen aan een workshop over layout en compositie, waarbij we dieper ingingen op **Gestalt-psychologie**. Dit hielp ons begrijpen hoe mensen visuele elementen waarnemen en ordenen. Enkele belangrijke wetten die we hebben besproken:  
 
-Law of Proximity, 
-Law of Similarity, 
-Law of Continuity, 
-Law of Connectedness
+### Gestalt-wetten  
 
-ook hebben we in  een groep van 3 onderzoek gedaan naar verschillende laws. ik koos voor Common region, ook heb ik het toegepast in mijn figma. {foto.}
+1. **Law of Common Region**  
+   - Elementen die zich binnen dezelfde visuele grens of regio bevinden, worden waargenomen als een groep, zelfs als ze fysiek niet dichtbij elkaar staan.  
+   - **Voorbeeld:** Knoppen die binnen een kader staan worden als bij elkaar horend ervaren.  
+   - Ik heb deze wet toegepast in mijn Figma-design door inhoud te groeperen binnen duidelijke afgebakende secties (zie foto "Example").
+
+2. **Law of Proximity**  
+   - Elementen die dicht bij elkaar staan, worden waargenomen als onderdeel van dezelfde groep.  
+   - **Voorbeeld:** Een navigatiemenu met knoppen die dicht bij elkaar staan voelt meer verbonden dan knoppen met grote tussenruimtes.  
+
+3. **Law of Similarity**  
+   - Elementen die visueel op elkaar lijken (kleur, vorm, grootte, stijl) worden als een groep gezien, zelfs als ze niet dicht bij elkaar staan.  
+   - **Voorbeeld:** Titels en tekstblokken in dezelfde kleur en stijl suggereren dat ze bij dezelfde sectie horen.  
+
+![image](https://github.com/user-attachments/assets/a513034b-953c-49df-998e-513ef24ca2c0)
+
+### Groepsonderzoek  
+In een groep van drie hebben we deze wetten verder onderzocht. Mijn focus lag op de **Law of Common Region**, waarbij ik een Figma-design maakte waarin deze wet duidelijk zichtbaar is.
+
+![image](https://github.com/user-attachments/assets/1e6d6a13-ab65-47bc-9138-efb78b9c6907)
+![image](https://github.com/user-attachments/assets/c4d60e7c-f209-4f94-bf4a-8e30a608a4c5)
+![image](https://github.com/user-attachments/assets/d56a6228-1e8d-4ebc-af26-fa9332490d3e)
+![image](https://github.com/user-attachments/assets/93e2015d-b40a-477d-aa58-853c360d1abb)
