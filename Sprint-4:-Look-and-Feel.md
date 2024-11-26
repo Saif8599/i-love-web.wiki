@@ -287,6 +287,7 @@ Deze styling biedt duidelijke visuele feedback voor de gebruiker over de status 
 ## 15-11-2024: 
 **Code/Design-review**
 
+### Wat heb ik vandaag gedaan?  
 Vandaag heb ik een stylesheet-review uitgevoerd:  
 
 1. **Review : Styleguide Issues**  
