@@ -325,8 +325,6 @@ In een groep van drie hebben we deze wetten verder onderzocht. Mijn focus lag op
 ![image](https://github.com/user-attachments/assets/93e2015d-b40a-477d-aa58-853c360d1abb)
 
 
-
-# Week 3  
 ## 26-11-2024 
 **CSS Challenge 7 – States van buttons, controls en `:has()`**
 
