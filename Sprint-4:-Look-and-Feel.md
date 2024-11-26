@@ -323,3 +323,82 @@ In een groep van drie hebben we deze wetten verder onderzocht. Mijn focus lag op
 ![image](https://github.com/user-attachments/assets/c4d60e7c-f209-4f94-bf4a-8e30a608a4c5)
 ![image](https://github.com/user-attachments/assets/d56a6228-1e8d-4ebc-af26-fa9332490d3e)
 ![image](https://github.com/user-attachments/assets/93e2015d-b40a-477d-aa58-853c360d1abb)
+
+
+
+# Week 3  
+## 26-11-2024 
+**CSS Challenge 7 – States van buttons, controls en `:has()`**
+
+Vandaag heb ik gewerkt aan **CSS Challenge 7**, waarin de focus lag op het stylen van verschillende interactiestates van buttons en form-controls. Daarbij heb ik ook geleerd over de kracht van de `:has()`-pseudo-klasse.  
+
+Wat ik heb geleerd  
+
+1. ###  **Interactie-states van buttons**  
+   - Buttons kunnen verschillende **states** hebben, zoals:  
+     - `:hover` – wanneer een gebruiker met de muis over de knop beweegt.  
+     - `:focus` – wanneer de knop geselecteerd is, bijvoorbeeld door tabben met het toetsenbord.  
+     - `:active` – wanneer de knop ingedrukt wordt.  
+   - **CSS-voorbeeld:**
+     ```css
+     button {
+         background-color: #007bff;
+         color: white;
+         padding: 10px 20px;
+         border: none;
+         border-radius: 5px;
+         cursor: pointer;
+         transition: background-color 0.3s ease;
+     }
+
+     button:hover {
+         background-color: #0056b3;
+     }
+
+     button:focus {
+         outline: 2px solid #ff9800;
+     }
+
+     button:active {
+         background-color: #003f7f;
+     }
+     ```
+   - **Uitleg:** Het gebruik van deze states verbetert de gebruikerservaring door visuele feedback te geven bij interactie met buttons.  
+
+---
+
+2. **States van form-controls**  
+   - Form-controls zoals **checkboxes, radio buttons, en textfields** kunnen gestyled worden voor states zoals:  
+     - `:checked` – wanneer een optie geselecteerd is.  
+     - `:disabled` – wanneer een control niet actief is.  
+     - `:focus-within` – wanneer een element binnen een formulier de focus heeft.  
+   - **CSS-voorbeeld:**  
+     ```css
+     input[type="checkbox"]:checked + label {
+         color: green;
+         font-weight: bold;
+     }
+
+     input[type="text"]:disabled {
+         background-color: #e0e0e0;
+         color: #888;
+     }
+
+     form:focus-within {
+         border: 2px solid #4caf50;
+     }
+     ```
+   - **Uitleg:** Het benadrukken van deze states helpt gebruikers bij het invullen van formulieren en het navigeren door een interface.  
+
+---
+
+3. **Gebruik van `:has()`**  
+   - De `:has()`-pseudo-klasse wordt gebruikt om een element te stylen op basis van de aanwezigheid van bepaalde kinderen of states.  
+   - **Voorbeeld:** Een kaart dynamisch stylen als deze een geselecteerde checkbox bevat.  
+     ```css
+     .card:has(input[type="checkbox"]:checked) {
+         border: 2px solid #4caf50;
+         background-color: #e8f5e9;
+     }
+     ```
+   - **Uitleg:** `:has()` maakt het mogelijk om contextueel te stylen zonder extra JavaScript, wat zorgt voor eenvoud en betere prestaties.  
