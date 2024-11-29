@@ -63,7 +63,8 @@ We gebruiken een standaard stylesheet (`oncollaboration.css`). Indien nodig kunn
 ## 14-11-2024: 
 **Styleguide samenstellen**
 
-Vandaag heb ik mezelf flink beziggehouden met het afronden van onze styleguide. Ik liep een beetje achter, dus heb ik er flink wat tijd in gestoken om dit helemaal bij te werken. Deze styleguide is belangrijk, want het zorgt ervoor dat we allemaal dezelfde stijlen gebruiken, zoals kleuren, lettertypes en formulieren, zodat alles er strak en uniform uitziet.
+Vandaag heb ik mezelf flink beziggehouden met het afronden van onze styleguide. Ik liep een beetje achter, dus heb ik er flink wat tijd in gestoken om dit helemaal bij te werken. Deze [styleguide](https://github.com/ColindeGroot/look-and-feel-styleguide) is belangrijk, want het zorgt ervoor dat we allemaal dezelfde stijlen gebruiken, zoals kleuren, lettertypes en formulieren, zodat alles er strak en uniform uitziet.
+
 
 ### Wat heb ik gedaan?
 
