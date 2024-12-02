@@ -13,3 +13,6 @@ Wireflow :
 https://github.com/users/Saif8599/projects/2/views/1?pane=issue&itemId=89341653&issue=Saif8599%7Cfix-the-flow-interactive-website%7C22
 
 duidelijke verschil tussen active en focus tijdens het schetsen. 
+
+Bronnen : 
+- https://medium.com/@WeAreFantasy/tinder-6dfca630ad53
