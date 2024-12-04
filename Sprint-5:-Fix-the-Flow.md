@@ -57,7 +57,7 @@ myButton.addEventListener('click', () => {
   alert('Knop geklikt!');
 });```
 
-
+---
 
 - **`querySelectorAll`**: Hiermee kun je meerdere elementen selecteren en bewerken.  
   **Voorbeeld:**  
