@@ -40,8 +40,30 @@
 ## 4-12-2024:  
 **Workshop Programming User Interaction**  
 
-Document.captureEvents, Document.cookies, 
-micro interactions, 
-error ontdekt: [Cannot read property 'addEventListener' of null], reden: script is loading before body, keep script after body.
+### Wat heb ik vandaag gedaan?  
+Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt programmeren met JavaScript. Hierbij heb ik functies zoals `querySelectorAll`, `addEventListener`, en het gebruik van data-attributen toegepast. Daarnaast heb ik ontdekt hoe je fouten opspoort en oplost, zoals een script dat te vroeg wordt geladen.  
 
-data attributten.
+---
+
+### Ontdekkingen  
+
+**1. Selecteren en Interactie toevoegen**  
+
+- **`addEventListener`**: Hiermee voeg je een actie toe, zoals een klikgebeurtenis.
+**Voorbeeld:**
+```javascript
+const myButton = document.querySelector('#myButton');
+myButton.addEventListener('click', () => {
+  alert('Knop geklikt!');
+});``
+
+
+- **`querySelectorAll`**: Hiermee kun je meerdere elementen selecteren en bewerken.  
+  **Voorbeeld:**  
+  ```javascript
+  const buttons = document.querySelectorAll('.my-button');
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      console.log('Je hebt op een knop geklikt!');
+    });
+  });``
