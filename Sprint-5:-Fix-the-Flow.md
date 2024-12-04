@@ -14,10 +14,9 @@
 
 ![image](https://github.com/user-attachments/assets/478ec58f-f2b3-40ce-b827-45a96786af7c)
 
-**Feedback**: Dit is informatie die een gebruiker ontvangt nadat een actie is uitgevoerd. Bijvoorbeeld wanneer een knop wordt ingedrukt en een bevestigingsbericht verschijnt. In mijn ontwerp heb ik dit toegepast door duidelijke visuele signalen toe te voegen, zoals een kleurverandering van de knop en een tekstmelding:  
+**Feedback**: Dit is informatie die een gebruiker ontvangt nadat een actie is uitgevoerd. Bijvoorbeeld wanneer een knop wordt ingedrukt en een bevestigingsbericht verschijnt. In mijn ontwerp heb ik dit toegepast door duidelijke visuele signalen toe te voegen, zoals een kleurverandering van de knop en een tekstmelding (zie 1.2 Subject selected) 
 
 **Feedforward**: Dit is informatie die een gebruiker krijgt over wat er gaat gebeuren als ze een actie ondernemen. Bijvoorbeeld een tooltip die verschijnt wanneer een muis over een knop beweegt, die uitlegt wat de knop doet. Ik heb dit toegepast door interactieve tooltips toe te voegen in mijn wireflow:  
-![Feedforward voorbeeld](https://github.com/user-attachments/assets/db9288a6-14d6-4856-b5c3-42f3cbe15ace)  
 
 ---
 
