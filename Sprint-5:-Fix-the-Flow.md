@@ -33,7 +33,7 @@
 
 ---
 
-### Bronnen  
+**Bronnen**
 - [Medium: Tinder Wireflow](https://medium.com/@WeAreFantasy/tinder-6dfca630ad53)  
 - [Medium: Wireflows - When, Why & How to Use Them](https://medium.com/@webkeyz/wireflows-when-why-how-to-use-them-b4c04d169f81)  
 
