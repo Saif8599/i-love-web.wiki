@@ -100,12 +100,13 @@ In dit voorbeeld wordt de waarde van het data-category attribuut opgehaald en op
 
   Dit stelt een cookie in met de naam username en de waarde JohnDoe.
 
+---
 
 **2. Micro-interacties**
 * Dit zijn kleine animaties of visuele effecten die een website aantrekkelijker maken.
 Voorbeeld: Een knop die van kleur verandert en tekst aanpast bij een klik.
 
-
+---
 
 **3. Foutanalyse**
 
