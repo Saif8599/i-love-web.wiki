@@ -51,19 +51,20 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
 
 - **`addEventListener`**: Hiermee voeg je een actie toe, zoals een klikgebeurtenis.
 **Voorbeeld:**
-```javascript
+
 const myButton = document.querySelector('#myButton');
 myButton.addEventListener('click', () => {
   alert('Knop geklikt!');
-});``
+});
+
 
 
 - **`querySelectorAll`**: Hiermee kun je meerdere elementen selecteren en bewerken.  
   **Voorbeeld:**  
-  ```javascript
+
   const buttons = document.querySelectorAll('.my-button');
   buttons.forEach(button => {
     button.addEventListener('click', () => {
       console.log('Je hebt op een knop geklikt!');
     });
-  });``
+  });
