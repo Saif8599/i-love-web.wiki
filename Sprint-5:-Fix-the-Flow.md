@@ -76,8 +76,20 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
   ```javascript
   const value = button.getAttribute('data-category');
   console.log(value); // Haalt de waarde van het data-category attribuut op
-  In dit voorbeeld wordt de waarde van het data-category attribuut opgehaald en opgeslagen in de variabele value.
   ```
+In dit voorbeeld wordt de waarde van het data-category attribuut opgehaald en opgeslagen in de variabele value.
+
+- **`document.captureEvents()`**: Deze functie wordt gebruikt om te luisteren naar specifieke gebeurtenissen op oudere browsers (vooral in de context van Netscape).
+
+**Voorbeeld (verouderd):**
+
+  ```javascript
+  document.captureEvents(Event.CLICK);
+  ```
+
+  Deze code zou vroeger het CLICK-event op het document vastleggen, maar tegenwoordig is het niet meer nodig, omdat moderne browsers de 
+  `addEventListener()` functie ondersteunen.
+
 
 **2. Micro-interacties**
 * Dit zijn kleine animaties of visuele effecten die een website aantrekkelijker maken.
