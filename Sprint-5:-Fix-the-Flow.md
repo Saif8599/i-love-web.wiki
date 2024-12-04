@@ -5,18 +5,32 @@
 ### Wat heb ik vandaag gedaan?  
 - Roadmap en user stories opgesteld.  
 - Schetsen gemaakt van een wireflow.  
-- Het verschil tussen **active** en **focus** tijdens het schetsen verduidelijkt.  
-- Feedback en feedforward leren herkennen en toepassen.  
+- Het verschil tussen **active** en **focus** verduidelijkt in mijn ontwerpen.  
+- **Feedback** en **feedforward** leren herkennen en toepassen in een gebruikersinterface.  
+
+---
+
+### Feedback en Feedforward  
+
+
+**Feedback**: Dit is informatie die een gebruiker ontvangt nadat een actie is uitgevoerd. Bijvoorbeeld wanneer een knop wordt ingedrukt en een bevestigingsbericht verschijnt. In mijn ontwerp heb ik dit toegepast door duidelijke visuele signalen toe te voegen, zoals een kleurverandering van de knop en een tekstmelding:  
+
+**Feedforward**: Dit is informatie die een gebruiker krijgt over wat er gaat gebeuren als ze een actie ondernemen. Bijvoorbeeld een tooltip die verschijnt wanneer een muis over een knop beweegt, die uitlegt wat de knop doet. Ik heb dit toegepast door interactieve tooltips toe te voegen in mijn wireflow:  
+![Feedforward voorbeeld](https://github.com/user-attachments/assets/db9288a6-14d6-4856-b5c3-42f3cbe15ace)  
+
+---
 
 ### Roadmap  
-![image](https://github.com/user-attachments/assets/9319ae63-5848-49e5-ac5b-d68de94612df)
+![Roadmap](https://github.com/user-attachments/assets/c5fe5704-5dc4-4217-a835-acf9748da57c)  
 
-![image](https://github.com/user-attachments/assets/28f88c4e-338c-4673-9f08-f7d45ba55d3c)
+---
 
 ### Wireflow  
-![image](https://github.com/user-attachments/assets/db9288a6-14d6-4856-b5c3-42f3cbe15ace)  
+![Wireflow](https://github.com/user-attachments/assets/db9288a6-14d6-4856-b5c3-42f3cbe15ace)  
 
 [Bekijk de volledige wireflow hier](https://github.com/users/Saif8599/projects/2/views/1?pane=issue&itemId=89341653&issue=Saif8599%7Cfix-the-flow-interactive-website%7C22)  
+
+---
 
 ### Bronnen  
 - [Medium: Tinder Wireflow](https://medium.com/@WeAreFantasy/tinder-6dfca630ad53)  
