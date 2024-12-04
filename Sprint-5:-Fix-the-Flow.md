@@ -50,7 +50,7 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
 **1. Selecteren en Interactie toevoegen**  
 
 - **`addEventListener`**: Hiermee voeg je een actie toe, zoals een klikgebeurtenis.
-**Voorbeeld:**
+  **Voorbeeld:**
   ```javascript
   const myButton = document.querySelector('#myButton');
   myButton.addEventListener('click', () => {
@@ -58,7 +58,7 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
   });
   ```
 
-- **`querySelectorAll`**: Hiermee kun je meerdere elementen selecteren en bewerken.  
+- **`querySelectorAll`**: Hiermee kun je meerdere elementen selecteren en bewerken.
   **Voorbeeld:**  
   ```javascript
   const buttons = document.querySelectorAll('.my-button');
@@ -68,8 +68,20 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
     });
   });
   ```
+- **`getAttribute()`**: Met deze functie kun je de waarde van een attribuut ophalen van een HTML-element.
+  **Voorbeeld:**
+  ```javascript
+  const value = button.getAttribute('data-category');
+  console.log(value); // Haalt de waarde van het data-category attribuut op
+  In dit voorbeeld wordt de waarde van het data-category attribuut opgehaald en opgeslagen in de variabele value.
+  ```
 
-### Foutanalyse
+**2. Micro-interacties**
+* Dit zijn kleine animaties of visuele effecten die een website aantrekkelijker maken.
+Voorbeeld: Een knop die van kleur verandert en tekst aanpast bij een klik.
+
+
+**3. Foutanalyse**
 Tijdens de workshop kreeg ik de foutmelding:
 `Cannot read property 'addEventListener' of null.`
 
