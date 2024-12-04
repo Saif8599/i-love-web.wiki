@@ -44,4 +44,4 @@ Document.captureEvents, Document.cookies,
 micro interactions, 
 error ontdekt: [Cannot read property 'addEventListener' of null], reden: script is loading before body, keep script after body.
 
-data attributten
+data attributten.
