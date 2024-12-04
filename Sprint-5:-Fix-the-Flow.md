@@ -49,7 +49,7 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
 
 **1. Selecteren en Interactie toevoegen**  
 
-- **`addEventListener`**: Hiermee voeg je een actie toe, zoals een klikgebeurtenis.
+**`addEventListener`**: Hiermee voeg je een actie toe, zoals een klikgebeurtenis.
 
   **Voorbeeld:**
   ```javascript
@@ -59,7 +59,7 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
   });
   ```
 
-- **`querySelectorAll`**: Hiermee kun je meerdere elementen selecteren en bewerken.
+**`querySelectorAll`**: Hiermee kun je meerdere elementen selecteren en bewerken.
 
   **Voorbeeld:**  
   ```javascript
@@ -70,7 +70,7 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
     });
   });
   ```
-- **`getAttribute()`**: Met deze functie kun je de waarde van een attribuut ophalen van een HTML-element.
+**`getAttribute()`**: Met deze functie kun je de waarde van een attribuut ophalen van een HTML-element.
 
   **Voorbeeld:**
   ```javascript
@@ -79,7 +79,7 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
   ```
 In dit voorbeeld wordt de waarde van het data-category attribuut opgehaald en opgeslagen in de variabele value.
 
-- **`document.captureEvents()`**: Deze functie wordt gebruikt om te luisteren naar specifieke gebeurtenissen op oudere browsers (vooral in de context van Netscape).
+**`document.captureEvents()`**: Deze functie wordt gebruikt om te luisteren naar specifieke gebeurtenissen op oudere browsers (vooral in de context van Netscape).
 
 **Voorbeeld (verouderd):**
 
@@ -90,7 +90,7 @@ In dit voorbeeld wordt de waarde van het data-category attribuut opgehaald en op
   Deze code zou vroeger het CLICK-event op het document vastleggen, maar tegenwoordig is het niet meer nodig, omdat moderne browsers de 
   `addEventListener()` functie ondersteunen.
 
-- **`document.cookies`**: Met deze eigenschap kun je toegang krijgen tot cookies die zijn ingesteld voor de huidige pagina. Cookies bevatten gegevens die door de server of de client-side zijn opgeslagen en kunnen worden gebruikt voor bijvoorbeeld sessiebeheer.
+**`document.cookies`**: Met deze eigenschap kun je toegang krijgen tot cookies die zijn ingesteld voor de huidige pagina. Cookies bevatten gegevens die door de server of de client-side zijn opgeslagen en kunnen worden gebruikt voor bijvoorbeeld sessiebeheer.
 
 **Voorbeeld:**
 
