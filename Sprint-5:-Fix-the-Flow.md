@@ -90,13 +90,25 @@ In dit voorbeeld wordt de waarde van het data-category attribuut opgehaald en op
   Deze code zou vroeger het CLICK-event op het document vastleggen, maar tegenwoordig is het niet meer nodig, omdat moderne browsers de 
   `addEventListener()` functie ondersteunen.
 
+- **`document.cookies`**: Met deze eigenschap kun je toegang krijgen tot cookies die zijn ingesteld voor de huidige pagina. Cookies bevatten gegevens die door de server of de client-side zijn opgeslagen en kunnen worden gebruikt voor bijvoorbeeld sessiebeheer.
+
+**Voorbeeld:**
+
+  ```javascript
+  document.cookie = "username=JohnDoe"; // Stel een cookie in
+  ```
+
+  Dit stelt een cookie in met de naam username en de waarde JohnDoe.
+
 
 **2. Micro-interacties**
 * Dit zijn kleine animaties of visuele effecten die een website aantrekkelijker maken.
 Voorbeeld: Een knop die van kleur verandert en tekst aanpast bij een klik.
 
 
+
 **3. Foutanalyse**
+
 Tijdens de workshop kreeg ik de foutmelding:
 `Cannot read property 'addEventListener' of null.`
 
