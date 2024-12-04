@@ -12,6 +12,7 @@
 
 ### Feedback en Feedforward  
 
+![image](https://github.com/user-attachments/assets/478ec58f-f2b3-40ce-b827-45a96786af7c)
 
 **Feedback**: Dit is informatie die een gebruiker ontvangt nadat een actie is uitgevoerd. Bijvoorbeeld wanneer een knop wordt ingedrukt en een bevestigingsbericht verschijnt. In mijn ontwerp heb ik dit toegepast door duidelijke visuele signalen toe te voegen, zoals een kleurverandering van de knop en een tekstmelding:  
 
