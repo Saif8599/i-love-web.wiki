@@ -25,5 +25,4 @@
 ## 4-12-2024:  
 **Workshop Programming User Interaction**  
 
-Document.captureEvents
-Document.cookies
+Document.captureEvents, Document.cookies, micro interactions,
