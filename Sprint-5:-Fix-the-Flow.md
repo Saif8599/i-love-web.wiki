@@ -69,4 +69,12 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
   });
   ```
 
+### Foutanalyse
+Tijdens de workshop kreeg ik de foutmelding:
+`Cannot read property 'addEventListener' of null.`
 
+**Wat ging er fout?**
+* Het script werd geladen vóórdat de HTML was gerenderd. Hierdoor kon JavaScript het element niet vinden.
+
+**Oplossing:**
+* Door het script onderaan de body te plaatsen of te wachten tot de DOM volledig is geladen:
