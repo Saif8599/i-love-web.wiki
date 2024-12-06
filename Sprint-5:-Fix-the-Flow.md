@@ -124,9 +124,10 @@ Tijdens de workshop kreeg ik de foutmelding:
 **Code/Design-review**
 
 ### Wat heb ik vandaag gedaan?
+
 code review:
-https://github.com/OFRqq/fix-the-flow-interactive-website/issues/20
-https://github.com/julia-stevens/fix-the-flow-interactive-website/issues/27
+* https://github.com/OFRqq/fix-the-flow-interactive-website/issues/20
+* https://github.com/julia-stevens/fix-the-flow-interactive-website/issues/27
 
 
 ### Verschil Let en Const
