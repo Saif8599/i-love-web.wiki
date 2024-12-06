@@ -141,3 +141,6 @@ let allows the variable to be reassigned multiple times, while const creates a v
   const greeting = "say Hi";
   const greeting = "say Hello instead";// error: Identifier 'greeting' has already been declared
  ```
+
+**Bronnen**
+- https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
