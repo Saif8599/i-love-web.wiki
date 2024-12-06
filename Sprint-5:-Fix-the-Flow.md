@@ -125,7 +125,7 @@ Tijdens de workshop kreeg ik de foutmelding:
 
 let allows the variable to be reassigned multiple times, while const creates a variable that cannot be reassigned after it has been assigned a value.
 
-**Let**
+**Let :**
   ```javascript
   let greeting = "say Hi";
   if (true) {
@@ -135,7 +135,7 @@ let allows the variable to be reassigned multiple times, while const creates a v
   console.log(greeting); // "say Hi"
   ```
 
-**Const**
+**Const :**
  ```javascript
   const greeting = "say Hi";
   const greeting = "say Hello instead";// error: Identifier 'greeting' has already been declared
