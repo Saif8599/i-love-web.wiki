@@ -118,3 +118,25 @@ Tijdens de workshop kreeg ik de foutmelding:
 
 **Oplossing:**
 * Door het script onderaan de body te plaatsen of te wachten tot de DOM volledig is geladen:
+
+
+## 6-12-2024:  
+**Code/Design-review**
+
+let allows the variable to be reassigned multiple times, while const creates a variable that cannot be reassigned after it has been assigned a value.
+
+**Let**
+  ```javascript
+  let greeting = "say Hi";
+  if (true) {
+  let greeting = "say Hello instead";
+  console.log(greeting); // "say Hello instead"
+  }
+  console.log(greeting); // "say Hi"
+  ```
+
+**Const**
+ ```javascript
+  const greeting = "say Hi";
+  const greeting = "say Hello instead";// error: Identifier 'greeting' has already been declared
+ ```
