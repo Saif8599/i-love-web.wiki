@@ -129,8 +129,8 @@ let allows the variable to be reassigned multiple times, while const creates a v
   ```javascript
   let greeting = "say Hi";
   if (true) {
-  let greeting = "say Hello instead";
-  console.log(greeting); // "say Hello instead"
+    let greeting = "say Hello instead";
+    console.log(greeting); // "say Hello instead"
   }
   console.log(greeting); // "say Hi"
   ```
