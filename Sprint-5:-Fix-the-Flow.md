@@ -122,6 +122,13 @@ Tijdens de workshop kreeg ik de foutmelding:
 
 ## 6-12-2024:  
 **Code/Design-review**
+
+### Wat heb ik vandaag gedaan?
+code review:
+https://github.com/OFRqq/fix-the-flow-interactive-website/issues/20
+https://github.com/julia-stevens/fix-the-flow-interactive-website/issues/27
+
+
 ### Verschil Let en Const
 
 let allows the variable to be reassigned multiple times, while const creates a variable that cannot be reassigned after it has been assigned a value.
