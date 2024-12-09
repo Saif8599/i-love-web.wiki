@@ -46,19 +46,19 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
 ---
 
 ### De 3 Stappen van JavaScript
-**Stap 1: Selecteren**
+**Stap 1: Selecteren (Element)**
 
-De eerste stap in JavaScript is het selecteren van de elementen op de webpagina waarmee je wilt werken. Dit doe je met methoden zoals `document.querySelector` of `document.getElementById`.
+Het element is het HTML-element dat je wilt manipuleren of waarop je een actie wilt uitvoeren. Dit is de eerste stap waarin je een specifiek onderdeel van de webpagina selecteert. Dit doe je met methoden zoals `document.querySelector` of `document.getElementById`.
 
 **Voorbeeld:**
   ```javascript
-  // Selecteert een knop met het ID 'mijnKnop'
-  const knop = document.querySelector('#mijnKnop');
+   // Selecteer een HTML-element met een ID
+   const mijnKnop = document.querySelector('#mijnKnop');
   ```
 
-**Stap 2: Interactie toevoegen**
+**Stap 2: Interactie toevoegen (Functie)**
 
-De tweede stap is het toevoegen van interactie aan de geselecteerde elementen. Dit doe je met behulp van event listeners, zoals `addEventListener`, waarmee je kunt reageren op acties van de gebruiker, zoals klikken of typen.
+Een functie bepaalt het gedrag van een element. Dit gebeurt vaak door middel van een event listener, die luistert naar een specifieke interactie, zoals een klik of een muisbeweging.
 
 **Voorbeeld:**
    ```javascript
@@ -68,20 +68,18 @@ De tweede stap is het toevoegen van interactie aan de geselecteerde elementen. D
      alert('Je hebt op de knop geklikt!');
    });
    ```
-**Stap 3: Logica en functionaliteit uitvoeren**
 
-De derde stap is het definiëren en uitvoeren van de logica of functionaliteit die volgt na de interactie. Dit is waar de magie van JavaScript tot leven komt. Hier bepaal je wat er gebeurt wanneer de gebruiker interacteert met de elementen, zoals data verwerken, een animatie starten, of inhoud veranderen.
+**Stap 3: Eigenschap (Property)**
+
+Een eigenschap beschrijft een kenmerk of staat van een element. Je kunt eigenschappen lezen of aanpassen om het gedrag of de inhoud van een element te wijzigen.
 
 **Voorbeeld:**
    ```javascript
-   // Selecteer een knop en een tekstveld
-   const knop = document.querySelector('#mijnKnop');
-   const tekstVeld = document.querySelector('#mijnTekst');
+   const heading = document.querySelector('#pageTitle');
 
-   // Voeg een klikinteractie toe om de inhoud van het tekstveld te veranderen
-   knop.addEventListener('click', () => {
-     tekstVeld.textContent = 'Je hebt op de knop geklikt!';
-   });
+   // De tekstinhoud van een element ophalen en wijzigen
+   console.log(heading.textContent); // Geeft de huidige tekstinhoud weer
+   heading.textContent = 'Welkom op de webinar pagina!';
    ```
 
 ---
