@@ -45,6 +45,47 @@ Vandaag heb ik tijdens de workshop geleerd hoe je gebruikersinteracties kunt pro
 
 ---
 
+### De 3 Stappen van JavaScript
+**Stap 1: Selecteren**
+
+De eerste stap in JavaScript is het selecteren van de elementen op de webpagina waarmee je wilt werken. Dit doe je met methoden zoals `document.querySelector` of `document.getElementById`.
+
+**Voorbeeld:**
+  ```javascript
+  // Selecteert een knop met het ID 'mijnKnop'
+  const knop = document.querySelector('#mijnKnop');
+  ```
+
+**Stap 2: Interactie toevoegen**
+
+De tweede stap is het toevoegen van interactie aan de geselecteerde elementen. Dit doe je met behulp van event listeners, zoals `addEventListener`, waarmee je kunt reageren op acties van de gebruiker, zoals klikken of typen.
+
+**Voorbeeld:**
+   ```javascript
+   // Selecteert een knop en voegt een klikinteractie toe
+   const knop = document.querySelector('#mijnKnop');
+   knop.addEventListener('click', () => {
+     alert('Je hebt op de knop geklikt!');
+   });
+   ```
+**Stap 3: Logica en functionaliteit uitvoeren**
+
+De derde stap is het definiëren en uitvoeren van de logica of functionaliteit die volgt na de interactie. Dit is waar de magie van JavaScript tot leven komt. Hier bepaal je wat er gebeurt wanneer de gebruiker interacteert met de elementen, zoals data verwerken, een animatie starten, of inhoud veranderen.
+
+**Voorbeeld:**
+   ```javascript
+   // Selecteer een knop en een tekstveld
+   const knop = document.querySelector('#mijnKnop');
+   const tekstVeld = document.querySelector('#mijnTekst');
+
+   // Voeg een klikinteractie toe om de inhoud van het tekstveld te veranderen
+   knop.addEventListener('click', () => {
+     tekstVeld.textContent = 'Je hebt op de knop geklikt!';
+   });
+   ```
+
+---
+
 ### Ontdekkingen  
 
 **1. Selecteren en Interactie toevoegen**  
