@@ -152,3 +152,9 @@ let allows the variable to be reassigned multiple times, while const creates a v
 
 **Bronnen**
 - https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
+
+# Week 2  
+## 9-12-2024:  
+**Workshop UI Events** 
+
+### Wat heb ik vandaag gedaan?
