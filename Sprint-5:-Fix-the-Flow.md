@@ -158,3 +158,5 @@ let allows the variable to be reassigned multiple times, while const creates a v
 **Workshop UI Events** 
 
 ### Wat heb ik vandaag gedaan?
+
+Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
