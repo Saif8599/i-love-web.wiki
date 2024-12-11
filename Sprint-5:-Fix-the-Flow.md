@@ -208,3 +208,7 @@ Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
 
 - **Welke UI Events kun je nog meer toepassen in de leertaak, voor de opdrachtgever?**
   - Ik kan `focus`, `scroll`, `input`, en `change` events toepassen om de gebruikersinteractie te verbeteren.
+
+
+## 9-12-2024:  
+**Workshop forms en states**
