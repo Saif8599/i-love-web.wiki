@@ -217,3 +217,10 @@ Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
 
 ## 9-12-2024:
 **Code/Design-review User testing**
+
+**User story met scenario**
+* https://github.com/users/Saif8599/projects/2/views/1?pane=issue&itemId=89341653&issue=Saif8599%7Cfix-the-flow-interactive-website%7C22
+
+**User testing**
+* https://github.com/Brancovanbeek/fix-the-flow-interactive-website/issues/6
+* https://github.com/Ravirkt/fix-the-flow-interactive-website/issues/11
