@@ -210,7 +210,7 @@ Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
   - Ik kan `focus`, `scroll`, `input`, en `change` events toepassen om de gebruikersinteractie te verbeteren.
 
 
-## 9-12-2024:  
+## 11-12-2024:  
 **Workshop forms en states**
 
 :user-invalid, 
