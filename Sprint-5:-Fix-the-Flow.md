@@ -214,3 +214,6 @@ Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
 **Workshop forms en states**
 
 :user-invalid, 
+
+## 9-12-2024:
+**Code/Design-review User testing**
