@@ -224,3 +224,8 @@ Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
 **User testing**
 * https://github.com/Brancovanbeek/fix-the-flow-interactive-website/issues/6
 * https://github.com/Ravirkt/fix-the-flow-interactive-website/issues/11
+
+# Week 3  
+## 16-12-2024:  
+**Workshop over navigeren en labels** 
+
