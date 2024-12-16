@@ -229,3 +229,9 @@ Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
 ## 16-12-2024:  
 **Workshop over navigeren en labels** 
 
+straatnaambordjes (feedback) en bewegwijzering (feedforward) in web design.
+
+Voor het gebruik van iconen is het aan te raden bij het icon altijd een label te gebruiken. Zoals de input elementen in een formulier hebben alle interactieve elementen duidelijke labels nodig.
+
+![image](https://github.com/user-attachments/assets/27462bd7-353b-4647-a5d3-b20adaf6664e)
+Verschillende menu icons voor dezelfde interactie.
