@@ -230,6 +230,10 @@ Vandaag heb ik geleerd hoe je met CSS en states zoals :user-invalid formulieren 
     border: 2px solid green;
   }
 </style>
+```
+![image](https://github.com/user-attachments/assets/68a81e8f-ed0d-4898-9c22-7033b4b36c30)
+![image](https://github.com/user-attachments/assets/05737fd2-cf42-4476-be87-990f47069f77)
+
 
 ## 13-12-2024:
 **Code/Design-review User testing**
