@@ -213,7 +213,23 @@ Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
 ## 11-12-2024:  
 **Workshop forms en states**
 
-:user-invalid, 
+Vandaag heb ik geleerd hoe je met CSS en states zoals :user-invalid formulieren toegankelijker maakt. Dit zorgt voor directe feedback bij fouten, wat de gebruiksvriendelijkheid verhoogt.
+
+```html
+<form>
+  <label for="email">Email:</label>
+  <input id="email" type="email" required>
+  <button type="submit">Verstuur</button>
+</form>
+
+<style>
+  input:user-invalid {
+    border: 2px solid red;
+  }
+  input:valid {
+    border: 2px solid green;
+  }
+</style>
 
 ## 13-12-2024:
 **Code/Design-review User testing**
@@ -237,7 +253,7 @@ Voor het gebruik van iconen is het aan te raden bij het icon altijd een label te
 Verschillende menu icons voor dezelfde interactie.
 
 ## 18-12-2024: 
-**WRAP-UP sprint 5** 
+**WRAP-UP sprint 5**
 
 ### Wat heb ik vandaag gedaan?
 
