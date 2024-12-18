@@ -278,8 +278,9 @@ Zorg ervoor dat iconen en navigatie-elementen altijd duidelijk zijn door labels 
 
 ### Wat heb ik vandaag gedaan?
 
+Vandaag heb ik de README van mijn project geüpdatet om het werk van Sprint 5 samen te vatten. Hierin heb ik alle belangrijke details over het project, de functionaliteiten, en de kenmerken van deze sprint gedocumenteerd.  
 
-
+Bekijk de README hier: [README.md](https://github.com/Saif8599/fix-the-flow-interactive-website/blob/main/README.md)  
 
 ### Ontdekkingen  
 
