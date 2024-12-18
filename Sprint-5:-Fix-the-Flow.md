@@ -213,6 +213,8 @@ Ik ben begonnen met deeltaak [ui-events](https://github.com/Saif8599/ui-events).
 ## 11-12-2024:  
 **Workshop forms en states**
 
+### Wat heb ik vandaag gedaan?
+
 Vandaag heb ik geleerd hoe je met CSS en states zoals :user-invalid formulieren toegankelijker maakt. Dit zorgt voor directe feedback bij fouten, wat de gebruiksvriendelijkheid verhoogt.
 
 ```html
@@ -234,16 +236,26 @@ Vandaag heb ik geleerd hoe je met CSS en states zoals :user-invalid formulieren 
 ![image](https://github.com/user-attachments/assets/68a81e8f-ed0d-4898-9c22-7033b4b36c30)
 ![image](https://github.com/user-attachments/assets/05737fd2-cf42-4476-be87-990f47069f77)
 
+Wat doet het?
+* Ongeldige invoer: rode rand door :user-invalid.
+* Geldige invoer: groene rand door :valid. 
 
-## 13-12-2024:
-**Code/Design-review User testing**
+## 13-12-2024:  
+**Code/Design-review en User Testing**  
 
-**User story met scenario**
-* https://github.com/users/Saif8599/projects/2/views/1?pane=issue&itemId=89341653&issue=Saif8599%7Cfix-the-flow-interactive-website%7C22
+### Wat heb ik vandaag gedaan?  
+Vandaag heb ik gewerkt aan de review van code en design en dit gecombineerd met user testing. Hierdoor kon ik feedback verzamelen en verbeteringen doorvoeren op basis van echte gebruikerservaringen.  
 
-**User testing**
-* https://github.com/Brancovanbeek/fix-the-flow-interactive-website/issues/6
-* https://github.com/Ravirkt/fix-the-flow-interactive-website/issues/11
+### User Story met Scenario  
+Ik heb een user story uitgewerkt waarin het scenario van de gebruiker staat:  
+[User Story Scenario](https://github.com/users/Saif8599/projects/2/views/1?pane=issue&itemId=89341653&issue=Saif8599%7Cfix-the-flow-interactive-website%7C22)
+
+### User Testing Resultaten  
+Tijdens de user tests heb ik gebruik gemaakt van feedback via GitHub issues:  
+- [Test door Bran](https://github.com/Brancovanbeek/fix-the-flow-interactive-website/issues/6)  
+- [Test door Ravi](https://github.com/Ravirkt/fix-the-flow-interactive-website/issues/11)  
+
+De feedback uit deze tests is van grote waarde om de gebruikerservaring verder te verbeteren.
 
 # Week 3  
 ## 16-12-2024:  
