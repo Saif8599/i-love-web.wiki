@@ -235,3 +235,68 @@ Voor het gebruik van iconen is het aan te raden bij het icon altijd een label te
 
 ![image](https://github.com/user-attachments/assets/27462bd7-353b-4647-a5d3-b20adaf6664e)
 Verschillende menu icons voor dezelfde interactie.
+
+## 18-12-2024: 
+**WRAP-UP sprint 5** 
+
+### Ontdekkingen  
+
+**AnimationEvent**
+
+Tijdens het experimenteren met **AnimationEvent** heb ik geleerd hoe je specifieke acties kunt uitvoeren tijdens verschillende fasen van een CSS-animatie. Er zijn drie belangrijke events:
+
+1. **`animationstart`**: Wordt geactiveerd wanneer een animatie begint.
+2. **`animationiteration`**: Wordt geactiveerd bij elke herhaling van een animatie.
+3. **`animationend`**: Wordt geactiveerd wanneer een animatie eindigt.
+
+#### Codevoorbeeld
+
+Hier is een eenvoudige implementatie met een bewegende en roterende box:
+
+```html
+<div class="box"></div>
+
+<style>
+  .box {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    animation: moveAndSpin 3s infinite;
+  }
+
+  @keyframes moveAndSpin {
+    0% {
+      transform: translateX(0) rotate(0deg);
+    }
+    50% {
+      transform: translateX(200px) rotate(180deg);
+    }
+    100% {
+      transform: translateX(0) rotate(360deg);
+    }
+  }
+</style>
+```
+
+  ```javascript
+  const box = document.querySelector('.box');
+
+  // Start van de animatie
+  box.addEventListener('animationstart', () => {
+    console.log('Animatie gestart!');
+    box.style.border = '2px solid red';
+  });
+
+  // Elke herhaling van de animatie
+  box.addEventListener('animationiteration', () => {
+    console.log('Nieuwe cyclus!');
+    box.style.backgroundColor =
+      box.style.backgroundColor === 'orange' ? 'blue' : 'orange';
+  });
+
+  // Animatie eindigt
+  box.addEventListener('animationend', () => {
+    console.log('Animatie gestopt!');
+    box.style.opacity = 0.5;
+  });
+  ```
