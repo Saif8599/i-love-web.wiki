@@ -239,6 +239,11 @@ Verschillende menu icons voor dezelfde interactie.
 ## 18-12-2024: 
 **WRAP-UP sprint 5** 
 
+### Wat heb ik vandaag gedaan?
+
+
+
+
 ### Ontdekkingen  
 
 **AnimationEvent**
@@ -249,7 +254,7 @@ Tijdens het experimenteren met **AnimationEvent** heb ik geleerd hoe je specifie
 2. **`animationiteration`**: Wordt geactiveerd bij elke herhaling van een animatie.
 3. **`animationend`**: Wordt geactiveerd wanneer een animatie eindigt.
 
-#### Codevoorbeeld
+**Codevoorbeeld**
 
 Hier is een eenvoudige implementatie met een bewegende en roterende box:
 
