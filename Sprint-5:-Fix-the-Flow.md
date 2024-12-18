@@ -251,22 +251,27 @@ Ik heb een user story uitgewerkt waarin het scenario van de gebruiker staat:
 [User Story Scenario](https://github.com/users/Saif8599/projects/2/views/1?pane=issue&itemId=89341653&issue=Saif8599%7Cfix-the-flow-interactive-website%7C22)
 
 ### User Testing Resultaten  
-Tijdens de user tests heb ik gebruik gemaakt van feedback via GitHub issues:  
-- [Test door Bran](https://github.com/Brancovanbeek/fix-the-flow-interactive-website/issues/6)  
-- [Test door Ravi](https://github.com/Ravirkt/fix-the-flow-interactive-website/issues/11)  
+Tijdens de user tests heb ik feedback kunnen geven en dit via GitHub issues genoteerd:  
+- [Test voor Bran](https://github.com/Brancovanbeek/fix-the-flow-interactive-website/issues/6)  
+- [Test voor Ravi](https://github.com/Ravirkt/fix-the-flow-interactive-website/issues/11)  
 
-De feedback uit deze tests is van grote waarde om de gebruikerservaring verder te verbeteren.
+De feedback uit deze tests is belangrijk om de gebruikerservaring verder te verbeteren.
 
 # Week 3  
 ## 16-12-2024:  
 **Workshop over navigeren en labels** 
 
-straatnaambordjes (feedback) en bewegwijzering (feedforward) in web design.
+### Wat heb ik vandaag gedaan?  
+Vandaag heb ik geleerd over het belang van duidelijke navigatie en labels in webdesign. Een goed voorbeeld hiervan zijn straatnaambordjes (feedback) en bewegwijzering (feedforward).  
 
-Voor het gebruik van iconen is het aan te raden bij het icon altijd een label te gebruiken. Zoals de input elementen in een formulier hebben alle interactieve elementen duidelijke labels nodig.
+### Wat heb ik ontdekt?  
+Bij het gebruik van iconen is het belangrijk om deze te voorzien van labels. Dit zorgt ervoor dat gebruikers beter begrijpen wat een icoon doet. Net zoals input-elementen in een formulier altijd een label nodig hebben, geldt dit ook voor andere interactieve elementen.  
 
-![image](https://github.com/user-attachments/assets/27462bd7-353b-4647-a5d3-b20adaf6664e)
-Verschillende menu icons voor dezelfde interactie.
+![Menu icon voorbeelden](https://github.com/user-attachments/assets/27462bd7-353b-4647-a5d3-b20adaf6664e)  
+Bovenstaand beeld toont hoe verschillende menu-iconen voor dezelfde interactie verwarrend kunnen zijn zonder context of label.  
+
+### Wat neem ik mee?  
+Zorg ervoor dat iconen en navigatie-elementen altijd duidelijk zijn door labels of tekst toe te voegen, zodat gebruikers direct begrijpen wat ze kunnen verwachten.
 
 ## 18-12-2024: 
 **WRAP-UP sprint 5**
