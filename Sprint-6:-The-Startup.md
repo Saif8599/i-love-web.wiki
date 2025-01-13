@@ -1,18 +1,20 @@
 # Week 1  
 ## 6-12-2024:
-**X**  
+**Briefing van je opdrachtgever**  
 
 ## 7-12-2024:  
 **X** 
 
 ## 8-12-2024:  
-**X**  
+**Workshop Mobile first**  
+Schetsen gemaakt voor Funda
 
 ## 9-12-2024:  
 **X**  
 
 ## 10-12-2024:  
-**X**  
+**Code/Design-review Mobile First**  
+3 reviews ontvangen  
 
 # Week 2  
 ## 13-12-2024:
