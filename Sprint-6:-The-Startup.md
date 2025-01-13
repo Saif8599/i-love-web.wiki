@@ -13,3 +13,11 @@
 
 ## 10-12-2024:  
 **X**  
+
+# Week 2  
+## 13-12-2024:
+**Workshop Interaction Design**
+
+Feedback en feedforward van 7 micro interacties
+bron: 7 SECRETS FOR ENHANCING UX WITH MICRO-INTERACTIONS
+
