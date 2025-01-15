@@ -30,7 +30,7 @@ bron: 7 SECRETS FOR ENHANCING UX WITH MICRO-INTERACTIONS
 
 Usually, most of the interface animations lie between 200–600ms. Interactions like hover and feedbacks are around 300ms and elaborated motions like transitions are around 500ms.
 
-# Disney's 12 Animatieprincipes
+### Disney's 12 Animatieprincipes
 
 1. **Squash and Stretch** – Flexibiliteit en gewicht aan objecten.  
 2. **Anticipation** – Voorbereiden op een actie.  
