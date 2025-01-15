@@ -1,13 +1,12 @@
 # Week 1  
 ## 6-1-2025:
 **Briefing van je opdrachtgever**  
-
-## 7-1-2025:  
-**X** 
+### Wat hebben we gedaan?
+Funda kantoor voor meeting. briefing gehad en debriefing gemaakt.
 
 ## 8-1-2025:  
 **Workshop Mobile first**  
-Schetsen gemaakt voor Funda
+Schetsen gemaakt voor Funda design
 
 ## 9-1-2025:  
 **X**  
