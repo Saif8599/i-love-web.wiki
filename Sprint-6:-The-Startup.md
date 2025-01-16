@@ -53,7 +53,12 @@ Usually, most of the interface animations lie between 200–600ms. Interactions 
 ### Ontdekkingen  
 
 **HTML Image Maps**
+
 With HTML image maps, you can create clickable areas on an image.
+
+![image](https://github.com/user-attachments/assets/f03900ff-0a3e-4e34-86ed-dab09b4082ac)
+![image](https://github.com/user-attachments/assets/7c210b2e-37b7-4e67-ba1d-4fd88c0c836d)
+
 
 **Codevoorbeeld**
 
