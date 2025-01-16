@@ -47,3 +47,22 @@ Usually, most of the interface animations lie between 200–600ms. Interactions 
 
 - https://m2.material.io/design/motion/speed.html#duration
 - https://medium.com/@ruthiran_b/disneys-motion-principles-in-designing-interface-animations-9ac7707a2b43
+
+## 16-1-2025:
+**Practicum Programming User Interaction**
+### Ontdekkingen  
+
+**HTML Image Maps**
+With HTML image maps, you can create clickable areas on an image.
+
+**Codevoorbeeld**
+
+```html
+<img src="workplace.jpg" alt="Workplace" usemap="#workmap">
+
+<map name="workmap">
+  <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+  <area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">
+  <area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">
+</map>
+```
