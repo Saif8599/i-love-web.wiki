@@ -6,10 +6,7 @@ Funda kantoor voor meeting. briefing gehad en debriefing gemaakt.
 
 ## 8-1-2025:  
 **Workshop Mobile first**  
-Schetsen gemaakt voor Funda design
-
-## 9-1-2025:  
-**X**  
+Schetsen gemaakt voor Funda design 
 
 ## 10-1-2025:  
 **Code/Design-review Mobile First**  
