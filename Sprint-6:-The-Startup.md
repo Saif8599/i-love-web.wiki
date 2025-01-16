@@ -66,3 +66,12 @@ With HTML image maps, you can create clickable areas on an image.
   <area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">
 </map>
 ```
+
+
+### Feedback voor de volgende keer
+
+- **Comments in commits:** Plaats uitleg en documentatie in de commit messages of descriptions in plaats van issue zelf.  
+- **Kleine commits:** Maak meerdere kleine commits, bijvoorbeeld één per item in de checklist, zodat elke commit een duidelijke focus heeft.  
+- **Duidelijke voortgang:** Dit helpt om beter te laten zien waar je aan hebt gewerkt. 
+
+[Feedback issue #11](https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/11#issuecomment-2593966809)
