@@ -76,7 +76,6 @@ With HTML image maps, you can create clickable areas on an image.
 - **Kleine commits:** Maak meerdere kleine commits, bijvoorbeeld één per item in de checklist, zodat elke commit een duidelijke focus heeft.  
 - **Duidelijke voortgang:** Dit helpt om beter te laten zien waar je aan hebt gewerkt. 
 
-**aria-label**
-Gebruik `aria-label` alleen als laatste redmiddel. Vaak zijn er betere alternatieven in HTML, zoals `<h1>`, `<alt>` en andere semantische elementen. ARIA wordt vooral aangeraden in uitzonderingsgevallen wanneer HTML zelf niet volstaat.
+- **aria-label:** Gebruik `aria-label` alleen als laatste redmiddel. Vaak zijn er betere alternatieven in HTML, zoals `<h1>`, `<alt>` en andere semantische elementen. ARIA wordt vooral aangeraden in uitzonderingsgevallen wanneer HTML zelf niet volstaat.
 
 [Feedback issue #11](https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/11#issuecomment-2593966809)
