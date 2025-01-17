@@ -83,9 +83,11 @@ With HTML image maps, you can create clickable areas on an image.
 ### User testing  
 
 **Gegeven**
+
 -https://github.com/Brancovanbeek/funda/issues/9
 -
 -
 
 **Gekregen**
+
 -
