@@ -86,7 +86,7 @@ With HTML image maps, you can create clickable areas on an image.
 
 - https://github.com/Brancovanbeek/funda/issues/9
 - https://github.com/Ravirkt/the-startup-responsive-interactive-website/issues/13
--
+- https://github.com/Matthijs217/the-startup-responsive-interactive-website/issues/11
 
 **Gekregen**
 
