@@ -81,6 +81,7 @@ With HTML image maps, you can create clickable areas on an image.
 ## 17-1-2025:
 **Code/Design-review User Testing**
 ### User testing  
+Vandaag ben ik gaan testen en heb ik feedback op gekregen op mijn interactie.
 
 **Gegeven**
 
