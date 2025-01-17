@@ -77,3 +77,15 @@ With HTML image maps, you can create clickable areas on an image.
 - **Aria-label:** Gebruik `aria-label` alleen als laatste redmiddel. Vaak zijn er betere alternatieven in HTML, zoals `<h1>`, `<alt>` en andere semantische elementen. ARIA wordt vooral aangeraden in uitzonderingsgevallen wanneer HTML zelf niet volstaat.
 
 [Feedback issue #11](https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/11#issuecomment-2593966809)
+
+## 17-1-2025:
+**Code/Design-review User Testing**
+### User testing  
+
+**Gegeven**
+-https://github.com/Brancovanbeek/funda/issues/9
+-
+-
+
+**Gekregen**
+-
