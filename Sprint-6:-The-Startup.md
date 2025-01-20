@@ -98,11 +98,12 @@ Vandaag ben ik gaan testen en heb ik feedback op gekregen op mijn interactie.
 
 # Week 3  
 ## 20-1-2025:
-**Workshop over refactoring en code standaarden**  
+**Workshop over refactoring en code standaarden**
 ### Refactoring en Code Conventions
+
 ![image](https://github.com/user-attachments/assets/6a22c91e-9ea5-4e00-a5c9-e029bab82dce)
 ![image](https://github.com/user-attachments/assets/be7414ad-1bcb-46a8-8f3f-f75d2e587f95)
 
 
 ## 22-1-2025:  
-****  
+**Workshop wrapping up**  
