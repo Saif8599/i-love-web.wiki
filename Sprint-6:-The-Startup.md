@@ -111,4 +111,10 @@ CSS
 Commit: https://github.com/Saif8599/the-startup-responsive-interactive-website/commit/bca7f35560e1b10c2b9a555032128fc38ef17aed
 
 ## 22-1-2025:  
+**README UPDATE**  
+
+README updaten met Code Conventions
+- https://github.com/Saif8599/the-startup-responsive-interactive-website/edit/main/README.md
+
+## 22-1-2025:  
 **Workshop wrapping up**  
