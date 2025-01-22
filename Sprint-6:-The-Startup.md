@@ -118,3 +118,6 @@ README updaten met Code Conventions
 
 ## 22-1-2025:  
 **Workshop wrapping up**  
+
+Funda expo poster maken.
+![image](https://github.com/user-attachments/assets/98ca0cc9-acd5-4118-bb85-ab2db274da30)
