@@ -121,3 +121,10 @@ README updaten met Code Conventions
 
 Funda expo poster maken.
 ![image](https://github.com/user-attachments/assets/98ca0cc9-acd5-4118-bb85-ab2db274da30)
+
+## 23-1-2025:  
+*Sprint review: Oplevering bij de opdrachtgever*
+Langs kantoor gegaan voor de oplevering
+
+## 24-1-2025:  
+*Retrospect sprint 6*
