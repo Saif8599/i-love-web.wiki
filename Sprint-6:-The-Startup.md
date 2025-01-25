@@ -116,6 +116,10 @@ Commit: https://github.com/Saif8599/the-startup-responsive-interactive-website/c
 README updaten met Code Conventions
 - https://github.com/Saif8599/the-startup-responsive-interactive-website/blob/main/README.md
 
+## 21-1-2025:  
+**Feedback opdrachtgever** 
+- https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/26
+
 ## 22-1-2025:  
 **Workshop wrapping up**  
 
