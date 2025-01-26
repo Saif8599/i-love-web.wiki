@@ -83,7 +83,7 @@ Geleerd:
 
 ### Vasilis van Gemert
 
-Tijdens de lezing van Vasilis van Gemert werd ik geïnspireerd door zijn visie op creatieve en speelse projecten. Hij moedigde ons aan om ongebruikelijke ideeën te omarmen en buiten de gebaande paden te denken. 
+Tijdens de lezing van Vasilis van Gemert werd ik geïnspireerd door zijn visie op creatieve en speelse projecten. Hij moedigde ons aan om ongebruikelijke ideeën te omarmen en buiten de gebaande paden te denken. Vasilis liet ons een aantal van zijn eigen projecten zien, zoals het concept waarbij hij de achterkant van een schilderij toonde, en zijn passie voor het ontwerpen van klokken. Wat ik vooral waardeerde, was hoe hij de waarde van speelsheid in design benadrukte. Daarnaast legde hij het belang uit van echte toegankelijkheid op het web, vooral voor mensen met visuele beperkingen. Hij liet zien hoe toegankelijkheid niet alleen theoretisch is, maar ook praktisch moet worden benaderd. 
 
 # Week 3
 
