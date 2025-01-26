@@ -98,6 +98,8 @@ Vandaag ben ik gaan testen en heb ik feedback op gekregen op mijn interactie.
  
 ### Dave Bitter
 
+Dave introduceerde de app "Presi Parrot", die gebruik maakt van spraakherkenningstechnologie voor transcripties. Hij vertelde over de geschiedenis van spraakherkenning en hoe de technologie zich heeft ontwikkeld, van de jaren vijftig tot de opkomst van slimme systemen zoals Siri en Google Assistant. Wat ik leerde, is hoe webtechnieken steeds verder evolueren en hoe projecten zoals Project Fugu van Google nieuwe mogelijkheden bieden voor webontwikkelaars. Zijn uitleg over de praktische toepassing van spraakherkenning en de noodzaak om prestaties te optimaliseren voor een goede gebruikerservaring was erg waardevol.
+
 # Week 3  
 ## 20-1-2025:
 **Workshop over refactoring en code standaarden**
