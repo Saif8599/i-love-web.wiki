@@ -102,3 +102,6 @@ Geleerd:
 * Hoe je transform: translate() gebruikt om elementen te verplaatsen.
 * Hoe je transformaties kunt combineren voor coole animaties.
 * Dat subtiele bewegingen in CSS echt verschil kunnen maken voor de gebruikerservaring.
+
+## 18-9-2024: 
+**Dion Pieters**
