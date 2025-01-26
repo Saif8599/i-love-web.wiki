@@ -95,9 +95,8 @@ Vandaag ben ik gaan testen en heb ik feedback op gekregen op mijn interactie.
 - https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/23
 - https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/21
 - https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/22
-
-## 17-1-2025:  
-**Dave Bitter** 
+ 
+### Dave Bitter
 
 # Week 3  
 ## 20-1-2025:
