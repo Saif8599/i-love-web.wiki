@@ -81,6 +81,10 @@ Geleerd:
 * Hoe je handmatig kunt mergen als git niet werkt zoals je wilt.
 * Feedback gebruiken om je werk verder te verbeteren.
 
+### Vasilis van Gemert
+
+Tijdens de lezing van Vasilis van Gemert werd ik geïnspireerd door zijn visie op creatieve en speelse projecten. Hij moedigde ons aan om ongebruikelijke ideeën te omarmen en buiten de gebaande paden te denken. Vasilis liet ons een aantal van zijn eigen projecten zien, zoals het concept waarbij hij de achterkant van een schilderij toonde, en zijn passie voor het ontwerpen van klokken. Wat ik vooral waardeerde, was hoe hij de waarde van speelsheid in design benadrukte. Daarnaast legde hij het belang uit van echte toegankelijkheid op het web, vooral voor mensen met visuele beperkingen. Hij liet zien hoe toegankelijkheid niet alleen theoretisch is, maar ook praktisch moet worden benaderd. Het was een waardevolle les in zowel creativiteit als inclusiviteit.
+
 # Week 3
 
 ## 16-9-2024: 
@@ -102,6 +106,3 @@ Geleerd:
 * Hoe je transform: translate() gebruikt om elementen te verplaatsen.
 * Hoe je transformaties kunt combineren voor coole animaties.
 * Dat subtiele bewegingen in CSS echt verschil kunnen maken voor de gebruikerservaring.
-
-## 18-9-2024: 
-**Dion Pieters**
