@@ -54,6 +54,11 @@ Links:
 
 [Ontvangen review](https://github.com/Saif8599/all-human-accessible-website/issues/8)
 
+
+### Dion Pieters
+
+Dion deelde zijn ervaringen als frontend designer en developer. Hij vertelde over zijn carrièrepad van informatica in Arnhem naar het werken in een studio in Amsterdam, en hoe hij zich steeds meer richting development beweegt. Hij legde de nadruk op het belang van animaties en interactiviteit in een portfolio, en liet zien hoe je 3D-ervaringen kunt creëren met design- en developmenttechnieken. Zijn tips over het werken met tools zoals Figma en Next.js waren erg inspirerend. Wat ik vooral geleerd heb, is hoe belangrijk het is om creatief te zijn en niet te veel te denken in beperkingen, vooral als je design en development combineert.
+
 # Week 2
 ## 21-10-2024: 
 **kleur contrast**
