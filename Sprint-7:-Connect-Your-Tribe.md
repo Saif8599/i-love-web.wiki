@@ -4,7 +4,7 @@ Vandaag heb ik de sprintplanning opgesteld en georganiseerd met behulp van GitHu
 
 ### Tools en Technologieën
 
--**npm (Node Package Manager)**
+-**NPM (Node Package Manager)**
 
 ![image](https://github.com/user-attachments/assets/d612d5e6-ea90-4403-90bb-1ca684e43805)
 
