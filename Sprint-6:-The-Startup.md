@@ -2,29 +2,59 @@
 ## 6-1-2025:
 **Briefing van je opdrachtgever**  
 ### Wat hebben we gedaan?
-Funda kantoor voor meeting. briefing gehad en debriefing gemaakt.
+Vandaag zijn we naar het Funda-kantoor gegaan voor een meeting met de opdrachtgever. Tijdens deze sessie hebben we een briefing ontvangen over de wensen en verwachtingen voor het project.  
+
+Na de meeting hebben we een debriefing opgesteld om de belangrijkste punten uit de briefing duidelijk vast te leggen. Dit helpt ons om een goed begrip te hebben van de opdracht en duidelijke richtlijnen te hebben voor de volgende stappen.  
 
 ## 8-1-2025:  
 **Workshop Mobile first**  
-Schetsen gemaakt voor Funda design 
+
+### Wat hebben we gedaan?  
+Tijdens deze workshop hebben we gewerkt aan het principe van "mobile first" design. Dit houdt in dat we bij het ontwerpen van de interface eerst kijken naar de mobiele weergave en pas daarna uitbreiden naar grotere schermformaten.  
+
+We hebben schetsen gemaakt voor het Funda-design, waarbij de focus lag op een gebruiksvriendelijke en overzichtelijke lay-out voor smartphones. Deze schetsen vormen de basis voor verdere uitwerking van het design.  
+
+[Prototype naar HTML](https://github.com/users/Saif8599/projects/3?pane=issue&itemId=92995348&issue=Saif8599%7Cthe-startup-responsive-interactive-website%7C11)
 
 ## 10-1-2025:  
-**Code/Design-review Mobile First**  
-3 reviews ontvangen  
+**Code/Design-review: Mobile First ** 
+
+### Wat heb ik gedaan?  
+Ik heb een code/design-review uitgevoerd met de focus op het "mobile first" ontwerp. Hierbij heb ik waardevolle feedback ontvangen op de structuur en implementatie van mijn mobiele lay-out.  
+
+### Ontvangen Reviews  
+- [Review 1: Gebruik van responsieve elementen](https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/11#issuecomment-2582095473)  
+- [Review 2: Consistentie en visueel ontwerp](https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/11#issuecomment-2582145861)  
+- [Review 3: Optimalisaties voor prestaties](https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/11#issuecomment-2585212033)  
+
+### Belangrijke Lessen  
+Deze reviews benadrukken verbeterpunten rondom responsiviteit, consistentie en prestatieoptimalisaties, die ik zal verwerken in het verdere design- en ontwikkelproces.  
 
 # Week 2  
 ## 13-1-2025:
 **Workshop Interaction Design**
 
-![image](https://github.com/user-attachments/assets/969c3ca3-2013-4b0d-b9ce-9f492da7ea84)
+### Wat heb ik gedaan?  
+Tijdens deze workshop heb ik me gericht op het herkennen van 7 verschillende micro-interacties in user interfaces. Dit zijn kleine, subtiele veranderingen of animaties die bijdragen aan een vloeiende en gebruiksvriendelijke ervaring.  
 
-Feedback en feedforward van 7 micro interacties
-bron: 7 SECRETS FOR ENHANCING UX WITH MICRO-INTERACTIONS
+### Micro-interacties  
+Ik heb de volgende micro-interacties herkend en besproken:  
+1. **Bevestiging van acties:** Feedback na het klikken op een knop  
+2. **Laadindicaties:** Bijvoorbeeld een spinner tijdens het laden van content  
+3. **Statusupdates:** Real-time updates van content  
+4. **Visuele signalen:** Highlighting bij hover of focus  
+5. **Overgangen:** Vloeiende animaties tussen pagina’s of secties  
+6. **Content hints:** Tooltips of subtiele aanwijzingen  
+
+### Bron  
+De workshop was gebaseerd op inzichten uit *7 Secrets for Enhancing UX with Micro-Interactions*.  
+
+![Workshop Interaction Design](https://github.com/user-attachments/assets/969c3ca3-2013-4b0d-b9ce-9f492da7ea84)  
 
 ## 15-1-2025
 **Workshop Programming User Interaction**
 
-Usually, most of the interface animations lie between 200–600ms. Interactions like hover and feedbacks are around 300ms and elaborated motions like transitions are around 500ms.
+"Usually, most of the interface animations lie between 200–600ms. Interactions like hover and feedbacks are around 300ms and elaborated motions like transitions are around 500ms.""
 
 ### Disney's 12 Animatieprincipes
 
@@ -41,7 +71,7 @@ Usually, most of the interface animations lie between 200–600ms. Interactions 
 11. **Solid Drawing** – Realistische vormen en volumes.  
 12. **Appeal** – Visueel aantrekkelijk en duidelijk design.
 
-
+### Bron
 - https://m2.material.io/design/motion/speed.html#duration
 - https://medium.com/@ruthiran_b/disneys-motion-principles-in-designing-interface-animations-9ac7707a2b43
 
@@ -51,7 +81,7 @@ Usually, most of the interface animations lie between 200–600ms. Interactions 
 
 **HTML Image Maps**
 
-With HTML image maps, you can create clickable areas on an image.
+Een image map wordt gemaakt met het `<map>`-element en het gebruik van `<area>`-tags. Elk klikbaar gebied binnen de afbeelding wordt gespecificeerd door coördinaten in de vorm van rechthoeken, cirkels of polygonen.
 
 ![image](https://github.com/user-attachments/assets/f03900ff-0a3e-4e34-86ed-dab09b4082ac)
 ![image](https://github.com/user-attachments/assets/7c210b2e-37b7-4e67-ba1d-4fd88c0c836d)
@@ -80,17 +110,19 @@ With HTML image maps, you can create clickable areas on an image.
 
 ## 17-1-2025:
 **Code/Design-review User Testing**
-### User testing  
-Vandaag ben ik gaan testen en heb ik feedback op gekregen op mijn interactie.
 
-**Gegeven**
+### Wat heb ik gedaan?  
+Vandaag heb ik user testing uitgevoerd om de interactie van mijn ontwerp te evalueren. Tijdens de test heb ik gebruikers gevraagd om door de interface te navigeren en specifieke taken uit te voeren.  
+
+
+### Gegeven review
 
 - https://github.com/Brancovanbeek/funda/issues/9
 - https://github.com/Ravirkt/the-startup-responsive-interactive-website/issues/13
 - https://github.com/Matthijs217/the-startup-responsive-interactive-website/issues/11
 - https://github.com/Ties7/the-startup-responsive-interactive-website/issues/35
 
-**Gekregen**
+### Gekregen review
 
 - https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/23
 - https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/21
@@ -132,7 +164,15 @@ Funda expo poster maken.
 
 ## 23-1-2025:  
 *Sprint review: Oplevering bij de opdrachtgever*
-Langs kantoor gegaan voor de oplevering
+
+### Wat heb ik gedaan?  
+Vandaag ben ik naar het kantoor van de opdrachtgever gegaan voor de oplevering van het project. Tijdens deze sessie heb ik de resultaten gepresenteerd en besproken met de opdrachtgever.  
+
+### Belangrijkste punten van de oplevering  
+- **Presentatie van het werk:** Ik heb de gemaakte functionaliteiten en het design gepresenteerd, met de nadruk op de belangrijkste verbeteringen en toevoegingen.  
+- **Feedback:** De opdrachtgever gaf positieve feedback, maar had enkele suggesties voor kleine aanpassingen en verbeteringen.  
+
+[Code review Lars](https://github.com/Saif8599/the-startup-responsive-interactive-website/issues/26)
 
 ## 24-1-2025:  
 *Retrospect sprint 6*
