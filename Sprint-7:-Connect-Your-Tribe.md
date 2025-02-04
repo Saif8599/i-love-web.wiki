@@ -1,5 +1,5 @@
 # Week 1  
-## 4 februari 2025  
+## 4-2-2025  
 Vandaag heb ik de sprintplanning opgesteld en georganiseerd met behulp van GitHub Projects.
 
 ### Tools en Technologieën
