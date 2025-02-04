@@ -49,6 +49,8 @@ Ik heb de volgende micro-interacties herkend en besproken:
 ### Bron  
 De workshop was gebaseerd op inzichten uit *7 Secrets for Enhancing UX with Micro-Interactions*.  
 
+[7 Secrets for enhancing UX with micro interactions](https://webdesignerdepot.com/7-secrets-for-enhancing-ux-with-micro-interactions/)
+
 ![Workshop Interaction Design](https://github.com/user-attachments/assets/969c3ca3-2013-4b0d-b9ce-9f492da7ea84)  
 
 ## 15-1-2025
