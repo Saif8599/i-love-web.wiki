@@ -15,7 +15,7 @@ npm is een pakketbeheerder voor JavaScript die wordt gebruikt om externe modules
 
 ![image](https://github.com/user-attachments/assets/3d1a4d1b-ef10-43ec-ac44-7395c52a03fe)
 
-LiquidJS is een eenvoudige, expressieve en veilige template-engine gebaseerd op [Shopify Liquid](https://shopify.github.io/liquid/). Deze tool maakt het mogelijk om dynamische templates te bouwen. LiquidJS is vooral handig in combinatie met Jekyll-sites en GitHub Pages, en het biedt de flexibiliteit om content dynamisch in de templates in te voegen.
+LiquidJS is een eenvoudige, expressieve en veilige template-engine gebaseerd op Shopify Liquid. Deze tool maakt het mogelijk om dynamische templates te bouwen. LiquidJS is vooral handig in combinatie met Jekyll-sites en GitHub Pages, en het biedt de flexibiliteit om content dynamisch in de templates in te voegen.
 
 
 -**Node.js Backend Framework**
