@@ -32,7 +32,7 @@ Node.js wordt gebruikt om RESTful API's te bouwen. Het is een krachtig backend-f
 
 Routing, Views, Express, Liquid, JSON en onze API.
 
-Extra route toevoegen met data parsen
+**Extra route toevoegen met data parsen**
 ```javascript
 // Vul hier jouw eigen ID in (zie de instructies in de leertaak)
 const personID = 165;
@@ -57,3 +57,5 @@ app.get("/oefenen", async function (request, response) {
   });
 });
 ```
+### Bron
+[JSON Parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
