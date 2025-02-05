@@ -58,7 +58,6 @@ app.get("/oefenen", async function (request, response) {
 });
 ```
 
-![image](https://github.com/user-attachments/assets/c3f4803c-ff64-4a09-9072-f483652627b1)
 
 Met deze code kan je alle data weergeven : 
 
@@ -69,5 +68,8 @@ Met deze code kan je alle data weergeven :
 </details>
 
 ```
+![image](https://github.com/user-attachments/assets/c3f4803c-ff64-4a09-9072-f483652627b1)
+
+
 ### Bron
 [JSON Parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
