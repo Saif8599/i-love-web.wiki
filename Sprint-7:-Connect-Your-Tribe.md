@@ -32,3 +32,28 @@ Node.js wordt gebruikt om RESTful API's te bouwen. Het is een krachtig backend-f
 
 Routing, Views, Express, Liquid, JSON en onze API.
 
+Extra route toevoegen met data parsen
+```javascript
+// Vul hier jouw eigen ID in (zie de instructies in de leertaak)
+const personID = 165;
+
+// Doe een fetch naar een URL op de WHOIS API, ga pas verder als de fetch gelukt is
+const personResponse = await fetch(
+  "https://fdnd.directus.app/items/person/" + personID
+);
+
+// Lees van de response van die fetch het JSON object in, waar we iets mee kunnen doen
+const personResponseJSON = await personResponse.json();
+
+// Alle data vanuit custom parsen
+personResponseJSON.data.custom = JSON.parse(personResponseJSON.data.custom);
+
+// Om Views weer te geven, heb je Routes nodig
+// Maak een GET route voor de oefenen (als /oefenen)
+app.get("/oefenen", async function (request, response) {
+  // Render oefenen.liquid uit de Views map en geef de opgehaalde data mee, in een variabele genaamd person
+  response.render("oefenen.liquid", {
+    person: personResponseJSON.data
+  });
+});
+```
