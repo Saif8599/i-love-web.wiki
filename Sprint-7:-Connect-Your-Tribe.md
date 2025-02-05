@@ -29,3 +29,6 @@ Node.js wordt gebruikt om RESTful API's te bouwen. Het is een krachtig backend-f
 
 ## 5-2-2025:
 **Workshop REST API en JSON**  
+
+Routing, Views, Express, Liquid, JSON en onze API.
+
