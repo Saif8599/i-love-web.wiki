@@ -70,6 +70,25 @@ Met deze code kan je alle data weergeven :
 ```
 ![image](https://github.com/user-attachments/assets/c3f4803c-ff64-4a09-9072-f483652627b1)
 
+### How to Use Conventional Commits in Your Workflow
+
+**Conventional Commits** is een standaard voor gestructureerde commit messages die het ontwikkelproces verduidelijken en samenwerking bevorderen. Het formaat is:  
+`<type>[optional scope]: <description>`
+
+#### Veelgebruikte Types
+- **feat:** Nieuwe functionaliteit (bijv. `feat(auth): voeg login-functionaliteit toe`)  
+- **fix:** Bugfixes (bijv. `fix: los crash op bij aanmelden`)  
+- **docs:** Documentatie-updates (bijv. `docs: voeg API-voorbeelden toe`)  
+- **chore:** Onderhoudstaken zonder directe impact (bijv. `chore: update dependencies`)  
+
+#### Waarom Gebruiken?
+- **Duidelijkheid:** Commit messages geven direct de intentie van een wijziging weer.  
+- **Debuggen:** Helpt snel de oorzaak van bugs te traceren.  
+
+Met deze methode blijft de commitgeschiedenis gestructureerd en begrijpelijk.
 
 ### Bron
-[JSON Parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
+
+-[JSON Parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
+
+-[Conventional Commits](https://dev.to/itxshakil/commit-like-a-pro-a-beginners-guide-to-conventional-commits-34c3#bonus-tips-mastering-commit-message-references)
