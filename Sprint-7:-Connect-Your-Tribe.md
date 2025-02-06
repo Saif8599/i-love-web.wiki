@@ -90,13 +90,13 @@ Met deze code kan je alle data weergeven :
 **Conventional Commits** is een standaard voor gestructureerde commit messages die het ontwikkelproces verduidelijken en samenwerking bevorderen. Het formaat is:  
 `<type>[optional scope]: <description>`
 
-#### Veelgebruikte Types
+#### Veelgebruikte types
 - **feat:** Nieuwe functionaliteit (bijv. `feat(auth): voeg login-functionaliteit toe`)  
 - **fix:** Bugfixes (bijv. `fix: los crash op bij aanmelden`)  
 - **docs:** Documentatie-updates (bijv. `docs: voeg API-voorbeelden toe`)  
 - **chore:** Onderhoudstaken zonder directe impact (bijv. `chore: update dependencies`)  
 
-#### Waarom Gebruiken?
+#### Waarom gebruiken?
 - **Duidelijkheid:** Commit messages geven direct de intentie van een wijziging weer.  
 - **Debuggen:** Helpt snel de oorzaak van bugs te traceren.  
 
