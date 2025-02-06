@@ -29,10 +29,25 @@ Node.js wordt gebruikt om RESTful API's te bouwen. Het is een krachtig backend-f
 
 ## 5-2-2025:
 **Workshop REST API en JSON**  
+### Waar ging het over?
 
-Routing, Views, Express, Liquid, JSON en onze API.
+Vandaag ging de workshop over hoe je data in je webapp kunt ophalen en tonen. We hebben het gehad over:
 
+1. **Routing:** Routes instellen om pagina’s aan elkaar te koppelen.
+
+2. **Views:** Pagina's dynamisch maken zodat je data direct kan laten zien.
+
+3. **Express:** Een handige tool om sneller backend-functionaliteiten te maken.
+
+4. **Liquid:** Een template-engine die je helpt om makkelijk dynamische HTML-pagina’s te bouwen.
+
+5. **JSON:** Een formaat om data netjes uit te wisselen.
+
+6. **API:**  REST AI gebruiken die data levert.
+
+Hiermee kun je data netjes laten zien op je site:
 **Extra route toevoegen met data parsen**
+
 ```javascript
 // Vul hier jouw eigen ID in (zie de instructies in de leertaak)
 const personID = 165;
