@@ -107,3 +107,12 @@ Met deze methode blijft de commitgeschiedenis gestructureerd en begrijpelijk.
 -[JSON Parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
 -[Conventional Commits](https://dev.to/itxshakil/commit-like-a-pro-a-beginners-guide-to-conventional-commits-34c3#bonus-tips-mastering-commit-message-references)
+
+## 7-2-2025:
+**Code/Design-review**  
+
+3 reviews gegeven :
+
+https://github.com/Safae-e/connect-your-tribe-profile-card/issues/1#issuecomment-2642593929
+https://github.com/DeBosOs/connect-your-tribe-profile-card/issues/1#issuecomment-2642519008
+https://github.com/OFRqq/connect-your-tribe-profile-card/issues/1#issuecomment-2642547644
