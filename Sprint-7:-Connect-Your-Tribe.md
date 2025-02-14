@@ -1,5 +1,6 @@
 # Week 1  
 ## 4-2-2025  
+**Sprint planning Connect Your Tribe**
 Vandaag heb ik de sprintplanning opgesteld en georganiseerd met behulp van GitHub Projects.
 
 ### Tools en Technologieën
@@ -116,3 +117,22 @@ Met deze methode blijft de commitgeschiedenis gestructureerd en begrijpelijk.
 https://github.com/Safae-e/connect-your-tribe-profile-card/issues/1#issuecomment-2642593929
 https://github.com/DeBosOs/connect-your-tribe-profile-card/issues/1#issuecomment-2642519008
 https://github.com/OFRqq/connect-your-tribe-profile-card/issues/1#issuecomment-2642547644
+
+
+## 10-2-2025:
+**Workshop Squadpage**  
+### Waar ging het over?
+
+## 12-2-2025:
+**Workshop Filteren en Sorteren**  
+### Waar ging het over?
+
+## 13-2-2025:
+**Url structureren**  
+### Ontdekkingen
+
+| Feature            | `{% include %}`  | `{% render %}`  |
+|--------------------|------------------|-----------------|
+| **Hoe wordt de partial geladen?** | Direct in de huidige scope | In een **eigen, geïsoleerde** scope |
+| **Heeft toegang tot de ouder-variabelen?** | ✅ Ja, krijgt alle variabelen uit de parent | ❌ Nee, krijgt alleen de meegegeven variabelen |
+| **Kan variabelen wijzigen?** | ✅ Ja, gebruikt dezelfde scope | ❌ Nee, variabelen blijven binnen de partial |
