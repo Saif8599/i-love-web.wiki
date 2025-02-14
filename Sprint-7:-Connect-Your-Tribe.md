@@ -122,10 +122,12 @@ https://github.com/OFRqq/connect-your-tribe-profile-card/issues/1#issuecomment-2
 ## 10-2-2025:
 **Workshop Squadpage**  
 ### Waar ging het over?
+- 
 
 ## 12-2-2025:
 **Workshop Filteren en Sorteren**  
 ### Waar ging het over?
+- 
 
 ## 13-2-2025:
 **Url structureren**  
