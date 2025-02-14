@@ -138,3 +138,5 @@ https://github.com/OFRqq/connect-your-tribe-profile-card/issues/1#issuecomment-2
 | **Hoe wordt de partial geladen?** | Direct in de huidige scope | In een **eigen, geïsoleerde** scope |
 | **Heeft toegang tot de ouder-variabelen?** | ✅ Ja, krijgt alle variabelen uit de parent | ❌ Nee, krijgt alleen de meegegeven variabelen |
 | **Kan variabelen wijzigen?** | ✅ Ja, gebruikt dezelfde scope | ❌ Nee, variabelen blijven binnen de partial |
+| **Prop hoeft niet meegegeven te worden** | ✅ Ja, gebruikt de variabelen van de ouder | ❌ Nee, moet expliciet worden meegegeven |
+
