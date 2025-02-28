@@ -140,3 +140,52 @@ https://github.com/OFRqq/connect-your-tribe-profile-card/issues/1#issuecomment-2
 | **Kan variabelen wijzigen?** | ✅ Ja, gebruikt dezelfde scope | ❌ Nee, variabelen blijven binnen de partial |
 | **Prop hoeft niet meegegeven te worden** | ✅ Ja, gebruikt de variabelen van de parent| ❌ Nee, moet expliciet worden meegegeven |
 
+# Week 3  
+## 24-2-2025  
+
+## 26-2-2025
+**Sprint planning Connect Your Tribe**
+
+## 28-2-2025  
+**Sprint planning Connect Your Tribe**
+
+## 4-2-2025  
+**Sprint planning Connect Your Tribe**
+
+# week 4
+## 4-2-2025  
+**Workshop User Generated Content**
+
+## 4-2-2025  
+**WRAP-UP**
+
+## 4-2-2025  
+**Retrospect sprint 7**
+
+1. Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt - 3
+2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt - 3
+3. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js - 3
+4. Ik kan met commando’s in de terminal een NodeJS project stoppen en starten - 3
+5. Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen - 3
+6. Ik heb een strategie voor debuggen in NodeJS - 2
+7. Ik kan uitleggen wat Express.js doet en waarom het nodig is om met NodeJS een website te bouwen - 3
+8. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken - 3 
+9. Ik weet wat request en response argumenten zijn ineen functie voor het laden van data - 3
+10. Ik heb gebruik gemaakt van een request parameter om specifieke data te laden - 3 
+11. Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken - 3
+12. Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina - 3
+13. Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken - 3
+14. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view - 3
+15. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen - 3
+16. Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld - 2
+17. Ik heb een strategie voor debuggen in Liquid - 3
+18. Ik kan data fetchen uit een REST API - 3
+19. Ik snap het verschil tussen HTTP requests van de methodes GET en POST - 3
+20. Ik kan data uit een REST API filteren of sorteren - 3
+21. Ik snap wat het async keyword doet in JavaScriptcode - 3
+22. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON - 2
+23. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten - 2
+24. Ik kan formulier data die is ge-POST opslaan ineen variabele op de server en gebruiken bij het renderen van een pagina - 3
+25. Ik kan formulier data die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API - 2
+
+71 punten
