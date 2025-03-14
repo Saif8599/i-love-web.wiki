@@ -18,6 +18,8 @@
 ## 13-3-2025  
 **Sprint review met de opdrachtgever**
 
+https://github.com/Saif8599/server-side-rendering-server-side-website/issues/12
+
 ## 14-3-2025  
 **Retrospect sprint 8**
 
