@@ -140,26 +140,20 @@ https://github.com/OFRqq/connect-your-tribe-profile-card/issues/1#issuecomment-2
 | **Kan variabelen wijzigen?** | ✅ Ja, gebruikt dezelfde scope | ❌ Nee, variabelen blijven binnen de partial |
 | **Prop hoeft niet meegegeven te worden** | ✅ Ja, gebruikt de variabelen van de parent| ❌ Nee, moet expliciet worden meegegeven |
 
+## 14-2-2025:
+**Code/Design-review**  
+
 # Week 3  
+**Voorjaarsvakantie**
+
+# Week 4  
 ## 24-2-2025  
-
-## 26-2-2025
-**Sprint planning Connect Your Tribe**
-
-## 28-2-2025  
-**Sprint planning Connect Your Tribe**
-
-## 4-2-2025  
-**Sprint planning Connect Your Tribe**
-
-# week 4
-## 4-2-2025  
 **Workshop User Generated Content**
 
-## 4-2-2025  
+## 26-2-2025
 **WRAP-UP**
 
-## 4-2-2025  
+## 28-2-2025  
 **Retrospect sprint 7**
 
 1. Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt - 3
