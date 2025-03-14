@@ -2,6 +2,8 @@
 ## 3-3-2025  
 **Sprintplanning Server-Side Rendering + Briefing van de opdrachtgever**
 
+https://github.com/Saif8599/server-side-rendering-server-side-website/issues/1
+
 ## 5-3-2025  
 **Workshop Templating met JSON data**
 
