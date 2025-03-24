@@ -2,6 +2,9 @@
 ## 24-3-2025  
 **Workshop Progressive Enhancement**
 
+1. Bepaal eerst de core functionality van wat je gaat maken
+2. Bouw die functionaliteit met de simpelste techniek (meestal HTML, met een klein beetje Mobile First CSS voor de huisstijl)
+3. Voeg daarna extra enhancements toe met CSS en client-side JS, om de User Experience te verbeteren (de leukste stap!)
 
 ```
 <h1>Frontend design & development</h1>
