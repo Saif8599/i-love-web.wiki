@@ -141,8 +141,9 @@ https://github.com/OFRqq/connect-your-tribe-profile-card/issues/1#issuecomment-2
 | **Prop hoeft niet meegegeven te worden** | ✅ Ja, gebruikt de variabelen van de parent| ❌ Nee, moet expliciet worden meegegeven |
 
 ## 14-2-2025:
-**Code/Design-review**  
-We ♥ Web met [Kilian Valkhof](https://kilianvalkhof.com/) Polypane
+**Code/Design-review**
+
+### We ♥ Web met [Kilian Valkhof](https://kilianvalkhof.com/)
 
 # Week 3  
 **Voorjaarsvakantie**
@@ -156,6 +157,8 @@ We ♥ Web met [Kilian Valkhof](https://kilianvalkhof.com/) Polypane
 
 ## 28-2-2025  
 **Retrospect sprint 7**
+
+### Vragenlijst
 
 1. Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt - 3
 2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt - 3
