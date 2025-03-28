@@ -20,9 +20,15 @@
 ```
 Audio core functionaliteit = Het horen van de audio na het klikken
 
-
-## 25-3-2025  
-****
-
 ## 26-2-2025  
-****
+**Code/Design Review - Device Lab**
+
+Reviews gegeven:
+* https://github.com/DeBosOs/the-web-is-for-everyone-interactive-functionality/issues/3
+* https://github.com/miel775/the-web-is-for-everyone-interactive-functionality/issues/8
+* https://github.com/OFRqq/the-web-is-for-everyone-interactive-functionality/issues/10
+
+Reviuws gekregen:
+* https://github.com/Saif8599/the-web-is-for-everyone-interactive-functionality/issues/9
+* https://github.com/Saif8599/the-web-is-for-everyone-interactive-functionality/issues/8
+* https://github.com/Saif8599/the-web-is-for-everyone-interactive-functionality/issues/7
