@@ -142,6 +142,7 @@ https://github.com/OFRqq/connect-your-tribe-profile-card/issues/1#issuecomment-2
 
 ## 14-2-2025:
 **Code/Design-review**  
+We ♥ Web met [Kilian Valkhof](https://kilianvalkhof.com/) Polypane
 
 # Week 3  
 **Voorjaarsvakantie**
