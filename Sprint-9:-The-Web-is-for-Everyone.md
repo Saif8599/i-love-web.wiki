@@ -32,3 +32,9 @@ Reviuws gekregen:
 * https://github.com/Saif8599/the-web-is-for-everyone-interactive-functionality/issues/9
 * https://github.com/Saif8599/the-web-is-for-everyone-interactive-functionality/issues/8
 * https://github.com/Saif8599/the-web-is-for-everyone-interactive-functionality/issues/7
+
+# week 2
+## 1-4-2025  
+**Workshop Client-Side Fetch met Server-side partials**
+
+![image](https://github.com/user-attachments/assets/cf345c1b-4088-4dc0-9f3c-8473274984db)
