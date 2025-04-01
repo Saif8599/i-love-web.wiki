@@ -36,5 +36,6 @@ Reviuws gekregen:
 # week 2
 ## 1-4-2025  
 **Workshop Client-Side Fetch met Server-side partials**
+### Hierarchy of User Needs
 
 ![image](https://github.com/user-attachments/assets/cf345c1b-4088-4dc0-9f3c-8473274984db)
