@@ -39,3 +39,13 @@ Reviuws gekregen:
 ### Hierarchy of User Needs
 
 ![image](https://github.com/user-attachments/assets/cf345c1b-4088-4dc0-9f3c-8473274984db)
+
+Empty state en Ideal state nodig om te beginnen voordat je daarna kan “enhancen”—met client-side JavaScript. 
+
+dus :
+
+Loading State – Geeft aan dat content of data wordt geladen.
+
+Error State – Laat zien dat er iets mis is gegaan, bijvoorbeeld een foutmelding bij een mislukte API-call.
+
+Success State – Bevestigt dat een actie is voltooid na het opslaan van data.
