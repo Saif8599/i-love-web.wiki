@@ -49,3 +49,5 @@ Loading State – Geeft aan dat content of data wordt geladen.
 Error State – Laat zien dat er iets mis is gegaan, bijvoorbeeld een foutmelding bij een mislukte API-call.
 
 Success State – Bevestigt dat een actie is voltooid na het opslaan van data.
+
+Loading state [wait times](https://primer.style/product/ui-patterns/loading/#adapting-to-different-wait-times) 
