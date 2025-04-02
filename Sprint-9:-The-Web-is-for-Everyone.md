@@ -53,3 +53,6 @@ Success State – Bevestigt dat een actie is voltooid na het opslaan van data.
 Loading state [wait times](https://primer.style/product/ui-patterns/loading/#adapting-to-different-wait-times)
 ![image](https://github.com/user-attachments/assets/f64ecddc-6a5b-47d5-ae0a-4b42cf1d4183)
  
+### Ontdekkingen
+
+https://www.quora.com/How-do-I-add-a-WhatsApp-API-to-HTML
