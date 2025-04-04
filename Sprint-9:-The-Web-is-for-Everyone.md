@@ -56,3 +56,7 @@ Loading state [wait times](https://primer.style/product/ui-patterns/loading/#ada
 ### Ontdekkingen
 
 https://www.quora.com/How-do-I-add-a-WhatsApp-API-to-HTML
+
+## 4-4-2025  
+**Retrospect sprint 9**
+### Vragenlijst - Lerend vermogen
