@@ -1,6 +1,6 @@
 # week 1
 ## 13-4-2025  
-** Sprintplanning + Workshop Performance**
+**Sprintplanning + Workshop Performance**
 
 Repo klaarzetten, Project board koppelen, Issues verplaatsen met description & Label het issue met de MoSCoW methode.
 
