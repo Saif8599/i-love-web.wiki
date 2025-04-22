@@ -13,3 +13,5 @@ The MoSCoW method is a prioritization technique. It is used in [software develop
 ## 22-4-2025  
 **Workshop Perceived Performance**
 azy loading, loading states en hoe je er voor kan zorgen dat gebruikers een website als snel ervaren, Visual delay time
+
+https://stephaniewalter.design/
