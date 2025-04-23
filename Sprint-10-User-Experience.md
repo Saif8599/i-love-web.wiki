@@ -56,7 +56,7 @@ We kunnen in CSS backgrounds ook responsive images gebruiken dmv image-set. Hier
 
 Zonder format:
 
-![image](https://github.com/user-attachments/assets/094d46ce-22d8-4152-8d65-103c46a941bc)
+![image](https://github.com/user-attachments/assets/531646c5-95e9-43ea-98be-d80870d0ff20)
 
 
 Met format: 
