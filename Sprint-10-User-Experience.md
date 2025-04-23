@@ -38,12 +38,16 @@ srcset, picture in html en image-set in CSS (voor backgrounds)
 - [responsive images](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/#assets-optimizations) 
 
 **Picture**
-* Picture is een element waar we verschillende <source> elementen aan kunnen meegeven en een default, zodat we de browser op weg helpen met de juiste afbeelding te kiezen. Picture wordt ook veel voor art direction gebruikt. Denk aan een portrait foto die goed werkt op mobiel maar een andere ratio moet krijgen op desktop.
+Picture is een element waar we verschillende <source> elementen aan kunnen meegeven en een default, zodat we de browser op weg helpen met de juiste afbeelding te kiezen. Picture wordt ook veel voor art direction gebruikt. Denk aan een portrait foto die goed werkt op mobiel maar een andere ratio moet krijgen op desktop.
 
 [MDN documentatie picture](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture)
 
 **Srcset**
-* We kunnen het srcset attribuut gebruiken in <img> en in <source> elementen. Hiermee kunnen we de browser vertellen dat we verschillende afbeeldingsformaten hebben zodat het zelfde de juiste keuze kan maken. In combinatie met het sizes attribuut kun je de browser ook op weg helpen met verschillende media queries, dit wordt wel [snel ingewikkeld](https://cloudfour.com/thinks/responsive-images-the-simple-way/).
+We kunnen het srcset attribuut gebruiken in <img> en in <source> elementen. Hiermee kunnen we de browser vertellen dat we verschillende afbeeldingsformaten hebben zodat het zelfde de juiste keuze kan maken. In combinatie met het sizes attribuut kun je de browser ook op weg helpen met verschillende media queries, dit wordt wel [snel ingewikkeld](https://cloudfour.com/thinks/responsive-images-the-simple-way/).
 
 [MDN documentatie srcset](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/srcset)
 
+**Image-set**
+We kunnen in CSS backgrounds ook responsive images gebruiken dmv image-set. Hier kun je een ook weer een lijstje aan formats meegeven zodat de browser zelf kan kiezen welke het serveert.
+
+[MDN documentatie image-set](https://developer.mozilla.org/en-US/docs/Web/CSS/image/image-set)
