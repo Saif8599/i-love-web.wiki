@@ -28,7 +28,7 @@ image formats WebP voor betere compressie van afbeeldingen, AVIF beter en mooier
     <source type="image/avif" srcset="plaatje.avif">
     //Tweede
     <source type="image/webp" srcset="plaatje.webp">
-    // Als laatste
+    // Als laatste als beide niet gesupporterd word
     <img src="plaatje.png" alt="Plaatje" width="400" height="300" decoding="async">
   </picture>
 ```
