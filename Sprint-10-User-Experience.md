@@ -15,3 +15,20 @@ The MoSCoW method is a prioritization technique. It is used in [software develop
 azy loading, loading states en hoe je er voor kan zorgen dat gebruikers een website als snel ervaren, Visual delay time
 
 https://stephaniewalter.design/
+
+# week 2
+## 22-4-2025  
+**Workshop Perceived Performance**
+ 
+image formats WebP voor betere compressie van afbeeldingen, AVIF beter en mooier maar minder ondersteund. ook animaties. Progressive enchantment laag 2.
+
+`
+ <picture>
+    //Eerste
+    <source type="image/avif" srcset="plaatje.avif">
+    //Tweede
+    <source type="image/webp" srcset="plaatje.webp">
+    // Als laatste
+    <img src="plaatje.png" alt="Plaatje" width="400" height="300" decoding="async">
+  </picture>
+`
