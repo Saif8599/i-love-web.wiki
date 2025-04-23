@@ -22,7 +22,7 @@ https://stephaniewalter.design/
  
 image formats WebP voor betere compressie van afbeeldingen, AVIF beter en mooier maar minder ondersteund. ook animaties. Progressive enchantment laag 2.
 
-`
+```HTML
  <picture>
     //Eerste
     <source type="image/avif" srcset="plaatje.avif">
@@ -31,4 +31,4 @@ image formats WebP voor betere compressie van afbeeldingen, AVIF beter en mooier
     // Als laatste
     <img src="plaatje.png" alt="Plaatje" width="400" height="300" decoding="async">
   </picture>
-`
+```
