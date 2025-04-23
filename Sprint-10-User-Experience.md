@@ -51,3 +51,12 @@ We kunnen het srcset attribuut gebruiken in <img> en in <source> elementen. Hier
 We kunnen in CSS backgrounds ook responsive images gebruiken dmv image-set. Hier kun je een ook weer een lijstje aan formats meegeven zodat de browser zelf kan kiezen welke het serveert.
 
 [MDN documentatie image-set](https://developer.mozilla.org/en-US/docs/Web/CSS/image/image-set)
+
+### Responsive images test
+
+Zonder format:
+![image](https://github.com/user-attachments/assets/094d46ce-22d8-4152-8d65-103c46a941bc)
+
+
+Met format: 
+![image](https://github.com/user-attachments/assets/1312bcd2-5b75-4bbc-a9e6-ab859702bb0c)
