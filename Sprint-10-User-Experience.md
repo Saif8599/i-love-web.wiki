@@ -62,3 +62,18 @@ Zonder format:
 Met format: 
 
 ![image](https://github.com/user-attachments/assets/1312bcd2-5b75-4bbc-a9e6-ab859702bb0c)
+
+### Delivery Optimizations
+ 
+* loading="lazy" Bepaalt wanneer de afbeelding wordt opgehaald van de server.
+
+"Lazy": Laadt de afbeelding pas wanneer hij bijna in beeld is (tijdens scrollen).
+Zonder "lazy": Laadt de afbeelding meteen (ook als hij ver onderaan de pagina staat).
+
+* decoding="async" Bepaalt wanneer de afbeelding wordt gedecodeerd (na het ophalen).
+
+"Async": Decodeert de afbeelding op de achtergrond, zonder de weergave van de pagina te blokkeren.
+Zonder "async": De browser kan even pauzeren met renderen tot de afbeelding klaar is ("sync").
+
+
+
