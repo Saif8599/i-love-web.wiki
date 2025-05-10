@@ -84,54 +84,64 @@ Zonder "async": De browser kan even pauzeren met renderen tot de afbeelding klaa
 
 ### Vragenlijst Blok 4, voor Lerend Vermogen
 
-* Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
+**Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten**
+* Ja ik begrijp de verschillen. Ik gebruik client-side voor dynamische pagina aanpassingen en server-side voor dataverwerking.
 
+**Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen**
+1. Server-side: console.log().
+2. Client-side: Chrome DevTools (breakpoints en network tab).
+3. Liquid: {{ | json }} voor data inspectie.
 
-* Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
+**Ik kan GET en POST routes aanmaken en request parameters gebruiken **
+* Ja zie [server.js L104-L153](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/server.js#L104-L153)
 
-* Ik kan GET en POST routes aanmaken en request parameters gebruiken 
+**Ik kan server-side JSON data fetchen uit een REST API**
+* Ja zie [server.js L47-L62](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/server.js#L47-L62) 
 
-* Ik kan server-side JSON data fetchen uit een REST API
+**Ik kan data uit een REST API filteren of sorteren**
+* Ja zie [server.js L50-L52](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/server.js#L50-L52) 
 
-* Ik kan data uit een REST API filteren of sorteren
+**Ik snap wat het async keyword doet in JavaScript code**
+* Ja een async functie word uitgevoerd terwijl mijn code doorloopt. Maar bij een await functie pauzeert het hier tot het klaar is.
+
+**Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON**
+* Ja try/catch block zijn er om errors af te vangen bij JSON parsing.
+
+**Ik kan met een client-side fetch een werkend formulier verrijken**
+* Ja ik voeg een eventListener toe aan een formulier en gebruik preventDefault() om te zorgen dat het pagina niet opnieuw reload.
+
+**Ik kan multi-page en single-page view transitions inzetten en aanpassen**
+* 
+
+Ik kan verschillende manieren van responsive images uitleggen en toepassen
  
-* Ik snap wat het async keyword doet in JavaScript code
+Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
 
-* Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
 
-* Ik kan met een client-side fetch een werkend formulier verrijken
+Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
 
-* Ik kan multi-page en single-page view transitions inzetten en aanpassen
+Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
 
-* Ik kan verschillende manieren van responsive images uitleggen en toepassen
+Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
  
-* Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
+Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
 
-* Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
+Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
 
-* Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
+Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
 
-* Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
+Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
 
-* Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
+Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
  
-* Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
+Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
 
-* Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
+Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
 
-* Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
+Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
 
-* Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
+Ik kan scroll-driven animations inzetten om de UI beter te maken
 
-* Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
- 
-* Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
-
-* Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
-
-* Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
-
-* Ik kan scroll-driven animations inzetten om de UI beter te maken
-
-* Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
  
