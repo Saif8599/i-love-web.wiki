@@ -92,7 +92,7 @@ Zonder "async": De browser kan even pauzeren met renderen tot de afbeelding klaa
 2. Client-side: Chrome DevTools (breakpoints en network tab).
 3. Liquid: {{ | json }} voor data inspectie.
 
-**Ik kan GET en POST routes aanmaken en request parameters gebruiken **
+**Ik kan GET en POST routes aanmaken en request parameters gebruiken**
 * Ja zie [server.js L104-L153](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/server.js#L104-L153)
 
 **Ik kan server-side JSON data fetchen uit een REST API**
@@ -111,37 +111,38 @@ Zonder "async": De browser kan even pauzeren met renderen tot de afbeelding klaa
 * Ja ik voeg een eventListener toe aan een formulier en gebruik preventDefault() om te zorgen dat het pagina niet opnieuw reload.
 
 **Ik kan multi-page en single-page view transitions inzetten en aanpassen**
-* 
+* Nee ik heb nog geen single-page transition maar maak wel gebruik van multi-page transition.
 
-Ik kan verschillende manieren van responsive images uitleggen en toepassen
+**Ik kan verschillende manieren van responsive images uitleggen en toepassen**
+* Ja Ik gebruik <picture> met srcset + sizes voor resolutieswitches. Zie voorbeeld [stekje-item.liquid L4-L27](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/views/partials/stekje-item.liquid#L4-L27)
  
-Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
+**Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen**
 
-Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
+**Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement**
 
-Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
+**Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers**
 
-Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
+**Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten**
 
-Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
+**Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop**
  
-Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
+**Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen**
 
-Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
+**Ik weet hoe ik formulieren pro-actief kan valideren met client-side code**
 
-Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
+**Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf**
 
-Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
+**Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen**
 
-Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
+**Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren**
  
-Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
+**Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen**
 
-Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
+**Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren**
 
-Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
+**Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen**
 
-Ik kan scroll-driven animations inzetten om de UI beter te maken
+**Ik kan scroll-driven animations inzetten om de UI beter te maken**
 
-Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
+**Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS**
  
