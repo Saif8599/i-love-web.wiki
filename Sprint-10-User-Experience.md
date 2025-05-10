@@ -111,7 +111,7 @@ Zonder "async": De browser kan even pauzeren met renderen tot de afbeelding klaa
 * Ja ik voeg een eventListener toe aan een formulier en gebruik preventDefault() om te zorgen dat het pagina niet opnieuw reload.
 
 **Ik kan multi-page en single-page view transitions inzetten en aanpassen**
-* Nee ik heb nog geen single-page transition maar maak wel gebruik van multi-page transition.
+* Nee ik heb nog geen single-page transition maar maak wel gebruik van multi-page transition. Zie [stylesheet L164-L166](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/public/styles/stylesheet.css#L164-L166)
 
 **Ik kan verschillende manieren van responsive images uitleggen en toepassen**
 * Ja Ik gebruik <picture> met srcset + sizes voor resolutieswitches. Zie voorbeeld [stekje-item.liquid L4-L27](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/views/partials/stekje-item.liquid#L4-L27)
