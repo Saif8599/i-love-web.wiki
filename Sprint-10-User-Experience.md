@@ -130,24 +130,34 @@ Zie voorbeeld [stekje-item.liquid L4-L27](https://github.com/Saif8599/user-exper
 * Ja zie voorbeeld [likedStekjes.liquid L10C9-L57](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/views/likedStekjes.liquid#L10C9-L57) hoe ik gebruik maan van een loop om stekjes te tonen als likedStekjes bestaat. 
 
 **Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop**
+* Nee ik weet ze nog niet allemaal.
  
 **Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen**
+* Ja ik kan dit al maar heb het nog niet toegepast.
 
 **Ik weet hoe ik formulieren pro-actief kan valideren met client-side code**
+* Ja doormiddel van een HTML input attribute `required`
 
 **Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf**
+* Eerst niet maar nu wel `Rule #1: Don't use ARIA, use native HTML instead`
 
 **Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen**
+* Ja dat komt meestal door images zonder width of height. Je meet het met lighthouse.
 
 **Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren**
- 
+* Ja LCP (large contentful paint), INP (interaction to next paint), CLS (cumulative layout shift).
+
 **Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen**
+* Ja met skeletons of lazy loading kan je dit toepassen. Dit zorgt voor een betere UX.
 
 **Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren**
+* Ja zie hier een voorbeeld van een loading en success state [stekje-card.liquid](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/views/partials/stekje-card.liquid)
 
 **Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen**
-
+* Ja door gebruik te maken van micro-interacties zoals hover en transities.
+ 
 **Ik kan scroll-driven animations inzetten om de UI beter te maken**
+* Nee ik heb dat geprobeerd maar het is me niet gelukt
 
 **Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS**
- 
+* Nee ik weet alleen In CSS met @supports
