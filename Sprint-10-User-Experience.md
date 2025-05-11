@@ -114,15 +114,20 @@ Zonder "async": De browser kan even pauzeren met renderen tot de afbeelding klaa
 * Nee ik heb nog geen single-page transition maar maak wel gebruik van multi-page transition. Zie [stylesheet L164-L166](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/public/styles/stylesheet.css#L164-L166)
 
 **Ik kan verschillende manieren van responsive images uitleggen en toepassen**
-* Ja Ik gebruik <picture> met srcset + sizes voor resolutieswitches. Zie voorbeeld [stekje-item.liquid L4-L27](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/views/partials/stekje-item.liquid#L4-L27)
+* Ja Ik gebruik `<picture>` met srcset + sizes voor resolutieswitches.
+Zie voorbeeld [stekje-item.liquid L4-L27](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/views/partials/stekje-item.liquid#L4-L27)
  
 **Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen**
+* Ja ik gebruik de Lighthouse performance test via chrome devtools en kijk naar loading performance, interactivity en de visual stability van de pagina. Dit kan opgelost worden met lazy loading.
 
 **Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement**
+* Ja eerst bouw ik een een werkende HTML/CSS basis en daarna voeg ik JS toe voor verbeteringen.
 
 **Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers**
+* Ja je kan @supports gebruiken in CSS als het browser ondersteunt word. 
 
 **Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten**
+* Ja zie voorbeeld [likedStekjes.liquid L10C9-L57](https://github.com/Saif8599/user-experience-enhanced-website/blob/main/views/likedStekjes.liquid#L10C9-L57) hoe ik gebruik maan van een loop om stekjes te tonen als likedStekjes bestaat. 
 
 **Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop**
  
