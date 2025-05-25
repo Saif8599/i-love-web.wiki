@@ -27,4 +27,14 @@ Immediately sets properties of the target(s) accordingly - essentially a zero-du
 https://codepen.io/Sidstumple/pen/pvvYKeo?editors=1010
 
 ## 21-5-2025  
-**Workshop Client-Side scripting voor UX**
+**Workshop Client-Side scripting voor UX*
+
+## 23-5-2025  
+****
+### Ontdekkingen
+
+Filter()
+
+Math.max()
+
+Math.min()
