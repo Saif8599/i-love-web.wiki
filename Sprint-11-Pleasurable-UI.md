@@ -38,3 +38,10 @@ Filter()
 Math.max()
 
 Math.min()
+
+# week 3
+## 26-5-2025  
+**Workshop ontwerpkeuzes overbrengen**
+
+## 28-5-2025  
+**Retrospect sprint 11**
