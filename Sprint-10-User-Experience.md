@@ -75,6 +75,27 @@ Zonder "lazy": Laadt de afbeelding meteen (ook als hij ver onderaan de pagina st
 "Async": Decodeert de afbeelding op de achtergrond, zonder de weergave van de pagina te blokkeren.
 Zonder "async": De browser kan even pauzeren met renderen tot de afbeelding klaar is ("sync").
 
+## 25-4-2025
+### We Love Web Niels Leenheer
+
+HTML is fouttolerant: browsers repareren slechte code (bv. <a<a<a> → <a>).
+
+**Tim Berners-Lee**
+* Web bedacht voor simpele info-uitwisseling.
+* Eerste browser = editor (bekijken + maken websites).
+
+**<noscript>**
+* Werkt alleen als JS uitstaat.
+* Onbekende tags/attributen worden genegeerd.
+
+**Oude Tags**
+* <blink> (vervangen door CSS), <marquee> (niet meer gebruiken).
+
+**Browser Parsing**
+* Tokeniser: Herkent tags/attributen (bv. <a href="#">).
+
+`Web is flexibel door backward compatibility.`
+
 # week 3
 ## Meivakantie
 
