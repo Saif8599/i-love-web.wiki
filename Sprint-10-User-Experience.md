@@ -84,7 +84,7 @@ HTML is fouttolerant: browsers repareren slechte code (bv. <a<a<a> → <a>).
 * Web bedacht voor simpele info-uitwisseling.
 * Eerste browser = editor (bekijken + maken websites).
 
-**<noscript>**
+`<noscript>`
 * Werkt alleen als JS uitstaat.
 * Onbekende tags/attributen worden genegeerd.
 
