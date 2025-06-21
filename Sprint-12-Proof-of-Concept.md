@@ -52,8 +52,8 @@
 21. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen. 3
 22. Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren. 3
 23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen. 3
-24. Ik kan scroll-driven animations inzetten om de UI beter te maken. 0
-25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS. 0
+24. Ik kan scroll-driven animations inzetten om de UI beter te maken. 1
+25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS. 2
 
 # week 4
 ## 23-6-2025  
