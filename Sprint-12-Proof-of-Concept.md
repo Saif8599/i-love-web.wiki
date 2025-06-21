@@ -42,11 +42,13 @@
 11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen. 3
 12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement. 3
 13. Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers. 3
+- Browserstack
 14. Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten. 3
 15. Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop. 2
 16. Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen. 3
 17. Ik weet hoe ik formulieren pro-actief kan valideren met client-side code. 3
 18. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf. 3
+- HTML semantic !
 19. Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen. 3
 20. Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren. 3
 21. Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen. 3
