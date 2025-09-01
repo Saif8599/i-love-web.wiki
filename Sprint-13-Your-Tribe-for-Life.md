@@ -7,6 +7,9 @@
 - De basis van Sveltekit onder de knie hebben. Dit zodat als ik op stage ga lopen en het bedrijf gebruikt een ander framework, ik dan makkelijk over kan stappen.
 - In deze sprint wil ik mijn javascript verbeteren. Ik ga beginnen met [JS fundamentals](https://github.com/fdnd-task/js-fundamentals).
 
+Technieken: 
+- Adding items automatically
+
 ## 3-9-2025
 ### Workshop live-rendering squadpage
 
