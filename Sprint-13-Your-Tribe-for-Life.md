@@ -8,6 +8,7 @@
 - In deze sprint wil ik mijn javascript verbeteren. Ik ga beginnen met [JS fundamentals](https://github.com/fdnd-task/js-fundamentals).
 
 Technieken: 
+- Content inventory
 - Adding items automatically
 
 ## 3-9-2025
