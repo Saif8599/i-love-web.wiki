@@ -14,5 +14,7 @@ Technieken:
 ## 3-9-2025
 ### Workshop live-rendering squadpage
 
+
+
 ## 5-9-2025
 ### Code/Design Review
