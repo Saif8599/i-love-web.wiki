@@ -14,7 +14,21 @@ Technieken:
 ## 3-9-2025
 ### Workshop live-rendering squadpage
 
-
+Oefenen met data fetchen uit API in Sveltekit
 
 ## 5-9-2025
 ### Code/Design Review
+
+Feedback gegeven als squad:
+- https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/49
+- https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/50
+- https://github.com/MarsGotBars/your-tribe-for-life-squad-page/issues/25
+- https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/51
+
+Feedback ontvangen als squad:
+- https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/26
+- https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/27
+- https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/28
+- https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/29
+- https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/30
+
