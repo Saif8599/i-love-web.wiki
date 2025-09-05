@@ -32,3 +32,12 @@ Feedback ontvangen als squad:
 - https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/29
 - https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/30
 
+# Week 2
+## 8-9-2025
+### Workshop Creative Coding
+
+## 10-9-2025
+### Workshop prioriteren
+
+## 12-9-2025
+### Code/Design review + We ♥ Web Tolga Doganer
