@@ -16,6 +16,8 @@ Technieken:
 
 Oefenen met data fetchen uit API in Sveltekit
 
+[Docs](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/live-rendering.md)
+
 ## 5-9-2025
 ### Code/Design Review
 
