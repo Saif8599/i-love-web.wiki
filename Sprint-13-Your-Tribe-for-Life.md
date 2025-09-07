@@ -26,6 +26,7 @@ Feedback gegeven als squad:
 - https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/50
 - https://github.com/MarsGotBars/your-tribe-for-life-squad-page/issues/25
 - https://github.com/DivaniNL/your-tribe-for-life-squad-page/issues/51
+- https://github.com/Sidopjescherm/your-tribe-for-life-squad-page/issues/22
 
 Feedback ontvangen als squad:
 - https://github.com/Lutrian1/your-tribe-for-life-squad-page/issues/26
