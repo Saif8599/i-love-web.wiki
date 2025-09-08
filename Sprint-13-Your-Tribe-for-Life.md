@@ -39,6 +39,8 @@ Feedback ontvangen als squad:
 ## 8-9-2025
 ### Workshop Creative Coding
 
+[Docs](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/creative-coding.md)
+
 ## 10-9-2025
 ### Workshop prioriteren
 
