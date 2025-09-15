@@ -52,6 +52,8 @@ Review gegeven:
 - [Code](https://github.com/miel775/your-tribe-for-life-squad-page/issues/73)
 - [RAPPE](https://github.com/miel775/your-tribe-for-life-squad-page/issues/74)
 
+[Docs](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/code-design-review-week-2.md)
+
 # Week 3
 ## 15-9-2025 
 ### Workshop Components
