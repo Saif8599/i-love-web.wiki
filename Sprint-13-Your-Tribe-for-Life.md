@@ -47,6 +47,11 @@ Feedback ontvangen als squad:
 ## 12-9-2025
 ### Code/Design review + We ♥ Web Tolga Doganer
 
+Review gegeven:
+- [Design](https://github.com/miel775/your-tribe-for-life-squad-page/issues/70)
+- [Code](https://github.com/miel775/your-tribe-for-life-squad-page/issues/73)
+- [RAPPE](https://github.com/miel775/your-tribe-for-life-squad-page/issues/74)
+
 # Week 3
 ## 15-9-2025 
 ### Workshop Components
@@ -55,3 +60,5 @@ Leervragen:
 - Wat zijn sveltekit layouts en hoe kan je die toepassen in een web project?
 - Wat zijn componenten en hoe kan je die toepassen in een web project?
 - Kies een van de principes: file-based routing, load functions, runes (reactivity hack) of forms en actions. Leg uit hoe je het gekozen principe kunt toepassen in een web project.
+
+[Docs](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/components.md)
