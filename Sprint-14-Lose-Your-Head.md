@@ -19,3 +19,6 @@
 
 ## 2-10-2025
 ### Code/Design Review Design Critique
+
+- Wat betekenen de Good Design principes 4, 8 en 10 in je eigen woorden?
+- Hoe hebben ze geholpen je ontwerp beter te maken?
