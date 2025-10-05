@@ -15,6 +15,7 @@
 <img width="1185" height="550" alt="image" src="https://github.com/user-attachments/assets/793d3775-3929-4a57-9192-9d893aadd875" />
 
 
+
 [Docs](https://github.com/fdnd-task/lose-your-head-the-client-case/blob/main/docs/styleguide.md)
 
 [refactoringui](https://www.refactoringui.com/)
