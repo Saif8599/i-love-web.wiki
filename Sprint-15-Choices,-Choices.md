@@ -4,6 +4,8 @@
 
 ## 16-10-2025 
 ### Workshop projectinrichting over reviews, refinement en scrummen
+- Hoe ging de refinement op de backlog?
+- Hoe helpt een refinement jouw project?
 
 
 ## 17-10-2025 
