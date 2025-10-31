@@ -26,7 +26,7 @@
 <img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/8f4eb8e0-e93e-4722-84cf-106e4d7f642f" />
 
 - Mijn positie: Licht naar tekort (soms net iets te laat)
-- Gewenste positie: Vaker aanwezig zijn
+- Gewenste positie: Meer naar teveel (Vaker aanwezig zijn)
 
 #### Je stapt actief op eerstejaars studenten af om ze te helpen
 
