@@ -44,7 +44,7 @@
 
 #### Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
 
-<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/ef1eadbd-f990-49a2-9387-d32216731d3d" />
+<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/8f4eb8e0-e93e-4722-84cf-106e4d7f642f" />
 
 - Huidige positie: Licht naar tekort
 - Gewenste positie: Licht naar teveel (meer betrokken)
