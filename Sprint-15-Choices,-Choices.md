@@ -19,4 +19,32 @@
 ### WRAP-UP sprint 15
 
 ## 31-10-2025 
-### Retrospect sprint 15
+### Retrospect sprint 15 + Mentor Reflectie
+
+#### Je bent één keer per week aanwezig op het afgesproken moment
+
+<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/8f4eb8e0-e93e-4722-84cf-106e4d7f642f" />
+
+- Mijn positie: Licht naar tekort (soms net iets te laat)
+- Gewenste positie: Vaker aanwezig zijn
+
+#### Je stapt actief op eerstejaars studenten af om ze te helpen
+
+<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/ef1eadbd-f990-49a2-9387-d32216731d3d" />
+
+- Mijn positie: Midden
+- Gewenste positie: Licht naar teveel (actiever)
+
+#### Je luistert, vat samen en vraagt door bij het helpen van studenten
+
+<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/ef1eadbd-f990-49a2-9387-d32216731d3d" />
+
+- Huidige positie: Midden
+- Gewenste positie: Licht naar teveel (meer doorvragen)
+
+#### Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
+
+<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/ef1eadbd-f990-49a2-9387-d32216731d3d" />
+
+- Huidige positie: Licht naar tekort
+- Gewenste positie: Licht naar teveel (meer betrokken)
