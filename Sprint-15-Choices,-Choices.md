@@ -48,3 +48,24 @@
 
 - Huidige positie: Licht naar tekort
 - Gewenste positie: Licht naar teveel (meer betrokken)
+
+#### Je beantwoordt vragen over HTML, CSS en JS
+
+<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/ef1eadbd-f990-49a2-9387-d32216731d3d" />
+
+- Huidige positie: Midden
+- Gewenste positie: Licht naar teveel (meer proactief)
+
+#### Je doet code/design reviews op leertaken
+
+<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/ef1eadbd-f990-49a2-9387-d32216731d3d" />
+
+- Huidige positie: Midden
+- Gewenste positie: Licht naar teveel (meer reviews)
+
+#### Je geeft feedback in issues van eerstejaars
+
+<img width="390" height="51" alt="image" src="https://github.com/user-attachments/assets/ef1eadbd-f990-49a2-9387-d32216731d3d" />
+
+- Huidige positie: Midden
+- Gewenste positie: Licht naar teveel
