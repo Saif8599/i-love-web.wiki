@@ -5,6 +5,10 @@
 ## 12-11-2025 
 ### Workshop The New Responsive
 
+#### Container Queries
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries
+- https://codepen.io/miriamsuzanne/pen/RwQmmrw?editors=1100
+
 ## 14-11-2025 
 ### Code/Design review - Component
 
