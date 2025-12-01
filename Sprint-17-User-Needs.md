@@ -1,6 +1,11 @@
 # Week 1
 ## 1-12-2025 
-### Sprint planning User Needs
+### Sprint planning User Needs + Workshop Creative Coding Spike
+
+#### FDND Concept Roulette
+- Grumpy baroque minimalist fullscreen header
+- Grotesque complex composition text animation
+- Intelligent brutalist list
 
 ## 3-12-2025 
 ### Workshop waarin je onder begeleiding werkt aan jouw creative-coding
